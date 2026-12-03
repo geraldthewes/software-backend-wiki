@@ -1,0 +1,146 @@
+Go production best-practices ingest
+Captured: 2026-12-03
+Method: structured summaries for wiki re-synthesis. These files are not reproductions of the articles.
+URL list: golang-production-references.txt at the repository root.
+
+Sources
+1. effective-go.md
+   https://go.dev/doc/effective_go
+   Effective Go. Written for the 2009 release and not actively updated. It does not cover generics, modules, or libraries added since.
+   © The Go Authors. BSD-3-Clause. https://go.dev/LICENSE
+   The article body did not repeat the license. Summary only.
+
+2. code-review-comments.md
+   https://go.dev/wiki/CodeReviewComments
+   Go Wiki, "Go Code Review Comments".
+   © The Go Authors. BSD-3-Clause.
+   Summary only. The "Useful Test Failures" section is a pointer to the Go testing ingest.
+
+3. google-style.md
+   https://google.github.io/styleguide/go/
+   Google Go Style, index.
+   © Google. CC BY 3.0 Unported. https://creativecommons.org/licenses/by/3.0/
+   The styleguide gh-pages LICENSE is CC BY 3.0. Summary only.
+   Style Guide: normative and canonical. Style Decisions: normative, not canonical. Best Practices: neither.
+
+4. google-style-guide.md
+   https://google.github.io/styleguide/go/guide
+   Google Go Style Guide. Normative and canonical.
+   © Google. CC BY 3.0 Unported.
+   Summary only.
+
+5. google-style-decisions.md
+   https://google.github.io/styleguide/go/decisions
+   Google Go Style Decisions. Normative, not canonical, subordinate to the style guide.
+   © Google. CC BY 3.0 Unported.
+   Summary of the non-testing sections. Useful test failures and test structure were already ingested under references/golang-testing/.
+
+6. google-style-best-practices.md
+   https://google.github.io/styleguide/go/best-practices
+   Google Go Style Best Practices. Neither normative nor canonical.
+   © Google. CC BY 3.0 Unported.
+   Summary of the non-testing sections. The Tests section was already ingested under references/golang-testing/.
+
+7. uber-style.md
+   https://github.com/uber-go/guide/blob/master/style.md
+   Uber Go Style Guide. The captured file is the stitchmd output of src/.
+   © Uber Technologies, Inc. Apache-2.0. https://github.com/uber-go/guide/blob/master/LICENSE
+   The guide body does not name the license. Summary only.
+   Test tables are a pointer to references/golang-testing/uber-test-tables.md. testify samples stay rejected.
+   The soft 99-character limit and the underscore prefix on unexported globals lose to Google's normative style.
+
+8. go-proverbs.md
+   https://go-proverbs.github.io/
+   Rob Pike, Go Proverbs, from the Gopherfest SV 2015 talk.
+   The page states no license for the proverb text. The Gopher mascot note is not a license for the text.
+   The one-line proverbs are listed once. The talk was not reproduced.
+
+9. module-layout.md
+   https://go.dev/doc/modules/layout
+   Go documentation, "Organizing a Go module". No author byline in the extract.
+   © The Go Authors. BSD-3-Clause.
+   Summary only. The page does not require one tree and does not mention src/ or pkg/.
+
+10. package-names.md
+    https://go.dev/blog/package-names
+    Sameer Ajmani, "Package names". Go Blog, 2015-02-04.
+    © The Go Authors. BSD-3-Clause.
+    Summary only.
+
+11. doc-comments.md
+    https://go.dev/doc/comment
+    Go Doc Comments.
+    © The Go Authors. BSD-3-Clause.
+    Summary only. Long examples were not copied.
+
+12. gofmt.md
+    https://go.dev/blog/gofmt
+    Andrew Gerrand, "go fmt your code". Go Blog, 2013-01-23.
+    © The Go Authors. BSD-3-Clause.
+    Summary only. The survey's 70% is an observation, not a target. The post does not mention goimports or gofmt -d.
+
+13. error-handling.md
+    https://go.dev/blog/error-handling-and-go
+    Andrew Gerrand, "Error handling and Go". Go Blog, 2011-07-12.
+    © The Go Authors. BSD-3-Clause.
+    Summary only. Predates Go 1.13 wrapping. String matching and the name os.Error are historical.
+
+14. errors-are-values.md
+    https://go.dev/blog/errors-are-values
+    Rob Pike, "Errors are values". Go Blog, 2015-01-12.
+    © The Go Authors. BSD-3-Clause.
+    Summary only. The errWriter listing is one technique, not a required pattern.
+
+15. go1-13-errors.md
+    https://go.dev/blog/go1.13-errors
+    Damien Neil and Jonathan Amsterdam, "Working with Errors in Go 1.13". Go Blog, 2019-10-17.
+    © The Go Authors. BSD-3-Clause.
+    Summary only. This page and the FAQ are the wrapping contract.
+
+16. error-value-faq.md
+    https://go.dev/wiki/ErrorValueFAQ
+    Go Wiki, "Error Values: Frequently Asked Questions".
+    © The Go Authors. BSD-3-Clause.
+    Summary only. golang.org/x/xerrors is for Go before 1.13. New code uses the standard library.
+
+17. context.md
+    https://go.dev/blog/context
+    Sameer Ajmani, "Go Concurrency Patterns: Context". Go Blog, 2014-07-29.
+    © The Go Authors. BSD-3-Clause.
+    Summary only. The captured article imports the standard library package context, not golang.org/x/net/context.
+
+18. context-and-structs.md
+    https://go.dev/blog/context-and-structs
+    Jean Barkhuysen and Matt T. Proud, "Contexts and structs". Go Blog, 2021-02-24.
+    © The Go Authors. BSD-3-Clause.
+    Summary only. This page wins on whether a struct may hold a Context.
+
+19. pipelines.md
+    https://go.dev/blog/pipelines
+    Sameer Ajmani, "Go Concurrency Patterns: Pipelines and cancellation". Go Blog, 2014-03-13.
+    © The Go Authors. BSD-3-Clause.
+    Summary only. New cancellation uses context.Context. The done-channel shape is the article's, not a new pattern to copy.
+
+20. slog.md
+    https://go.dev/blog/slog
+    Jonathan Amsterdam, "Structured Logging with slog". Go Blog, 2023-08-22. log/slog in Go 1.21.
+    © The Go Authors. BSD-3-Clause.
+    Summary only. Methods the article does not show were not added.
+
+21. practical-go.md
+    https://dave.cheney.net/practical-go/presentations/qcon-china.html
+    Dave Cheney, "Practical Go: Real world advice for writing maintainable Go programs". QCon China presentation.
+    The fetched page states no license and no publication date. Treated as all rights reserved.
+    Summary only. Loses to official Go documents and to Google's normative style on conflict.
+
+Read-only after ingest. Re-synthesize wiki/tier3-working/golang-production/ from these summaries.
+Do not paste the articles into the wiki.
+
+Tier: 3 (working Go guides). They do not override SWEBOK KA4, or OWASP on secrets and cryptography.
+Inside this tier, a later official Go document wins over an older one on the same topic.
+Effective Go remains the core-language baseline and does not cover generics, modules, or later libraries.
+gofmt wins on formatting. There is no column-count gate.
+Google's style guide is normative and canonical. Decisions are normative and not canonical. Best practices are neither.
+Uber, Practical Go, and the proverbs lose where they disagree with those.
+The testing sections of the Google documents and of the Uber guide stay on wiki/tier3-working/golang-testing/. testify stays rejected.
+The older pages in wiki/tier3-working/golang/ stay. This sourced set wins where they disagree.

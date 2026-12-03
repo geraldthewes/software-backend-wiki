@@ -227,6 +227,8 @@ govulncheck ./...
 - wiki/tier1-sources/swebok-v4/ka04-construction.md
 - wiki/tier3-working/checklists/pre-commit.md
 - wiki/tier3-working/golang-testing/overview.md
+- wiki/tier3-working/golang-production/overview.md
+- wiki/tier3-working/golang-production/gofmt.md
 
 ## Source
 

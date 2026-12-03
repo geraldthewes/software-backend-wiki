@@ -12,7 +12,7 @@
 | Design classes/modules | `wiki/tier1-sources/swebok-v4/ka03-design.md` | `checklists/design-review.md` |
 | Apply software design practices (Python modules) | `wiki/tier3-working/software-design-practices/overview.md` | `checklists/design-review.md` |
 | Write Python | `wiki/tier1-sources/swebok-v4/ka04-construction.md` + `python-peps/pep-008-style.md` | `checklists/pre-commit.md` |
-| Write Go | `wiki/tier1-sources/swebok-v4/ka04-construction.md` + `golang/idioms.md` | `checklists/pre-commit.md` |
+| Write Go | `wiki/tier1-sources/swebok-v4/ka04-construction.md` + `golang-production/overview.md` | `checklists/pre-commit.md` |
 | Write tests | `wiki/tier1-sources/swebok-v4/ka05-testing.md` | `checklists/testing-review.md` |
 | Write Python tests | `wiki/tier3-working/python-testing/overview.md` | `checklists/testing-review.md` |
 | Write Go tests | `wiki/tier3-working/golang-testing/overview.md` | `checklists/testing-review.md` |
@@ -237,6 +237,28 @@
 | `wiki/tier3-working/golang/idioms.md` | Go Idioms | error wrapping, interfaces, defer, named returns |
 | `wiki/tier3-working/golang/concurrency.md` | Go Concurrency | goroutines, channels, WaitGroup, select, context |
 | `wiki/tier3-working/golang/toolchain.md` | Go Toolchain | go build, go test, golangci-lint, go mod |
+| `wiki/tier3-working/golang-production/overview.md` | Go Production Practices | style authority, gofmt, KA4 wins |
+| `wiki/tier3-working/golang-production/effective-go.md` | Effective Go | 2009 baseline, not actively updated |
+| `wiki/tier3-working/golang-production/code-review-comments.md` | Go Code Review Comments | gofmt, review laundry list |
+| `wiki/tier3-working/golang-production/google-style.md` | Google Go Style index | normative, canonical |
+| `wiki/tier3-working/golang-production/google-style-guide.md` | Google Go Style Guide | MixedCaps, no fixed line length |
+| `wiki/tier3-working/golang-production/google-style-decisions.md` | Google Go Style Decisions | any, imports, context, crypto/rand |
+| `wiki/tier3-working/golang-production/google-style-best-practices.md` | Google Go Style Best Practices | %w placement, not normative |
+| `wiki/tier3-working/golang-production/uber-style.md` | Uber Go Style Guide | 99 columns and underscore globals lose |
+| `wiki/tier3-working/golang-production/go-proverbs.md` | Go Proverbs | Rob Pike, orientation only |
+| `wiki/tier3-working/golang-production/module-layout.md` | Organizing a Go module | internal, cmd, no required tree |
+| `wiki/tier3-working/golang-production/package-names.md` | Package names | short, no stutter, no util |
+| `wiki/tier3-working/golang-production/doc-comments.md` | Go Doc Comments | doc links, Deprecated: |
+| `wiki/tier3-working/golang-production/gofmt.md` | go fmt your code | gofmt -w, 70% is not a target |
+| `wiki/tier3-working/golang-production/error-handling.md` | Error handling and Go | 2011 error interface, wrapping historical |
+| `wiki/tier3-working/golang-production/errors-are-values.md` | Errors are values | handle once, do not hide the check |
+| `wiki/tier3-working/golang-production/go1-13-errors.md` | Errors in Go 1.13 | %w, errors.Is, errors.As |
+| `wiki/tier3-working/golang-production/error-value-faq.md` | Error Values FAQ | when to wrap, no xerrors |
+| `wiki/tier3-working/golang-production/context.md` | Go Concurrency Patterns: Context | deadline, cancel, request values |
+| `wiki/tier3-working/golang-production/context-and-structs.md` | Contexts and structs | do not store a Context |
+| `wiki/tier3-working/golang-production/pipelines.md` | Pipelines and cancellation | stages, leaks, context for new code |
+| `wiki/tier3-working/golang-production/slog.md` | Structured Logging with slog | log/slog, Go 1.21 |
+| `wiki/tier3-working/golang-production/practical-go.md` | Practical Go | Dave Cheney, loses on conflict |
 | `wiki/tier3-working/golang-testing/overview.md` | Go Testing Best Practices | tables, cmp, synctest, fuzz, race detector, KA5 wins |
 | `wiki/tier3-working/golang-testing/test-comments.md` | Go Test Comments | got before want, cmp.Diff, t.Error, no assert |
 | `wiki/tier3-working/golang-testing/table-driven-tests.md` | Table-Driven Tests | slice of cases, t.Run, Go 1.22 loop variables |
@@ -414,7 +436,7 @@ Alphabetical. Each term → primary wiki page. Use Ctrl+F / grep to find a term 
 | Domain service | `tier2-core/architecture-patterns/domain-model.md` | `tier2-core/architecture-patterns/service-layer.md` |
 | Dotfiles | `tier2-core/xdg-base-directory/overview.md` | — |
 | E2E testing | `tier2-core/testing-strategies/test-pyramid.md` | `tier1-sources/swebok-v4/ka05-testing.md` |
-| Effective Go | `tier3-working/golang/idioms.md` | `tier3-working/golang/overview.md` |
+| Effective Go | `tier3-working/golang-production/effective-go.md` | `tier3-working/golang/idioms.md` |
 | Engineering Fundamentals Playbook | `tier2-core/engineering-playbook/overview.md` | — |
 | Emergency change (code review) | `tier2-core/google-eng-practices/emergencies.md` | `tier2-core/google-eng-practices/review-speed.md` |
 | Enum (Python) | `tier3-working/python/enum.md` | `tier3-working/python/overview.md` |
@@ -623,6 +645,21 @@ Alphabetical. Each term → primary wiki page. Use Ctrl+F / grep to find a term 
 | table-driven test (Go) | `tier3-working/golang-testing/table-driven-tests.md` | `tier3-working/golang-testing/overview.md` |
 | testable example (Go) | `tier3-working/golang-testing/testable-examples.md` | `tier3-working/golang-testing/testing-package.md` |
 | Go statement coverage | `tier3-working/golang-testing/cover.md` | `tier1-sources/swebok-v4/ka05-testing.md` |
+| Go production | `tier3-working/golang-production/overview.md` | `tier1-sources/swebok-v4/ka04-construction.md` |
+| Go style | `tier3-working/golang-production/google-style-guide.md` | `tier3-working/golang-production/google-style.md` |
+| gofmt | `tier3-working/golang-production/gofmt.md` | `tier3-working/golang-production/google-style-guide.md` |
+| MixedCaps | `tier3-working/golang-production/google-style-guide.md` | `tier3-working/golang-production/code-review-comments.md` |
+| context.Context | `tier3-working/golang-production/context-and-structs.md` | `tier3-working/golang-production/context.md` |
+| slog | `tier3-working/golang-production/slog.md` | `tier3-working/observability/structured-logging.md` |
+| Go module layout | `tier3-working/golang-production/module-layout.md` | `tier3-working/golang/toolchain.md` |
+| Go doc comments | `tier3-working/golang-production/doc-comments.md` | `tier3-working/golang-production/effective-go.md` |
+| package names (Go) | `tier3-working/golang-production/package-names.md` | `tier3-working/golang-production/google-style-decisions.md` |
+| error wrapping (Go) | `tier3-working/golang-production/go1-13-errors.md` | `tier3-working/golang-production/error-value-faq.md` |
+| Go proverbs | `tier3-working/golang-production/go-proverbs.md` | `tier3-working/golang-production/overview.md` |
+| Uber Go style | `tier3-working/golang-production/uber-style.md` | `tier3-working/golang-production/overview.md` |
+| Google Go style | `tier3-working/golang-production/google-style.md` | `tier3-working/golang-production/google-style-guide.md` |
+| any (Go) | `tier3-working/golang-production/google-style-decisions.md` | `tier3-working/golang-production/effective-go.md` |
+| crypto/rand | `tier3-working/golang-production/google-style-decisions.md` | `tier1-sources/owasp/a02-cryptographic-failures.md` |
 | TypeScript testing | `tier3-working/typescript-frontend-testing/overview.md` | `tier1-sources/swebok-v4/ka05-testing.md` |
 | frontend testing | `tier3-working/typescript-frontend-testing/overview.md` | `tier2-core/testing-strategies/test-pyramid.md` |
 | Testing Library | `tier3-working/typescript-frontend-testing/testing-library-queries.md` | `tier3-working/typescript-frontend-testing/testing-library-principles.md` |
@@ -684,6 +721,7 @@ Alphabetical. Each term → primary wiki page. Use Ctrl+F / grep to find a term 
 | `orosz-how-to-make-good-code-reviews-better.md` | `wiki/tier2-core/code-review-good-to-better/overview.md` |
 | `python-testing/` | `wiki/tier3-working/python-testing/` (7 pages) and `wiki/tier3-working/python/pytest-patterns.md`. Summaries, not reproductions. Tier 1 and Tier 2 testing pages win on pyramid levels, coverage targets, Hypothesis, and mutation testing |
 | `golang-testing/` | `wiki/tier3-working/golang-testing/` (17 pages). Summaries, not reproductions. SWEBOK KA5 and Tier 2 testing pages win on pyramid levels, coverage numbers, properties, and mutation score. Uber's `testify` samples are rejected. Go versions before 1.22 for loop capture, and the Go 1.24 `synctest` experiment, are historical |
+| `golang-production/` | `wiki/tier3-working/golang-production/` (22 pages). Summaries, not reproductions. SWEBOK KA4 wins on construction. OWASP wins on secrets and key generation. Later official Go docs win over Effective Go. The Google style guide is canonical. Decisions are normative and not canonical. Best practices are neither. Uber's 99-column limit and underscore-prefixed globals lose. testify stays rejected. Tests stay on the Go testing pages |
 | `typescript-frontend-testing/` | `wiki/tier3-working/typescript-frontend-testing/` (18 pages). Summaries, not reproductions. SWEBOK KA5 and Tier 2 testing pages win on pyramid levels, coverage numbers, properties, and mutation score. The testing trophy does not replace the pyramid for service or domain code. Cypress `data-*` defaults do not apply to Testing Library or Playwright. Enzyme and the web.dev `fetch` stub are rejected |
 | `software-design-practices/` | `wiki/tier3-working/software-design-practices/` (9 pages). Summaries, not reproductions. The Manning book text and Refactoring.Guru examples were not ingested. Real Python tutorial bodies linked from the category index were not ingested. SWEBOK, PEP 8, PEP 20, SOLID, GoF, architecture-patterns, and the testing pages win on conflict |
 

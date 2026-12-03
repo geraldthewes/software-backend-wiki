@@ -326,6 +326,8 @@ if err := g.Wait(); err != nil {
 - wiki/tier3-working/golang/toolchain.md
 - wiki/tier3-working/python/async-patterns.md
 - wiki/tier2-core/distributed-systems/resilience-patterns.md
+- wiki/tier3-working/golang-production/context.md
+- wiki/tier3-working/golang-production/pipelines.md
 
 ## Source
 

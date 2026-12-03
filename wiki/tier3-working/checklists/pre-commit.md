@@ -24,6 +24,15 @@
 - [ ] `gofmt` / `goimports` applied — `diff <(gofmt -d .) /dev/null` shows no output
 - [ ] `go vet ./...` passes
 - [ ] `golangci-lint run ./...` passes
+- [ ] Names are MixedCaps. No underscore prefix on an unexported global, and no snake_case identifier
+- [ ] No column-count gate. A long line was shortened by changing names or structure, not by wrapping to hit 99
+- [ ] Errors are checked. `%w` is used only when the caller may use `errors.Is` or `errors.As`. The code does not classify an error by its string
+- [ ] `context.Context` is the first parameter and is not stored on a long-lived struct
+- [ ] A new goroutine has a way to stop
+- [ ] New logging uses `log/slog`. An existing zap or logrus logger was not swapped in an unrelated change
+- [ ] No secrets, tokens, or credentials in a log message
+- [ ] Keys and other secret material use `crypto/rand`, not `math/rand`
+- [ ] Exported names have a doc comment. A deprecation starts with `Deprecated:`
 
 ### Type Safety
 
@@ -75,9 +84,10 @@
 - wiki/tier1-sources/python-peps/pep-008-style.md
 - wiki/tier1-sources/python-peps/pep-484-type-hints.md
 - wiki/tier3-working/golang/toolchain.md
+- wiki/tier3-working/golang-production/overview.md
 - wiki/tier3-working/python/logging.md
 - wiki/tier3-working/observability/structured-logging.md
 
 ## Source
 
-OpenSSF Pyscg secure coding standard. PEP 8, PEP 484. OWASP Top 10. SWEBOK V4, KA13 Security.
+OpenSSF Pyscg secure coding standard. PEP 8, PEP 484. OWASP Top 10. SWEBOK V4, KA13 Security. Go production checks summarize `references/golang-production/`.

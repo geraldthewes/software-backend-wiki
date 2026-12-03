@@ -38,6 +38,7 @@ wiki/
 | Security practices (Pyscg, STRIDE, Zero Trust) | 4 |
 | Python best practices | 5 |
 | Go best practices | 4 |
+| Go production practices (Effective Go, Google style, Uber, slog) | 22 |
 | Go testing practices (go test, Google style, Uber tables) | 17 |
 | TypeScript and frontend testing (Testing Library, Vitest, Playwright) | 18 |
 | Database patterns | 4 |
@@ -47,7 +48,7 @@ wiki/
 | Google engineering practices (code review) | 11 |
 | Good-to-better code reviews (Orosz) | 1 |
 | Worked examples (executable Python code) | 3 |
-| **Total** | **205** |
+| **Total** | **227** |
 
 The total counts every markdown file under `wiki/`. The rows name the areas this table calls out, and earlier areas are only partly listed, so the row counts add up to less than the total.
 
@@ -98,8 +99,13 @@ This wiki synthesizes and summarizes content from authoritative third-party sour
 - **"30 best practices for software development and testing"** — Michael Foord, Opensource.com. Licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [opensource.com](https://opensource.com/article/17/5/30-best-practices-software-development-and-testing). Structured summary only.
 - **Wikipedia, "Coding best practices"** — Licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [en.wikipedia.org](https://en.wikipedia.org/wiki/Coding_best_practices). Structured summary only. The article is a weakly cited survey and does not override SWEBOK.
 - **Go documentation, wiki, blog, and package docs** used for testing (Test Comments, TableDrivenTests, subtests, `testing`, the FAQ answers on assertions, fuzzing, the race detector, Testing Time, `testing/synctest`, the add-a-test tutorial, testable examples, and The cover story) — © The Go Authors. Licensed [BSD-3-Clause](https://go.dev/LICENSE). Structured summaries only. Package docs were rendered for go1.27.4.
-- **Google Go Style Decisions and Best Practices**, testing sections only — © Google. Licensed [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). [google.github.io/styleguide/go](https://google.github.io/styleguide/go/). Decisions are normative inside Google's style set and subordinate to the core style guide. Best practices are neither normative nor canonical. Structured summaries only. The rest of each document was not ingested.
-- **Uber Go Style Guide, "Test Tables"** — © Uber Technologies, Inc. Licensed [Apache-2.0](https://github.com/uber-go/guide/blob/master/LICENSE). [github.com/uber-go/guide](https://github.com/uber-go/guide/blob/master/src/test-table.md). Structured summary only. The page's `testify` assertions are rejected.
+- **Google Go Style Decisions and Best Practices**, testing sections only — © Google. Licensed [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). [google.github.io/styleguide/go](https://google.github.io/styleguide/go/). Decisions are normative inside Google's style set and subordinate to the core style guide. Best practices are neither normative nor canonical. Structured summaries only. The testing sections were ingested with the Go testing pages. The rest of each document, plus the style index and the style guide, is summarized with the Go production practices below.
+- **Uber Go Style Guide, "Test Tables"** — © Uber Technologies, Inc. Licensed [Apache-2.0](https://github.com/uber-go/guide/blob/master/LICENSE). [github.com/uber-go/guide](https://github.com/uber-go/guide/blob/master/src/test-table.md). Structured summary only. The page's `testify` assertions are rejected. The rest of the guide is summarized with the Go production practices below.
+- **Go documentation, wiki, and blog** used for production Go (Effective Go, Code Review Comments, module layout, package names, doc comments, gofmt, the error posts and the Error Values FAQ, context, contexts and structs, pipelines, and slog) — © The Go Authors. Licensed [BSD-3-Clause](https://go.dev/LICENSE). Structured summaries only. Effective Go states that it was written for 2009 and is not actively updated.
+- **Google Go Style** (index, guide, decisions, and best practices, excluding the testing sections already ingested) — © Google. Licensed [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). [google.github.io/styleguide/go](https://google.github.io/styleguide/go/). The style guide is normative and canonical. Decisions are normative and not canonical. Best practices are neither. Structured summaries only.
+- **Uber Go Style Guide** (full guide, excluding the test-table page already ingested) — © Uber Technologies, Inc. Licensed [Apache-2.0](https://github.com/uber-go/guide/blob/master/LICENSE). [github.com/uber-go/guide](https://github.com/uber-go/guide/blob/master/style.md). Structured summary only. The soft 99-character limit and the underscore prefix on unexported globals are not wiki rules. `testify` samples stay rejected.
+- **Go Proverbs** — Rob Pike, from the Gopherfest SV 2015 talk. [go-proverbs.github.io](https://go-proverbs.github.io/). The page states no license for the proverb text. The Gopher mascot credit is not a license for the text. The one-line list is recorded. The talk was not reproduced.
+- **Practical Go** — Dave Cheney, QCon China. [dave.cheney.net](https://dave.cheney.net/practical-go/presentations/qcon-china.html). The fetched page states no license. Structured summary only. It does not override official Go documents or Google's normative style.
 - **github.com/google/go-cmp/cmp** — package documentation at [pkg.go.dev](https://pkg.go.dev/github.com/google/go-cmp/cmp). pkg.go.dev marks the module redistributable. Not part of the standard library. Structured summary only. Example programs were not copied.
 - **Testing Library**, guiding principles and query guide — project license MIT. [testing-library.com](https://testing-library.com/docs/guiding-principles/). Structured summaries only. Per-query API pages were not ingested.
 - **Kent C. Dodds**, "Write tests. Not too many. Mostly integration.", "Static vs Unit vs Integration vs E2E Testing for Frontend Apps", "Common mistakes with React Testing Library", and "Testing Implementation Details" — © Kent C. Dodds. All rights reserved. [kentcdodds.com](https://kentcdodds.com/blog/write-tests). Structured summaries only. The posts' component listings were not copied. The "70%" coverage figure is the author's made-up number and is not a wiki gate.

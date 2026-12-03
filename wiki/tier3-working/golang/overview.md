@@ -33,6 +33,7 @@ Go is designed for simplicity, explicit error handling, and first-class concurre
 | wiki/tier3-working/golang/concurrency.md | Goroutines, channels, sync primitives, context, patterns |
 | wiki/tier3-working/golang/toolchain.md | go mod, go test, golangci-lint, gofmt, CI targets |
 | wiki/tier3-working/golang-testing/overview.md | Test style: tables, cmp, fuzzing, synctest, race detector |
+| wiki/tier3-working/golang-production/overview.md | Sourced production style. Wins where this directory disagrees |
 
 ## Key Tools
 
@@ -49,6 +50,7 @@ Go is designed for simplicity, explicit error handling, and first-class concurre
 - wiki/tier3-working/golang/concurrency.md
 - wiki/tier3-working/golang/toolchain.md
 - wiki/tier3-working/golang-testing/overview.md
+- wiki/tier3-working/golang-production/overview.md
 
 ## Source
 

@@ -92,6 +92,7 @@ Instrument at every:
 - wiki/tier3-working/observability/slo-sli-sla.md
 - wiki/tier1-sources/swebok-v4/ka06-operations.md
 - wiki/tier1-sources/owasp/a09-logging-monitoring.md
+- wiki/tier3-working/golang-production/slog.md
 
 ## Source
 

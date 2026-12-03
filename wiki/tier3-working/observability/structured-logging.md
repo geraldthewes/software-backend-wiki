@@ -228,6 +228,7 @@ response = await http_client.get(url, headers=headers)
 - wiki/tier3-working/observability/metrics.md
 - wiki/tier3-working/observability/slo-sli-sla.md
 - wiki/tier1-sources/owasp/a09-logging-monitoring.md
+- wiki/tier3-working/golang-production/slog.md
 
 ## Source
 

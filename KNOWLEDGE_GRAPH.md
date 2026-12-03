@@ -206,6 +206,16 @@
 | typescript-frontend-testing/cypress | CONFLICTS_WITH | typescript-frontend-testing/overview | data-cy as the default selector loses to role and accessible name. Cypress remains valid where the repo already uses it |
 | typescript-frontend-testing/write-tests | CONFLICTS_WITH | ka05-testing | The made-up 70% coverage figure loses to KA5 unit-level statement coverage above 90% and branch coverage above 80% |
 | testing-review checklist | ENFORCES | typescript-frontend-testing/overview | The TypeScript and frontend section of the checklist is the overview's scan |
+| golang-production/overview | EXTENDS | ka04-construction | Production Go habits implement KA4. KA4 wins on construction principles |
+| golang-production/overview | REQUIRES | golang-production/google-style-guide | The style guide is the canonical normative document in this set |
+| golang-production/google-style-decisions | IMPLEMENTS | golang-production/overview | Normative, not canonical, and subordinate to the style guide |
+| golang-production/google-style-best-practices | COMPLEMENTS | golang-production/overview | Encouraged patterns, including %w placement. Not normative and not canonical |
+| golang-production/uber-style | CONFLICTS_WITH | golang-production/overview | The soft 99-column limit and underscore-prefixed globals lose. testify stays rejected |
+| golang-production/effective-go | CONFLICTS_WITH | golang-production/overview | The 2009 text is not actively updated. Later official docs and the style guide win on generics, modules, errors, context, and slog |
+| golang-production/practical-go | COMPLEMENTS | golang-production/overview | Cheney's advice applies where official docs and Google's normative style are silent |
+| golang-production/slog | COMPLEMENTS | observability/structured-logging | slog is the Go 1.21 mechanism. The observability page and OWASP A09 win on required fields and on secrets |
+| golang/idioms | COMPLEMENTS | golang-production/overview | The older synthesis remains. The sourced pages win on conflict |
+| pre-commit checklist | ENFORCES | golang-production/overview | The Go production section of the checklist is the overview's scan |
 | software-design-practices/overview | EXTENDS | ka03-design | Module-design habits implement KA3; KA3, SOLID, and the GoF pages win on conflict |
 | software-design-practices/overview | EXTENDS | ka04-construction | Signature, error, and style habits implement KA4; PEP 8 and PEP 20 win on conflict |
 | software-design-practices/overview | REQUIRES | solid-principles/overview | Cohesion, coupling, and dependency direction stay on the SOLID pages |
@@ -263,12 +273,13 @@ These are the recommended reading sequences for common agent tasks. Follow in or
 ### "Write Production Go"
 ```
 1. wiki/tier1-sources/swebok-v4/ka04-construction.md       # Construction principles
-2. wiki/tier3-working/golang/overview.md                   # Go-specific context
-3. wiki/tier3-working/golang/idioms.md                     # Effective Go patterns, error handling
-4. wiki/tier3-working/golang/concurrency.md                # goroutines, channels, sync
-5. wiki/tier3-working/golang/toolchain.md                  # Build, test, lint workflow
-6. wiki/tier3-working/golang-testing/overview.md           # When the change includes tests; KA5 and Tier 2 win
-7. wiki/tier3-working/checklists/pre-commit.md             # Apply before every commit
+2. wiki/tier3-working/golang-production/overview.md        # Sourced style. KA4, official docs, and the Google style guide win
+3. wiki/tier3-working/golang/overview.md                   # Go-specific context
+4. wiki/tier3-working/golang/idioms.md                     # Older synthesis. The production pages win on conflict
+5. wiki/tier3-working/golang/concurrency.md                # goroutines, channels, sync
+6. wiki/tier3-working/golang/toolchain.md                  # Build, test, lint workflow
+7. wiki/tier3-working/golang-testing/overview.md           # When the change includes tests; KA5 and Tier 2 win
+8. wiki/tier3-working/checklists/pre-commit.md             # Apply before every commit
 ```
 
 ### "Test a Module"
@@ -453,4 +464,4 @@ These are the recommended reading sequences for common agent tasks. Follow in or
 ---
 
 *This file is part of the software-backend-wiki. Update when new entities or relationships are added.*
-*Last updated: 2026-12-03 (typescript-frontend-testing added)*
+*Last updated: 2026-12-03 (golang-production added)*

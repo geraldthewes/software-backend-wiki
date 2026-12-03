@@ -370,3 +370,58 @@ Append-only record of all ingest, creation, and update events. Never edit or del
 | 2026-12-03 | UPDATE | wiki/tier2-core/testing-strategies/property-based-testing.md | — | grok-4.7 | See Also: Vitest practice page for fast-check |
 | 2026-12-03 | UPDATE | wiki/tier2-core/testing-strategies/mutation-testing.md | — | grok-4.7 | See Also: typescript-frontend-testing overview |
 | 2026-12-03 | UPDATE | README.md | — | grok-4.7 | Third-party notices for the frontend testing sources. Coverage row. Total is 205 wiki markdown files |
+| 2026-12-03 | INGEST | references/golang-production/SOURCE.txt | golang-production-references.txt | grok-4.7 | Provenance for the Go production ingest. Twenty-one URLs. Summaries, not reproductions |
+| 2026-12-03 | INGEST | references/golang-production/effective-go.md | https://go.dev/doc/effective_go | grok-4.7 | Structured summary. The 2009 note is kept. Not actively updated |
+| 2026-12-03 | INGEST | references/golang-production/code-review-comments.md | https://go.dev/wiki/CodeReviewComments | grok-4.7 | Structured summary. Useful Test Failures points at the testing ingest |
+| 2026-12-03 | INGEST | references/golang-production/google-style.md | https://google.github.io/styleguide/go/ | grok-4.7 | Index. Guide is canonical. Decisions are normative. Best practices are neither. CC BY 3.0 |
+| 2026-12-03 | INGEST | references/golang-production/google-style-guide.md | https://google.github.io/styleguide/go/guide | grok-4.7 | Structured summary of the canonical guide. No fixed line length |
+| 2026-12-03 | INGEST | references/golang-production/google-style-decisions.md | https://google.github.io/styleguide/go/decisions | grok-4.7 | Non-testing sections. Normative, not canonical. Testing sections already ingested |
+| 2026-12-03 | INGEST | references/golang-production/google-style-best-practices.md | https://google.github.io/styleguide/go/best-practices | grok-4.7 | Non-testing sections. Neither normative nor canonical. %w is not the default |
+| 2026-12-03 | INGEST | references/golang-production/uber-style.md | https://github.com/uber-go/guide/blob/master/style.md | grok-4.7 | Structured summary. Apache-2.0. 99 columns and underscore globals marked as losing |
+| 2026-12-03 | INGEST | references/golang-production/go-proverbs.md | https://go-proverbs.github.io/ | grok-4.7 | One-line proverbs. No text license on the page. Talk not reproduced |
+| 2026-12-03 | INGEST | references/golang-production/module-layout.md | https://go.dev/doc/modules/layout | grok-4.7 | Guidelines by project kind. No required tree. src/ and pkg/ not discussed |
+| 2026-12-03 | INGEST | references/golang-production/package-names.md | https://go.dev/blog/package-names | grok-4.7 | Structured summary of Sameer Ajmani, 2015-02-04 |
+| 2026-12-03 | INGEST | references/golang-production/doc-comments.md | https://go.dev/doc/comment | grok-4.7 | Current doc-comment syntax. Examples not copied |
+| 2026-12-03 | INGEST | references/golang-production/gofmt.md | https://go.dev/blog/gofmt | grok-4.7 | Structured summary of Andrew Gerrand, 2013-01-23. 70% is not a target |
+| 2026-12-03 | INGEST | references/golang-production/error-handling.md | https://go.dev/blog/error-handling-and-go | grok-4.7 | Structured summary of Andrew Gerrand, 2011-07-12. Wrapping patterns marked historical |
+| 2026-12-03 | INGEST | references/golang-production/errors-are-values.md | https://go.dev/blog/errors-are-values | grok-4.7 | Structured summary of Rob Pike, 2015-01-12. errWriter is not required |
+| 2026-12-03 | INGEST | references/golang-production/go1-13-errors.md | https://go.dev/blog/go1.13-errors | grok-4.7 | Structured summary of Neil and Amsterdam, 2019-10-17. %w, Is, and As |
+| 2026-12-03 | INGEST | references/golang-production/error-value-faq.md | https://go.dev/wiki/ErrorValueFAQ | grok-4.7 | FAQ summary. xerrors is only for Go before 1.13 |
+| 2026-12-03 | INGEST | references/golang-production/context.md | https://go.dev/blog/context | grok-4.7 | Structured summary of Sameer Ajmani, 2014-07-29. Standard library context |
+| 2026-12-03 | INGEST | references/golang-production/context-and-structs.md | https://go.dev/blog/context-and-structs | grok-4.7 | Structured summary of Barkhuysen and Proud, 2021-02-24. Rare retrofit only |
+| 2026-12-03 | INGEST | references/golang-production/pipelines.md | https://go.dev/blog/pipelines | grok-4.7 | Structured summary of Sameer Ajmani, 2014-03-13. New cancellation uses context |
+| 2026-12-03 | INGEST | references/golang-production/slog.md | https://go.dev/blog/slog | grok-4.7 | Structured summary of Jonathan Amsterdam, 2023-08-22. log/slog in Go 1.21 |
+| 2026-12-03 | INGEST | references/golang-production/practical-go.md | https://dave.cheney.net/practical-go/presentations/qcon-china.html | grok-4.7 | Structured summary. No license and no date on the page. Loses on conflict |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-production/overview.md | references/golang-production/ | grok-4.7 | Reconciled production Go. KA4 wins. Style guide is canonical. Uber 99 and underscore globals lose |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-production/effective-go.md | references/golang-production/effective-go.md | grok-4.7 | Core language. 2009 text does not cover generics, modules, or later libraries |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-production/code-review-comments.md | references/golang-production/code-review-comments.md | grok-4.7 | Review laundry list. gofmt first. Tests stay on the testing pages |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-production/google-style.md | references/golang-production/google-style.md | grok-4.7 | Normative and canonical labels for the three Google documents |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-production/google-style-guide.md | references/golang-production/google-style-guide.md | grok-4.7 | Principles, gofmt, MixedCaps, no fixed line length |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-production/google-style-decisions.md | references/golang-production/google-style-decisions.md | grok-4.7 | Names, imports, errors, context, any, crypto/rand. No test contract restated |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-production/google-style-best-practices.md | references/golang-production/google-style-best-practices.md | grok-4.7 | Encouraged patterns. %w at the end, or a sentinel category first |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-production/uber-style.md | references/golang-production/uber-style.md | grok-4.7 | Habits kept. 99 columns, underscore globals, and testify rejected |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-production/go-proverbs.md | references/golang-production/go-proverbs.md | grok-4.7 | Orientation. A proverb is not an exception |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-production/module-layout.md | references/golang-production/module-layout.md | grok-4.7 | Layout by project kind. internal and cmd are not required for a basic module |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-production/package-names.md | references/golang-production/package-names.md | grok-4.7 | Short names, no stutter, no grab-bag package |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-production/doc-comments.md | references/golang-production/doc-comments.md | grok-4.7 | Doc links and Deprecated: |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-production/gofmt.md | references/golang-production/gofmt.md | grok-4.7 | gofmt -w and -r. The post does not mention goimports |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-production/error-handling.md | references/golang-production/error-handling.md | grok-4.7 | Error interface. 2011 wrapping patterns are historical |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-production/errors-are-values.md | references/golang-production/errors-are-values.md | grok-4.7 | Handle an error once. Do not hide the check |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-production/go1-13-errors.md | references/golang-production/go1-13-errors.md | grok-4.7 | Wrapping contract. Do not wrap an implementation detail |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-production/error-value-faq.md | references/golang-production/error-value-faq.md | grok-4.7 | When to wrap. Standard library errors and fmt |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-production/context.md | references/golang-production/context.md | grok-4.7 | Deadline, cancel, and request values. Package context |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-production/context-and-structs.md | references/golang-production/context-and-structs.md | grok-4.7 | Do not store a Context. Rare compatibility retrofit only |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-production/pipelines.md | references/golang-production/pipelines.md | grok-4.7 | Pipeline stages. New code cancels with context |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-production/slog.md | references/golang-production/slog.md | grok-4.7 | log/slog for a new service. Does not weaken OWASP A09 |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-production/practical-go.md | references/golang-production/practical-go.md | grok-4.7 | Cheney's advice. Package-size default loses to the module and Google pages |
+| 2026-12-03 | UPDATE | index.md | — | grok-4.7 | Quick Reference, Tier 3 catalog, keyword index, source mapping for golang-production |
+| 2026-12-03 | UPDATE | KNOWLEDGE_GRAPH.md | — | grok-4.7 | Adjacency rows and Write Production Go path |
+| 2026-12-03 | UPDATE | AGENTS.md | — | grok-4.7 | Write Go code routing and Write production Go path |
+| 2026-12-03 | UPDATE | wiki/tier3-working/checklists/pre-commit.md | references/golang-production/ | grok-4.7 | Appended Go production checks. Python and existing Go checks kept |
+| 2026-12-03 | UPDATE | wiki/tier3-working/golang/overview.md | — | grok-4.7 | Sub-page table and See Also include golang-production overview |
+| 2026-12-03 | UPDATE | wiki/tier3-working/golang/idioms.md | — | grok-4.7 | See Also: golang-production overview |
+| 2026-12-03 | UPDATE | wiki/tier3-working/golang/concurrency.md | — | grok-4.7 | See Also: context and pipelines |
+| 2026-12-03 | UPDATE | wiki/tier3-working/golang/toolchain.md | — | grok-4.7 | See Also: golang-production overview and gofmt |
+| 2026-12-03 | UPDATE | wiki/tier3-working/observability/structured-logging.md | — | grok-4.7 | See Also: slog |
+| 2026-12-03 | UPDATE | wiki/tier3-working/observability/overview.md | — | grok-4.7 | See Also: slog |
+| 2026-12-03 | UPDATE | README.md | — | grok-4.7 | Third-party notices for the Go production sources. Coverage row. Total is 227 wiki markdown files |

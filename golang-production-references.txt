@@ -1,0 +1,62 @@
+Effective Go
+https://go.dev/doc/effective_go
+
+Go Code Review Comments
+https://go.dev/wiki/CodeReviewComments
+
+Google Go Style
+https://google.github.io/styleguide/go/
+
+Google Go Style Guide
+https://google.github.io/styleguide/go/guide
+
+Google Go Style Decisions
+https://google.github.io/styleguide/go/decisions
+
+Google Go Style Best Practices
+https://google.github.io/styleguide/go/best-practices
+
+Uber Go Style Guide
+https://github.com/uber-go/guide/blob/master/style.md
+
+Go Proverbs
+https://go-proverbs.github.io/
+
+Organizing a Go module
+https://go.dev/doc/modules/layout
+
+Package names
+https://go.dev/blog/package-names
+
+Go Doc Comments
+https://go.dev/doc/comment
+
+go fmt your code
+https://go.dev/blog/gofmt
+
+Error handling and Go
+https://go.dev/blog/error-handling-and-go
+
+Errors are values
+https://go.dev/blog/errors-are-values
+
+Working with Errors in Go 1.13
+https://go.dev/blog/go1.13-errors
+
+Go Wiki: Error Values FAQ
+https://go.dev/wiki/ErrorValueFAQ
+
+Go Concurrency Patterns: Context
+https://go.dev/blog/context
+
+Contexts and structs
+https://go.dev/blog/context-and-structs
+
+Go Concurrency Patterns: Pipelines and cancellation
+https://go.dev/blog/pipelines
+
+Structured Logging with slog
+https://go.dev/blog/slog
+
+Practical Go: Real world advice for writing maintainable Go programs
+https://dave.cheney.net/practical-go/presentations/qcon-china.html

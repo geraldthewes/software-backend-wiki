@@ -337,6 +337,7 @@ func Process[T any](data T) T { ... }
 - wiki/tier3-working/golang/concurrency.md
 - wiki/tier3-working/golang/toolchain.md
 - wiki/tier1-sources/swebok-v4/ka04-construction.md
+- wiki/tier3-working/golang-production/overview.md
 
 ## Source
 
