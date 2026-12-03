@@ -197,6 +197,15 @@
 | golang-testing/cover | CONFLICTS_WITH | ka05-testing | The post's 42.9% example and its definitional "80% of statements" lose to KA5 unit-level statement coverage above 90% and branch coverage above 80% |
 | golang/toolchain | COMPLEMENTS | golang-testing/overview | The toolchain page owns the go test flags. Failure style, fuzzing, synctest, and cmp live on the testing pages |
 | testing-review checklist | ENFORCES | golang-testing/overview | The Go style section of the checklist is the overview's scan |
+| typescript-frontend-testing/overview | EXTENDS | ka05-testing | Frontend and TypeScript test habits implement KA5. KA5 wins on coverage targets and test levels |
+| typescript-frontend-testing/overview | REQUIRES | test-pyramid | Pyramid levels and proportions stay for service and domain code. The trophy only places effort inside browser UI |
+| typescript-frontend-testing/overview | COMPLEMENTS | property-based-testing | fast-check is the TypeScript property library. Hypothesis and rapid stay on the Tier 2 page |
+| typescript-frontend-testing/overview | COMPLEMENTS | mutation-testing | A rendered heading check is not a mutation score. The score stays on the Tier 2 page |
+| typescript-frontend-testing/testing-library-queries | IMPLEMENTS | typescript-frontend-testing/overview | Query priority for component tests |
+| typescript-frontend-testing/testing-trophy | CONFLICTS_WITH | test-pyramid | "Mostly integration" and the trophy shape lose for backend and domain suites. They remain the UI effort guide |
+| typescript-frontend-testing/cypress | CONFLICTS_WITH | typescript-frontend-testing/overview | data-cy as the default selector loses to role and accessible name. Cypress remains valid where the repo already uses it |
+| typescript-frontend-testing/write-tests | CONFLICTS_WITH | ka05-testing | The made-up 70% coverage figure loses to KA5 unit-level statement coverage above 90% and branch coverage above 80% |
+| testing-review checklist | ENFORCES | typescript-frontend-testing/overview | The TypeScript and frontend section of the checklist is the overview's scan |
 | software-design-practices/overview | EXTENDS | ka03-design | Module-design habits implement KA3; KA3, SOLID, and the GoF pages win on conflict |
 | software-design-practices/overview | EXTENDS | ka04-construction | Signature, error, and style habits implement KA4; PEP 8 and PEP 20 win on conflict |
 | software-design-practices/overview | REQUIRES | solid-principles/overview | Cohesion, coupling, and dependency direction stay on the SOLID pages |
@@ -282,6 +291,16 @@ These are the recommended reading sequences for common agent tasks. Follow in or
 5. wiki/tier3-working/golang-testing/overview.md                      # Go habits; Tier 1 and Tier 2 win conflicts
 6. wiki/tier3-working/golang/toolchain.md                             # go test flags, including -race and -cover
 7. wiki/tier3-working/checklists/testing-review.md                    # Apply before PR
+```
+
+### "Test a TypeScript or Frontend Module"
+```
+1. wiki/tier1-sources/swebok-v4/ka05-testing.md                       # Testing theory and strategy
+2. wiki/tier2-core/testing-strategies/test-pyramid.md                 # Proportions. The trophy does not replace these
+3. wiki/tier2-core/testing-strategies/property-based-testing.md       # Properties. fast-check is the TypeScript tool
+4. wiki/tier2-core/testing-strategies/mutation-testing.md             # Verify suite quality
+5. wiki/tier3-working/typescript-frontend-testing/overview.md         # UI habits. Tier 1 and Tier 2 win conflicts
+6. wiki/tier3-working/checklists/testing-review.md                    # Apply before PR
 ```
 
 ### "Security Audit"
@@ -434,4 +453,4 @@ These are the recommended reading sequences for common agent tasks. Follow in or
 ---
 
 *This file is part of the software-backend-wiki. Update when new entities or relationships are added.*
-*Last updated: 2026-12-03 (golang-testing added)*
+*Last updated: 2026-12-03 (typescript-frontend-testing added)*

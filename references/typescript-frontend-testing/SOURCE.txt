@@ -1,0 +1,123 @@
+TypeScript and frontend testing best-practices ingest
+Captured: 2026-12-03
+Method: structured summaries for wiki re-synthesis. These files are not reproductions of the articles.
+URL list: typescript-frontend-testing-references.txt at the repository root.
+
+Sources
+1. testing-library-principles.md
+   https://testing-library.com/docs/guiding-principles/
+   Testing Library, "Guiding Principles".
+   Testing Library project. See the project LICENSE (MIT). Summary only.
+
+2. testing-library-queries.md
+   https://testing-library.com/docs/queries/about/
+   Testing Library, "About Queries".
+   Query types, the priority order, screen, TextMatch, and manual queries.
+   The per-query API pages linked from this page were not ingested.
+   Summary only.
+
+3. write-tests.md
+   https://kentcdodds.com/blog/write-tests
+   Kent C. Dodds, "Write tests. Not too many. Mostly integration." 2019-07-13.
+   © Kent C. Dodds. All rights reserved. Summary only. The post says the "70%" coverage figure was made up.
+
+4. testing-trophy.md
+   https://kentcdodds.com/blog/static-vs-unit-vs-integration-vs-e2e-tests
+   Kent C. Dodds, "Static vs Unit vs Integration vs E2E Testing for Frontend Apps." 2021-06-03.
+   © Kent C. Dodds. All rights reserved. Summary only.
+   The post's examples use Jest, Cypress, and MSW. Jest is historical where a project already uses Vitest.
+
+5. rtl-common-mistakes.md
+   https://kentcdodds.com/blog/common-mistakes-with-react-testing-library
+   Kent C. Dodds, "Common mistakes with React Testing Library." 2020-05-04.
+   © Kent C. Dodds. All rights reserved. Summary only.
+   The post says user-event was not yet complete enough to live inside DOM Testing Library.
+
+6. testing-implementation-details.md
+   https://kentcdodds.com/blog/testing-implementation-details
+   Kent C. Dodds, "Testing Implementation Details." 2020-08-17.
+   © Kent C. Dodds. All rights reserved. Summary only.
+   Enzyme examples are historical. The component listings were not copied.
+
+7. webdev-testing-types.md
+   https://web.dev/learn/testing
+   web.dev, "Learn Testing". The fetched page is the course page "Types of automated testing".
+   © Google. The fetched markdown did not include a license line. Summary only.
+   Later course modules named on the page were not fetched.
+
+8. webdev-what-to-test.md
+   https://web.dev/learn/testing/get-started/what-to-test
+   web.dev, "What to test and your approach".
+   © Google. Summary only. Linked articles were not fetched.
+
+9. webdev-component-testing.md
+   https://web.dev/learn/testing/get-started/component-testing
+   web.dev, "Component testing in practice".
+   © Google. Summary only.
+   The page's fetch stub, queryBy-for-presence, and child mock are teaching sketches.
+   They lose to Testing Library query rules and to MSW where they conflict.
+
+10. webdev-static-analysis.md
+    https://web.dev/learn/testing/get-started/static-analysis
+    web.dev, "Static analysis".
+    © Google. Summary only. The tsconfig handbook linked from the page was not ingested.
+
+11. vitest-testing-in-practice.md
+    https://vitest.dev/guide/learn/testing-in-practice
+    Vitest guide, "Testing in Practice".
+    Source markdown: vitest-dev/vitest docs/guide/learn/testing-in-practice.md on main, read 2026-12-03.
+    The rendered page is a client shell and returned no article body.
+    Vitest is MIT. Summary only. The worked TodoList listing was not copied.
+
+12. vitest-testing-types.md
+    https://vitest.dev/guide/testing-types
+    Vitest guide, "Testing Types".
+    Source markdown: vitest-dev/vitest docs/guide/testing-types.md on main, read 2026-12-03.
+    The rendered page returned no article body. Summary only.
+    The current page uses toExtend. toMatchTypeOf is deprecated.
+
+13. tsd.md
+    https://github.com/tsdjs/tsd
+    tsd README, "Check TypeScript type definitions".
+    Raw README from tsdjs/tsd main, read 2026-12-03.
+    Summary only. See the repository LICENSE.
+
+14. playwright.md
+    https://playwright.dev/docs/best-practices
+    Playwright, "Best Practices".
+    © Microsoft. Apache-2.0. Summary only.
+    Locator, trace, and CI detail pages linked from this page were not ingested.
+
+15. cypress.md
+    https://docs.cypress.io/app/core-concepts/best-practices
+    Cypress, "Best practices".
+    © Cypress.io. The documentation site states its own license separately from the Cypress app license.
+    Summary only. The fetched page was truncated after the baseUrl section.
+    Cypress Cloud "Smart Orchestration" is a product note, not a requirement.
+    The page's data-* "always" ranking loses to Testing Library and Playwright for those tools.
+
+16. msw.md
+    https://mswjs.io/guides/best-practices/
+    Mock Service Worker, best-practices guides.
+    The hub URL returned no article body on 2026-12-03.
+    The summary uses the guide pages that search results place under that section:
+    structuring handlers, network behavior overrides, managing the worker, and dynamic mock scenarios.
+    A related docs page, "Avoid request assertions" (mswjs.io/docs/best-practices/avoid-request-assertions),
+    was included because it is the request-assertion rule for the same library. It is not the hub body.
+    Full mdx of those pages was not copied. MSW is MIT. Summary only.
+
+17. storybook-interaction-tests.md
+    https://storybook.js.org/docs/writing-tests/interaction-testing
+    Storybook, "Interaction tests". Docs rendered for the current Storybook docs (CSF 4 samples, Storybook 11 nav).
+    © Storybook. MIT. Summary only.
+    The sample that queries by test id loses to the same page's query-priority note.
+
+Read-only after ingest. Re-synthesize wiki/tier3-working/typescript-frontend-testing/ from these summaries.
+Do not paste the articles into the wiki.
+
+Tier: 3 (working TypeScript and frontend testing guides).
+They do not override SWEBOK KA5 or wiki/tier2-core/testing-strategies/.
+Inside this tier, Testing Library's query priority and user-visible behavior win over Cypress data-* defaults
+and over enzyme. The testing trophy does not replace the Tier 2 pyramid for service code.
+Official tool docs (Testing Library, Vitest, Playwright, MSW, Storybook) win over a blog sample where they disagree
+on an API. Kent C. Dodds's posts win on what "implementation detail" means when a tool doc is silent.

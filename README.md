@@ -39,6 +39,7 @@ wiki/
 | Python best practices | 5 |
 | Go best practices | 4 |
 | Go testing practices (go test, Google style, Uber tables) | 17 |
+| TypeScript and frontend testing (Testing Library, Vitest, Playwright) | 18 |
 | Database patterns | 4 |
 | API design (REST, OpenAPI, gRPC) | 4 |
 | Observability (logging, metrics, SLO/SLI) | 4 |
@@ -46,7 +47,7 @@ wiki/
 | Google engineering practices (code review) | 11 |
 | Good-to-better code reviews (Orosz) | 1 |
 | Worked examples (executable Python code) | 3 |
-| **Total** | **187** |
+| **Total** | **205** |
 
 The total counts every markdown file under `wiki/`. The rows name the areas this table calls out, and earlier areas are only partly listed, so the row counts add up to less than the total.
 
@@ -100,5 +101,14 @@ This wiki synthesizes and summarizes content from authoritative third-party sour
 - **Google Go Style Decisions and Best Practices**, testing sections only — © Google. Licensed [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). [google.github.io/styleguide/go](https://google.github.io/styleguide/go/). Decisions are normative inside Google's style set and subordinate to the core style guide. Best practices are neither normative nor canonical. Structured summaries only. The rest of each document was not ingested.
 - **Uber Go Style Guide, "Test Tables"** — © Uber Technologies, Inc. Licensed [Apache-2.0](https://github.com/uber-go/guide/blob/master/LICENSE). [github.com/uber-go/guide](https://github.com/uber-go/guide/blob/master/src/test-table.md). Structured summary only. The page's `testify` assertions are rejected.
 - **github.com/google/go-cmp/cmp** — package documentation at [pkg.go.dev](https://pkg.go.dev/github.com/google/go-cmp/cmp). pkg.go.dev marks the module redistributable. Not part of the standard library. Structured summary only. Example programs were not copied.
+- **Testing Library**, guiding principles and query guide — project license MIT. [testing-library.com](https://testing-library.com/docs/guiding-principles/). Structured summaries only. Per-query API pages were not ingested.
+- **Kent C. Dodds**, "Write tests. Not too many. Mostly integration.", "Static vs Unit vs Integration vs E2E Testing for Frontend Apps", "Common mistakes with React Testing Library", and "Testing Implementation Details" — © Kent C. Dodds. All rights reserved. [kentcdodds.com](https://kentcdodds.com/blog/write-tests). Structured summaries only. The posts' component listings were not copied. The "70%" coverage figure is the author's made-up number and is not a wiki gate.
+- **web.dev Learn Testing** (types of tests, what to test, component testing, static analysis) — © Google. [web.dev/learn/testing](https://web.dev/learn/testing). The fetched pages did not include a license line. Structured summaries only. Later course modules were not ingested. The component page's `fetch` stub is not the rule.
+- **Vitest** guides "Testing in Practice" and "Testing Types" — © Vitest contributors. MIT. [vitest.dev](https://vitest.dev/guide/learn/testing-in-practice). The rendered pages returned no article body. Summaries were taken from the docs source markdown on `main`. Worked listings were not copied.
+- **tsd** — [github.com/tsdjs/tsd](https://github.com/tsdjs/tsd). README summary only. See the repository LICENSE.
+- **Playwright**, "Best Practices" — © Microsoft. Licensed [Apache-2.0](https://github.com/microsoft/playwright/blob/main/LICENSE). [playwright.dev/docs/best-practices](https://playwright.dev/docs/best-practices). Structured summary only.
+- **Cypress**, "Best practices" — [docs.cypress.io](https://docs.cypress.io/app/core-concepts/best-practices). Structured summary only. The fetch was truncated after `baseUrl`. Cypress Cloud is not required. The page's `data-*` default does not apply to Testing Library or Playwright.
+- **Mock Service Worker**, best-practice guides — MIT. [mswjs.io/guides/best-practices](https://mswjs.io/guides/best-practices/). The hub returned no article body. The summary uses the child guides under that section and the related docs page "Avoid request assertions". Full pages were not copied.
+- **Storybook**, "Interaction tests" — MIT. [storybook.js.org](https://storybook.js.org/docs/writing-tests/interaction-testing). Structured summary only. The sample's `getByTestId` loses to the page's own query priority.
 
 The summaries and wiki pages in this repository are transformative works for educational purposes. No claim of ownership is made over the original standards, specifications, or publications referenced herein.

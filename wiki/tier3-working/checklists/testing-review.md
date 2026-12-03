@@ -71,6 +71,24 @@ Applies when the change includes Go tests. Rules are reconciled in `wiki/tier3-w
 - [ ] An `Example` has an output comment, or it is compile-only on purpose
 - [ ] Unit-level coverage for owned code meets KA5 (statement above 90%, branch above 80%). The percentage from `go test -cover` is not treated as the branch target, and tests were not added only to move it
 
+## TypeScript and Frontend Test Style
+
+Applies when the change includes TypeScript or browser UI tests. Rules are reconciled in `wiki/tier3-working/typescript-frontend-testing/overview.md`. SWEBOK KA5 and the Tier 2 pyramid win on levels and on coverage numbers. The testing trophy does not move domain logic or a backend suite off the pyramid.
+
+- [ ] A component test renders and queries by role or accessible name. A test id is used only when the text is dynamic or no role exists
+- [ ] `query*` asserts absence. Appearance after an action uses `find*`
+- [ ] Interactions use `user-event` or a Playwright locator action. DOM assertions use a jest-dom matcher or `await expect(locator)`
+- [ ] The test does not read component state, call instance methods, shallow-render, or find by component type
+- [ ] HTTP is mocked with Mock Service Worker. Handlers reset between tests. An unhandled request fails the test
+- [ ] A unit or component test covers one behavior. An end-to-end test covers one journey step and can contain several assertions
+- [ ] End-to-end tests are isolated. Login through the UI is limited to the login test. There is no fixed `cy.wait` or `sleep`
+- [ ] Secrets are read from the environment. `Cypress.expose` is not used for a secret
+- [ ] A new browser suite uses Playwright. Cypress stays only where the repository already uses it
+- [ ] Type tests, when present, are `*.test-d.ts` and run under `vitest --typecheck` or `tsd`, not both on the same files
+- [ ] A TypeScript property uses fast-check. Hypothesis and rapid properties are left in place
+- [ ] A bug fix includes the failing test that reproduced it
+- [ ] Owned unit-level coverage meets KA5. A made-up 70% figure and a heading-only render check are not the gate
+
 ## CI Integration
 
 - [ ] All tests run automatically on every push (not just on PRs)
@@ -89,7 +107,8 @@ Applies when the change includes Go tests. Rules are reconciled in `wiki/tier3-w
 - wiki/tier3-working/python-testing/thea-style-guide.md
 - wiki/tier3-working/golang-testing/overview.md
 - wiki/tier3-working/golang/toolchain.md
+- wiki/tier3-working/typescript-frontend-testing/overview.md
 
 ## Source
 
-SWEBOK V4, KA5 (Testing), KA12 (Quality). "Working Effectively with Legacy Code" (Feathers, 2004). Hypothesis documentation (hypothesis.readthedocs.io). mutmut documentation (github.com/boxed/mutmut). Go test style is reconciled in `wiki/tier3-working/golang-testing/overview.md` from the summaries in `references/golang-testing/`.
+SWEBOK V4, KA5 (Testing), KA12 (Quality). "Working Effectively with Legacy Code" (Feathers, 2004). Hypothesis documentation (hypothesis.readthedocs.io). mutmut documentation (github.com/boxed/mutmut). Go test style is reconciled in `wiki/tier3-working/golang-testing/overview.md` from the summaries in `references/golang-testing/`. TypeScript and frontend test style is reconciled in `wiki/tier3-working/typescript-frontend-testing/overview.md` from the summaries in `references/typescript-frontend-testing/`.

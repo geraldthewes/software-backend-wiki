@@ -193,6 +193,7 @@ def test_validate_email_never_crashes(email: str) -> None:
 - `wiki/tier3-working/python-testing/hitchhikers-guide.md`
 - `wiki/tier3-working/python/pytest-patterns.md`
 - `wiki/tier3-working/golang-testing/fuzzing.md`
+- `wiki/tier3-working/typescript-frontend-testing/vitest-testing-in-practice.md`
 
 ## Source
 

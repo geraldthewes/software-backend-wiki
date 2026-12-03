@@ -48,6 +48,7 @@ A common failure mode: 90% line coverage achieved with shallow assertions, where
 - `wiki/tier3-working/python-testing/overview.md`
 - `wiki/tier3-working/python/pytest-patterns.md`
 - `wiki/tier3-working/golang-testing/overview.md`
+- `wiki/tier3-working/typescript-frontend-testing/overview.md`
 
 ## Source
 

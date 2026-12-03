@@ -16,6 +16,7 @@
 | Write tests | `wiki/tier1-sources/swebok-v4/ka05-testing.md` | `checklists/testing-review.md` |
 | Write Python tests | `wiki/tier3-working/python-testing/overview.md` | `checklists/testing-review.md` |
 | Write Go tests | `wiki/tier3-working/golang-testing/overview.md` | `checklists/testing-review.md` |
+| Write TypeScript or frontend tests | `wiki/tier3-working/typescript-frontend-testing/overview.md` | `checklists/testing-review.md` |
 | Security review | `wiki/tier1-sources/swebok-v4/ka13-security.md` + `owasp/top10-2021-overview.md` | `checklists/security-review.md` |
 | Code review | `wiki/tier1-sources/swebok-v4/ka12-quality.md` + `wiki/tier2-core/code-review-method/overview.md` | `checklists/code-review.md` |
 | Review with Google's engineering practices | `wiki/tier2-core/google-eng-practices/overview.md` | `checklists/code-review.md` |
@@ -253,6 +254,24 @@
 | `wiki/tier3-working/golang-testing/add-a-test.md` | Add a Test | _test.go, Test signature, go test -v |
 | `wiki/tier3-working/golang-testing/testable-examples.md` | Testable Examples | Example functions, Output comment, whole-file |
 | `wiki/tier3-working/golang-testing/cover.md` | The Cover Story | go test -cover, statement coverage, not a branch gate |
+| `wiki/tier3-working/typescript-frontend-testing/overview.md` | TypeScript and Frontend Testing | role queries, MSW, Vitest, Playwright, trophy loses to the pyramid |
+| `wiki/tier3-working/typescript-frontend-testing/testing-library-principles.md` | Testing Library Principles | DOM nodes, not component instances |
+| `wiki/tier3-working/typescript-frontend-testing/testing-library-queries.md` | Testing Library Queries | get, query, find, role first, screen |
+| `wiki/tier3-working/typescript-frontend-testing/write-tests.md` | Write Tests, Mostly Integration | mock less, 70% figure is not a gate |
+| `wiki/tier3-working/typescript-frontend-testing/testing-trophy.md` | Testing Trophy | static, unit, integration, end to end |
+| `wiki/tier3-working/typescript-frontend-testing/rtl-common-mistakes.md` | React Testing Library Mistakes | user-event, query only for absence, jest-dom |
+| `wiki/tier3-working/typescript-frontend-testing/testing-implementation-details.md` | Testing Implementation Details | two users, no enzyme, no state() |
+| `wiki/tier3-working/typescript-frontend-testing/webdev-testing-types.md` | web.dev Test Types | smoke, visual, regression, names are loose |
+| `wiki/tier3-working/typescript-frontend-testing/webdev-what-to-test.md` | web.dev What to Test | use cases, opaque box, bug-first |
+| `wiki/tier3-working/typescript-frontend-testing/webdev-component-testing.md` | web.dev Component Testing | providers and MSW, fetch stub rejected |
+| `wiki/tier3-working/typescript-frontend-testing/webdev-static-analysis.md` | web.dev Static Analysis | ESLint, strict, noImplicitAny |
+| `wiki/tier3-working/typescript-frontend-testing/vitest-testing-in-practice.md` | Vitest Testing in Practice | one behavior, fast-check, contract |
+| `wiki/tier3-working/typescript-frontend-testing/vitest-testing-types.md` | Vitest Type Tests | test-d.ts, --typecheck, toExtend |
+| `wiki/tier3-working/typescript-frontend-testing/tsd.md` | tsd | public .d.ts, expectType is strict |
+| `wiki/tier3-working/typescript-frontend-testing/playwright.md` | Playwright Best Practices | getByRole, web-first expect, traces |
+| `wiki/tier3-working/typescript-frontend-testing/cypress.md` | Cypress Best Practices | cy.env, no numeric wait, data-cy is not the default elsewhere |
+| `wiki/tier3-working/typescript-frontend-testing/msw.md` | Mock Service Worker | happy path, server.use, resetHandlers |
+| `wiki/tier3-working/typescript-frontend-testing/storybook-interaction-tests.md` | Storybook Interaction Tests | play, canvas, Vitest addon |
 | `wiki/tier3-working/database-patterns/overview.md` | Database Patterns | ORM, repository, migrations, connection pool |
 | `wiki/tier3-working/database-patterns/repository-pattern.md` | Repository Pattern | persistence abstraction, domain separation |
 | `wiki/tier3-working/database-patterns/migrations.md` | Database Migrations | alembic, golang-migrate, schema versioning |
@@ -604,6 +623,18 @@ Alphabetical. Each term → primary wiki page. Use Ctrl+F / grep to find a term 
 | table-driven test (Go) | `tier3-working/golang-testing/table-driven-tests.md` | `tier3-working/golang-testing/overview.md` |
 | testable example (Go) | `tier3-working/golang-testing/testable-examples.md` | `tier3-working/golang-testing/testing-package.md` |
 | Go statement coverage | `tier3-working/golang-testing/cover.md` | `tier1-sources/swebok-v4/ka05-testing.md` |
+| TypeScript testing | `tier3-working/typescript-frontend-testing/overview.md` | `tier1-sources/swebok-v4/ka05-testing.md` |
+| frontend testing | `tier3-working/typescript-frontend-testing/overview.md` | `tier2-core/testing-strategies/test-pyramid.md` |
+| Testing Library | `tier3-working/typescript-frontend-testing/testing-library-queries.md` | `tier3-working/typescript-frontend-testing/testing-library-principles.md` |
+| getByRole | `tier3-working/typescript-frontend-testing/testing-library-queries.md` | `tier3-working/typescript-frontend-testing/playwright.md` |
+| testing trophy | `tier3-working/typescript-frontend-testing/testing-trophy.md` | `tier2-core/testing-strategies/test-pyramid.md` |
+| Vitest | `tier3-working/typescript-frontend-testing/vitest-testing-in-practice.md` | `tier3-working/typescript-frontend-testing/vitest-testing-types.md` |
+| fast-check | `tier3-working/typescript-frontend-testing/vitest-testing-in-practice.md` | `tier2-core/testing-strategies/property-based-testing.md` |
+| tsd | `tier3-working/typescript-frontend-testing/tsd.md` | `tier3-working/typescript-frontend-testing/vitest-testing-types.md` |
+| Playwright | `tier3-working/typescript-frontend-testing/playwright.md` | `tier2-core/testing-strategies/test-pyramid.md` |
+| Cypress | `tier3-working/typescript-frontend-testing/cypress.md` | `tier3-working/typescript-frontend-testing/playwright.md` |
+| Mock Service Worker | `tier3-working/typescript-frontend-testing/msw.md` | `tier3-working/typescript-frontend-testing/webdev-component-testing.md` |
+| Storybook interaction test | `tier3-working/typescript-frontend-testing/storybook-interaction-tests.md` | `tier3-working/typescript-frontend-testing/testing-library-queries.md` |
 | Threat modeling | `tier2-core/security-practices/threat-modeling.md` | `tier1-sources/swebok-v4/ka13-security.md` |
 | Timeout pattern | `tier2-core/distributed-systems/resilience-patterns.md` | — |
 | TLS | `tier1-sources/owasp/a02-cryptographic-failures.md` | `tier2-core/security-practices/zero-trust.md` |
@@ -653,6 +684,7 @@ Alphabetical. Each term → primary wiki page. Use Ctrl+F / grep to find a term 
 | `orosz-how-to-make-good-code-reviews-better.md` | `wiki/tier2-core/code-review-good-to-better/overview.md` |
 | `python-testing/` | `wiki/tier3-working/python-testing/` (7 pages) and `wiki/tier3-working/python/pytest-patterns.md`. Summaries, not reproductions. Tier 1 and Tier 2 testing pages win on pyramid levels, coverage targets, Hypothesis, and mutation testing |
 | `golang-testing/` | `wiki/tier3-working/golang-testing/` (17 pages). Summaries, not reproductions. SWEBOK KA5 and Tier 2 testing pages win on pyramid levels, coverage numbers, properties, and mutation score. Uber's `testify` samples are rejected. Go versions before 1.22 for loop capture, and the Go 1.24 `synctest` experiment, are historical |
+| `typescript-frontend-testing/` | `wiki/tier3-working/typescript-frontend-testing/` (18 pages). Summaries, not reproductions. SWEBOK KA5 and Tier 2 testing pages win on pyramid levels, coverage numbers, properties, and mutation score. The testing trophy does not replace the pyramid for service or domain code. Cypress `data-*` defaults do not apply to Testing Library or Playwright. Enzyme and the web.dev `fetch` stub are rejected |
 | `software-design-practices/` | `wiki/tier3-working/software-design-practices/` (9 pages). Summaries, not reproductions. The Manning book text and Refactoring.Guru examples were not ingested. Real Python tutorial bodies linked from the category index were not ingested. SWEBOK, PEP 8, PEP 20, SOLID, GoF, architecture-patterns, and the testing pages win on conflict |
 
 ---

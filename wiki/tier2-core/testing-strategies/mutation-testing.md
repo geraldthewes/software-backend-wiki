@@ -223,6 +223,7 @@ Aim for both metrics: line coverage ensures all paths are exercised; mutation sc
 - `wiki/tier3-working/python-testing/overview.md`
 - `wiki/tier3-working/golang-testing/cover.md`
 - `wiki/tier3-working/golang-testing/overview.md`
+- `wiki/tier3-working/typescript-frontend-testing/overview.md`
 
 ## Source
 

@@ -1,0 +1,50 @@
+Testing Library Guiding Principles
+https://testing-library.com/docs/guiding-principles/
+
+Testing Library, About Queries
+https://testing-library.com/docs/queries/about/
+
+Write tests. Not too many. Mostly integration.
+https://kentcdodds.com/blog/write-tests
+
+Static vs Unit vs Integration vs E2E Testing for Frontend Apps
+https://kentcdodds.com/blog/static-vs-unit-vs-integration-vs-e2e-tests
+
+Common mistakes with React Testing Library
+https://kentcdodds.com/blog/common-mistakes-with-react-testing-library
+
+Testing Implementation Details
+https://kentcdodds.com/blog/testing-implementation-details
+
+web.dev Learn Testing
+https://web.dev/learn/testing
+
+web.dev, What to test and your approach
+https://web.dev/learn/testing/get-started/what-to-test
+
+web.dev, Component testing in practice
+https://web.dev/learn/testing/get-started/component-testing
+
+web.dev, Static analysis
+https://web.dev/learn/testing/get-started/static-analysis
+
+Vitest, Testing in Practice
+https://vitest.dev/guide/learn/testing-in-practice
+
+Vitest, Testing Types
+https://vitest.dev/guide/testing-types
+
+tsd, Check TypeScript type definitions
+https://github.com/tsdjs/tsd
+
+Playwright Best Practices
+https://playwright.dev/docs/best-practices
+
+Cypress best practices
+https://docs.cypress.io/app/core-concepts/best-practices
+
+Mock Service Worker best practices
+https://mswjs.io/guides/best-practices/
+
+Storybook interaction tests
+https://storybook.js.org/docs/writing-tests/interaction-testing
