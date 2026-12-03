@@ -188,6 +188,15 @@
 | python-testing/async-squad | CONFLICTS_WITH | ka05-testing | Its 80% coverage gate loses to KA5 unit-level statement >90% and branch >80% |
 | testing-review checklist | ENFORCES | python-testing/overview | Python style section of the checklist is the overview's scan |
 | testing-review checklist | ENFORCES | python-testing/thea-style-guide | Autospec, outcome assertions, and factory-vs-fixture are checklist items |
+| golang-testing/overview | EXTENDS | ka05-testing | Go testing habits implement KA5; KA5 wins on coverage targets, test levels, and mutation score |
+| golang-testing/overview | REQUIRES | test-pyramid | Pyramid levels stay. A synctest bubble and an in-memory fake do not turn an integration test into a unit test |
+| golang-testing/overview | COMPLEMENTS | property-based-testing | Native fuzzing searches for a failing input by coverage. A stated property, including one written with rapid, stays on the Tier 2 page |
+| golang-testing/overview | COMPLEMENTS | mutation-testing | go test -cover reports statements. Mutation score stays on the Tier 2 page |
+| golang-testing/testing-package | IMPLEMENTS | golang-testing/overview | Package testing mechanics for the reconciled practices |
+| golang-testing/uber-test-tables | CONFLICTS_WITH | golang-testing/overview | testify samples lose to testing and cmp. The give/want table shape is kept |
+| golang-testing/cover | CONFLICTS_WITH | ka05-testing | The post's 42.9% example and its definitional "80% of statements" lose to KA5 unit-level statement coverage above 90% and branch coverage above 80% |
+| golang/toolchain | COMPLEMENTS | golang-testing/overview | The toolchain page owns the go test flags. Failure style, fuzzing, synctest, and cmp live on the testing pages |
+| testing-review checklist | ENFORCES | golang-testing/overview | The Go style section of the checklist is the overview's scan |
 | software-design-practices/overview | EXTENDS | ka03-design | Module-design habits implement KA3; KA3, SOLID, and the GoF pages win on conflict |
 | software-design-practices/overview | EXTENDS | ka04-construction | Signature, error, and style habits implement KA4; PEP 8 and PEP 20 win on conflict |
 | software-design-practices/overview | REQUIRES | solid-principles/overview | Cohesion, coupling, and dependency direction stay on the SOLID pages |
@@ -249,7 +258,8 @@ These are the recommended reading sequences for common agent tasks. Follow in or
 3. wiki/tier3-working/golang/idioms.md                     # Effective Go patterns, error handling
 4. wiki/tier3-working/golang/concurrency.md                # goroutines, channels, sync
 5. wiki/tier3-working/golang/toolchain.md                  # Build, test, lint workflow
-6. wiki/tier3-working/checklists/pre-commit.md             # Apply before every commit
+6. wiki/tier3-working/golang-testing/overview.md           # When the change includes tests; KA5 and Tier 2 win
+7. wiki/tier3-working/checklists/pre-commit.md             # Apply before every commit
 ```
 
 ### "Test a Module"
@@ -260,6 +270,17 @@ These are the recommended reading sequences for common agent tasks. Follow in or
 4. wiki/tier2-core/testing-strategies/mutation-testing.md             # Verify suite quality
 5. wiki/tier3-working/python-testing/overview.md                      # Python habits; Tier 1 and Tier 2 win conflicts
 6. wiki/tier3-working/python/pytest-patterns.md                       # pytest mechanics
+7. wiki/tier3-working/checklists/testing-review.md                    # Apply before PR
+```
+
+### "Test a Go Module"
+```
+1. wiki/tier1-sources/swebok-v4/ka05-testing.md                       # Testing theory and strategy
+2. wiki/tier2-core/testing-strategies/test-pyramid.md                 # Proportion and type
+3. wiki/tier2-core/testing-strategies/property-based-testing.md       # Stated properties; rapid stays here
+4. wiki/tier2-core/testing-strategies/mutation-testing.md             # Verify suite quality
+5. wiki/tier3-working/golang-testing/overview.md                      # Go habits; Tier 1 and Tier 2 win conflicts
+6. wiki/tier3-working/golang/toolchain.md                             # go test flags, including -race and -cover
 7. wiki/tier3-working/checklists/testing-review.md                    # Apply before PR
 ```
 
@@ -413,4 +434,4 @@ These are the recommended reading sequences for common agent tasks. Follow in or
 ---
 
 *This file is part of the software-backend-wiki. Update when new entities or relationships are added.*
-*Last updated: 2026-07-09 (xdg-base-directory added)*
+*Last updated: 2026-12-03 (golang-testing added)*

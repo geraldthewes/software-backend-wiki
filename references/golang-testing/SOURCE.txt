@@ -1,0 +1,120 @@
+Go testing best-practices ingest
+Captured: 2026-12-03
+Method: structured summaries for wiki re-synthesis. These files are not reproductions of the articles.
+URL list: golang-testing-references.txt at the repository root.
+
+Sources
+1. test-comments.md
+   https://go.dev/wiki/TestComments
+   Go Wiki, "Go Test Comments". Supplement to Go Code Review Comments.
+   © The Go Authors. BSD-3-Clause. https://go.dev/LICENSE
+   Summary only.
+
+2. table-driven-tests.md
+   https://go.dev/wiki/TableDrivenTests
+   Go Wiki, "TableDrivenTests".
+   © The Go Authors. BSD-3-Clause.
+   Summary only. The page's loop-variable capture is marked as Go < 1.22.
+
+3. subtests.md
+   https://go.dev/blog/subtests
+   Marcel van Lohuizen, "Using Subtests and Sub-benchmarks". Go Blog, 2016-10-03. Go 1.7.
+   © The Go Authors. BSD-3-Clause.
+   Summary only. The range-variable capture is historical for modules whose go version is 1.22 or newer.
+
+4. testing-package.md
+   https://pkg.go.dev/testing
+   Package testing documentation, rendered for go1.27.4 (linux/amd64 build context on pkg.go.dev).
+   © The Go Authors. BSD-3-Clause.
+   Summary of the contract an agent needs. The full method index was not copied.
+
+5. faq-assertions.md
+   https://go.dev/doc/faq#assertions
+   Also the testing-framework answer at https://go.dev/doc/faq#testing_framework
+   Go FAQ, "Why does Go not have assertions?" and "Where is my favorite helper function for testing?"
+   © The Go Authors. BSD-3-Clause.
+   Summary only. The rest of the FAQ was not ingested.
+
+6. google-useful-test-failures.md
+   https://google.github.io/styleguide/go/decisions#useful-test-failures
+   Google Go Style Decisions. Normative for Google style, subordinate to the core Go style guide.
+   The testing decisions that follow the anchor were included: Useful test failures, and Test structure
+   (subtests, table-driven tests, helpers, test package, use package testing).
+   The rest of the decisions document (naming, imports, commentary, generics) was not ingested,
+   except where a testing section cites it.
+   © Google. The styleguide gh-pages LICENSE is CC BY 3.0 Unported.
+   https://creativecommons.org/licenses/by/3.0/
+   Summary only.
+
+7. google-style-tests.md
+   https://google.github.io/styleguide/go/best-practices#tests
+   Google Go Style Best Practices, "Tests". The document says it is neither normative nor canonical.
+   The Tests section was ingested. The earlier "Test double and helper packages" naming section
+   was summarized because the Tests section depends on it. The rest of the best-practices
+   document was not ingested.
+   © Google. CC BY 3.0 Unported.
+   Summary only.
+
+8. uber-test-tables.md
+   https://github.com/uber-go/guide/blob/master/src/test-table.md
+   Uber Go Style Guide, "Test Tables".
+   © Uber Technologies, Inc. Apache-2.0. https://github.com/uber-go/guide/blob/master/LICENSE
+   Summary only. The page's testify assertions conflict with the Go Wiki and Google style.
+   Its loop-variable capture is historical for Go 1.22+.
+
+9. fuzzing.md
+   https://go.dev/doc/security/fuzz/
+   Go documentation, "Go Fuzzing". Native fuzzing since Go 1.18.
+   © The Go Authors. BSD-3-Clause.
+   Summary only. The linked fuzz tutorial body was not fetched.
+
+10. race-detector.md
+    https://go.dev/doc/articles/race_detector
+    Go documentation, "Data Race Detector".
+    © The Go Authors. BSD-3-Clause.
+    Summary only. The article still prints the legacy // +build constraint.
+
+11. testing-time.md
+    https://go.dev/blog/testing-time
+    Damien Neil, "Testing Time (and other asynchronicities)". Go Blog, 2025-08-26.
+    Describes testing/synctest as it shipped in Go 1.25.
+    © The Go Authors. BSD-3-Clause.
+    Summary only. synctest.Sleep, added in Go 1.27, is recorded on the package page, not here.
+
+12. synctest.md
+    https://pkg.go.dev/testing/synctest
+    Package testing/synctest, rendered against go1.27.4.
+    Test added in go1.25.0. Sleep added in go1.27.0.
+    © The Go Authors. BSD-3-Clause.
+    Summary only.
+
+13. go-cmp.md
+    https://pkg.go.dev/github.com/google/go-cmp/cmp
+    Package cmp, docs referencing module v0.7.0 for cmpopts links.
+    Intended for tests. Maintained by the Go team; not in the standard library.
+    pkg.go.dev marks the module redistributable. Repository: github.com/google/go-cmp.
+    Summary only. Example listings were not copied.
+
+14. add-a-test.md
+    https://go.dev/doc/tutorial/add-a-test
+    Go tutorial, "Add a test". Part of the create-a-module tutorial.
+    © The Go Authors. BSD-3-Clause.
+    Summary only. The surrounding tutorial steps were not ingested.
+
+15. testable-examples.md
+    https://go.dev/blog/examples
+    Andrew Gerrand, "Testable Examples in Go". Go Blog, 2015-05-07.
+    © The Go Authors. BSD-3-Clause.
+    Summary only. Current package docs add "Unordered output:", which this 2015 post does not mention.
+
+16. cover.md
+    https://go.dev/blog/cover
+    Rob Pike, "The cover story". Go Blog, 2013-12-02. Go 1.2 coverage tool.
+    © The Go Authors. BSD-3-Clause.
+    Summary only. The 42.9% figure in the post is an example of a weak suite, not a target.
+
+Read-only after ingest. Re-synthesize wiki/tier3-working/golang-testing/ from these summaries.
+Do not paste the articles into the wiki.
+
+Tier: 3 (working Go guides). They do not override SWEBOK KA5 or wiki/tier2-core/testing-strategies/.
+Official go.dev material and Google's testing decisions outrank Uber's testify examples inside this tier.

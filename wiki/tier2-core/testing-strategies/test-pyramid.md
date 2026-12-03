@@ -199,6 +199,7 @@ def test_repository_persists_and_retrieves_order(db_session):
 - `wiki/tier1-sources/swebok-v4/ka05-testing.md`
 - `wiki/tier3-working/python-testing/overview.md`
 - `wiki/tier3-working/python-testing/thea-style-guide.md`
+- `wiki/tier3-working/golang-testing/overview.md`
 
 ## Source
 

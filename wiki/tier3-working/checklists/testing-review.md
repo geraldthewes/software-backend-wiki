@@ -54,6 +54,23 @@ Applies when the change includes Python tests. Rules are reconciled in `wiki/tie
 - [ ] Unit-level coverage for owned code meets KA5 (statement above 90%, branch above 80%). The gate is not a flat 80%, and tests were not added only to move the percentage
 - [ ] Doctests, if present, run with the suite and do not replace edge-case tests
 
+## Go Test Style
+
+Applies when the change includes Go tests. Rules are reconciled in `wiki/tier3-working/golang-testing/overview.md`. SWEBOK KA5 and the Tier 2 testing pages win on levels, coverage numbers, properties, and mutation score. `go test -cover` reports statement coverage. It does not replace the branch target.
+
+- [ ] The file ends in `_test.go`. The `Test` name states the behavior and the condition
+- [ ] The failure names the function and the input, and prints got before want
+- [ ] Shared cases are a table of `t.Run` subtests. The name is readable and contains no slash
+- [ ] A mismatch uses `t.Error`. `t.Fatal` is for setup, or for a subtest that cannot continue, and it runs on the test goroutine
+- [ ] Structs, slices, and maps use `cmp.Diff(want, got)` with the legend `(-want +got)`. New tests do not call `reflect.DeepEqual`
+- [ ] The change does not add `testify`, goconvey, or an assert helper
+- [ ] Errors are checked with `errors.Is`, `errors.As`, or a nil check. The test does not classify an error by its string
+- [ ] The test does not wait with a real `time.Sleep`. Asynchronous time on Go 1.25 or newer uses `testing/synctest`, and the bubble does not dial a real network
+- [ ] Parser and decoder tests keep a property (`rapid` or an equivalent invariant). A `FuzzXxx` target, when present, has seeds that `go test` runs, and a fuzz job in CI sets `-fuzztime`
+- [ ] CI runs the race detector
+- [ ] An `Example` has an output comment, or it is compile-only on purpose
+- [ ] Unit-level coverage for owned code meets KA5 (statement above 90%, branch above 80%). The percentage from `go test -cover` is not treated as the branch target, and tests were not added only to move it
+
 ## CI Integration
 
 - [ ] All tests run automatically on every push (not just on PRs)
@@ -70,7 +87,9 @@ Applies when the change includes Python tests. Rules are reconciled in `wiki/tie
 - wiki/tier3-working/python-testing/overview.md
 - wiki/tier3-working/python/pytest-patterns.md
 - wiki/tier3-working/python-testing/thea-style-guide.md
+- wiki/tier3-working/golang-testing/overview.md
+- wiki/tier3-working/golang/toolchain.md
 
 ## Source
 
-SWEBOK V4, KA5 (Testing), KA12 (Quality). "Working Effectively with Legacy Code" (Feathers, 2004). Hypothesis documentation (hypothesis.readthedocs.io). mutmut documentation (github.com/boxed/mutmut).
+SWEBOK V4, KA5 (Testing), KA12 (Quality). "Working Effectively with Legacy Code" (Feathers, 2004). Hypothesis documentation (hypothesis.readthedocs.io). mutmut documentation (github.com/boxed/mutmut). Go test style is reconciled in `wiki/tier3-working/golang-testing/overview.md` from the summaries in `references/golang-testing/`.

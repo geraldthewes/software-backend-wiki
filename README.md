@@ -38,6 +38,7 @@ wiki/
 | Security practices (Pyscg, STRIDE, Zero Trust) | 4 |
 | Python best practices | 5 |
 | Go best practices | 4 |
+| Go testing practices (go test, Google style, Uber tables) | 17 |
 | Database patterns | 4 |
 | API design (REST, OpenAPI, gRPC) | 4 |
 | Observability (logging, metrics, SLO/SLI) | 4 |
@@ -45,7 +46,9 @@ wiki/
 | Google engineering practices (code review) | 11 |
 | Good-to-better code reviews (Orosz) | 1 |
 | Worked examples (executable Python code) | 3 |
-| **Total** | **109** |
+| **Total** | **187** |
+
+The total counts every markdown file under `wiki/`. The rows name the areas this table calls out, and earlier areas are only partly listed, so the row counts add up to less than the total.
 
 ## Extending the Wiki
 
@@ -93,5 +96,9 @@ This wiki synthesizes and summarizes content from authoritative third-party sour
 - **Refactoring.Guru, "Design Patterns in Python"** — © Refactoring.Guru. [refactoring.guru/design-patterns/python](https://refactoring.guru/design-patterns/python). Catalog summary only. Code examples were not ingested.
 - **"30 best practices for software development and testing"** — Michael Foord, Opensource.com. Licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [opensource.com](https://opensource.com/article/17/5/30-best-practices-software-development-and-testing). Structured summary only.
 - **Wikipedia, "Coding best practices"** — Licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [en.wikipedia.org](https://en.wikipedia.org/wiki/Coding_best_practices). Structured summary only. The article is a weakly cited survey and does not override SWEBOK.
+- **Go documentation, wiki, blog, and package docs** used for testing (Test Comments, TableDrivenTests, subtests, `testing`, the FAQ answers on assertions, fuzzing, the race detector, Testing Time, `testing/synctest`, the add-a-test tutorial, testable examples, and The cover story) — © The Go Authors. Licensed [BSD-3-Clause](https://go.dev/LICENSE). Structured summaries only. Package docs were rendered for go1.27.4.
+- **Google Go Style Decisions and Best Practices**, testing sections only — © Google. Licensed [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). [google.github.io/styleguide/go](https://google.github.io/styleguide/go/). Decisions are normative inside Google's style set and subordinate to the core style guide. Best practices are neither normative nor canonical. Structured summaries only. The rest of each document was not ingested.
+- **Uber Go Style Guide, "Test Tables"** — © Uber Technologies, Inc. Licensed [Apache-2.0](https://github.com/uber-go/guide/blob/master/LICENSE). [github.com/uber-go/guide](https://github.com/uber-go/guide/blob/master/src/test-table.md). Structured summary only. The page's `testify` assertions are rejected.
+- **github.com/google/go-cmp/cmp** — package documentation at [pkg.go.dev](https://pkg.go.dev/github.com/google/go-cmp/cmp). pkg.go.dev marks the module redistributable. Not part of the standard library. Structured summary only. Example programs were not copied.
 
 The summaries and wiki pages in this repository are transformative works for educational purposes. No claim of ownership is made over the original standards, specifications, or publications referenced herein.

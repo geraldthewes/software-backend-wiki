@@ -53,6 +53,7 @@ For each task type, read the listed files **in order** before producing output:
 | **Write Python code** | `wiki/tier1-sources/swebok-v4/ka04-construction.md` | `wiki/tier1-sources/python-peps/pep-008-style.md`, `wiki/tier1-sources/python-peps/pep-484-type-hints.md`, `wiki/tier3-working/software-design-practices/overview.md`, `wiki/tier3-working/python/idioms.md` | `wiki/tier3-working/checklists/pre-commit.md` |
 | **Write Go code** | `wiki/tier1-sources/swebok-v4/ka04-construction.md` | `wiki/tier3-working/golang/idioms.md`, `wiki/tier3-working/golang/toolchain.md` | `wiki/tier3-working/checklists/pre-commit.md` |
 | **Write tests** | `wiki/tier1-sources/swebok-v4/ka05-testing.md` | `wiki/tier2-core/testing-strategies/test-pyramid.md`, `wiki/tier2-core/testing-strategies/property-based-testing.md`, `wiki/tier3-working/python-testing/overview.md`, `wiki/tier3-working/python/pytest-patterns.md` | `wiki/tier3-working/checklists/testing-review.md` |
+| **Write Go tests** | `wiki/tier1-sources/swebok-v4/ka05-testing.md` | `wiki/tier2-core/testing-strategies/test-pyramid.md`, `wiki/tier2-core/testing-strategies/property-based-testing.md`, `wiki/tier3-working/golang-testing/overview.md`, `wiki/tier3-working/golang/toolchain.md` | `wiki/tier3-working/checklists/testing-review.md` |
 | **Security review** | `wiki/tier1-sources/swebok-v4/ka13-security.md` | `wiki/tier1-sources/owasp/top10-2021-overview.md`, `wiki/tier2-core/security-practices/python-pyscg.md` | `wiki/tier3-working/checklists/security-review.md` |
 | **Code review** | `wiki/tier1-sources/swebok-v4/ka12-quality.md` | `wiki/tier2-core/code-review-method/overview.md`, `wiki/tier2-core/code-review-method/triggers.md`, `wiki/tier2-core/google-eng-practices/overview.md`, `wiki/tier2-core/google-eng-practices/review-standard.md`, `wiki/tier2-core/google-eng-practices/what-to-look-for.md`, `wiki/tier2-core/code-review-good-to-better/overview.md`, `wiki/tier3-working/checklists/code-review.md` | `wiki/tier3-working/checklists/security-review.md` |
 | **Prepare a change for review** | `wiki/tier1-sources/swebok-v4/ka08-config-management.md` | `wiki/tier2-core/google-eng-practices/small-cls.md`, `wiki/tier2-core/google-eng-practices/cl-descriptions.md`, `wiki/tier2-core/conventional-commits/overview.md`, `wiki/tier2-core/google-eng-practices/handling-comments.md` | `wiki/tier3-working/checklists/pre-commit.md` |
@@ -180,8 +181,9 @@ These paths are defined in full in `KNOWLEDGE_GRAPH.md`. Abbreviated here for qu
 | Design a new service | ka02 → ka03 → solid-principles → twelve-factor-app → software-design-practices → design-review |
 | Design a Python module | ka03 → solid-principles → design-patterns → software-design-practices → functional-core → design-review |
 | Write production Python | ka04 → pep-008 → pep-484 → software-design-practices → python/idioms → pre-commit |
-| Write production Go | ka04 → golang/idioms → golang/toolchain → pre-commit |
+| Write production Go | ka04 → golang/idioms → golang/toolchain → golang-testing/overview → pre-commit |
 | Test a module | ka05 → test-pyramid → property-based-testing → mutation-testing → python-testing/overview → pytest-patterns → testing-review |
+| Test a Go module | ka05 → test-pyramid → property-based-testing → mutation-testing → golang-testing/overview → golang/toolchain → testing-review |
 | Security audit | ka13 → owasp/top10 → python-pyscg → security-review |
 | Review a PR | ka12 → code-review-method → triggers → google-eng-practices → code-review-good-to-better → code-review checklist → security-review |
 | Prepare a change for review | ka08 → google-eng-practices/small-cls → cl-descriptions → conventional-commits → handling-comments → pre-commit |
@@ -200,4 +202,4 @@ These paths are defined in full in `KNOWLEDGE_GRAPH.md`. Abbreviated here for qu
 ---
 
 *This file is part of the software-backend-wiki. Maintained by LLM agents; Tier 1 changes require human approval.*
-*Last updated: 2026-11-09*
+*Last updated: 2026-12-03*

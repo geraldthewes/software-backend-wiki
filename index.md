@@ -15,6 +15,7 @@
 | Write Go | `wiki/tier1-sources/swebok-v4/ka04-construction.md` + `golang/idioms.md` | `checklists/pre-commit.md` |
 | Write tests | `wiki/tier1-sources/swebok-v4/ka05-testing.md` | `checklists/testing-review.md` |
 | Write Python tests | `wiki/tier3-working/python-testing/overview.md` | `checklists/testing-review.md` |
+| Write Go tests | `wiki/tier3-working/golang-testing/overview.md` | `checklists/testing-review.md` |
 | Security review | `wiki/tier1-sources/swebok-v4/ka13-security.md` + `owasp/top10-2021-overview.md` | `checklists/security-review.md` |
 | Code review | `wiki/tier1-sources/swebok-v4/ka12-quality.md` + `wiki/tier2-core/code-review-method/overview.md` | `checklists/code-review.md` |
 | Review with Google's engineering practices | `wiki/tier2-core/google-eng-practices/overview.md` | `checklists/code-review.md` |
@@ -235,6 +236,23 @@
 | `wiki/tier3-working/golang/idioms.md` | Go Idioms | error wrapping, interfaces, defer, named returns |
 | `wiki/tier3-working/golang/concurrency.md` | Go Concurrency | goroutines, channels, WaitGroup, select, context |
 | `wiki/tier3-working/golang/toolchain.md` | Go Toolchain | go build, go test, golangci-lint, go mod |
+| `wiki/tier3-working/golang-testing/overview.md` | Go Testing Best Practices | tables, cmp, synctest, fuzz, race detector, KA5 wins |
+| `wiki/tier3-working/golang-testing/test-comments.md` | Go Test Comments | got before want, cmp.Diff, t.Error, no assert |
+| `wiki/tier3-working/golang-testing/table-driven-tests.md` | Table-Driven Tests | slice of cases, t.Run, Go 1.22 loop variables |
+| `wiki/tier3-working/golang-testing/subtests.md` | Subtests and Sub-benchmarks | t.Run, -run filter, grouped parallelism |
+| `wiki/tier3-working/golang-testing/testing-package.md` | testing Package | Test, Benchmark, Fuzz, Example, b.Loop, TestMain |
+| `wiki/tier3-working/golang-testing/faq-assertions.md` | Go FAQ on Assertions | no language assert, no test assert library |
+| `wiki/tier3-working/golang-testing/google-useful-test-failures.md` | Google Useful Test Failures | failure text, errors.Is, package foo_test, protocmp |
+| `wiki/tier3-working/golang-testing/google-style-tests.md` | Google Go Style Tests | helpers, real clients, t.Fatal and goroutines |
+| `wiki/tier3-working/golang-testing/uber-test-tables.md` | Uber Test Tables | give/want, split tables, testify rejected |
+| `wiki/tier3-working/golang-testing/fuzzing.md` | Go Fuzzing | FuzzXxx, seeds, -fuzztime, since Go 1.18 |
+| `wiki/tier3-working/golang-testing/race-detector.md` | Data Race Detector | go test -race, GORACE, //go:build !race |
+| `wiki/tier3-working/golang-testing/testing-time.md` | Testing Time | fake clock, bubble, Go 1.25 synctest |
+| `wiki/tier3-working/golang-testing/synctest.md` | testing/synctest | Test, Wait, Sleep, durable block, Go 1.27 |
+| `wiki/tier3-working/golang-testing/go-cmp.md` | go-cmp | Equal, Diff, unexported fields, tests only |
+| `wiki/tier3-working/golang-testing/add-a-test.md` | Add a Test | _test.go, Test signature, go test -v |
+| `wiki/tier3-working/golang-testing/testable-examples.md` | Testable Examples | Example functions, Output comment, whole-file |
+| `wiki/tier3-working/golang-testing/cover.md` | The Cover Story | go test -cover, statement coverage, not a branch gate |
 | `wiki/tier3-working/database-patterns/overview.md` | Database Patterns | ORM, repository, migrations, connection pool |
 | `wiki/tier3-working/database-patterns/repository-pattern.md` | Repository Pattern | persistence abstraction, domain separation |
 | `wiki/tier3-working/database-patterns/migrations.md` | Database Migrations | alembic, golang-migrate, schema versioning |
@@ -406,7 +424,7 @@ Alphabetical. Each term → primary wiki page. Use Ctrl+F / grep to find a term 
 | Google engineering practices | `tier2-core/google-eng-practices/overview.md` | `tier2-core/google-eng-practices/review-standard.md` |
 | Gergely Orosz | `tier2-core/code-review-good-to-better/overview.md` | — |
 | golang-migrate | `tier3-working/database-patterns/migrations.md` | — |
-| goroutine | `tier3-working/golang/concurrency.md` | — |
+| goroutine | `tier3-working/golang/concurrency.md` | `tier3-working/golang-testing/race-detector.md` |
 | gRPC | `tier3-working/api-design/grpc.md` | — |
 | Hack / workaround | `tier2-core/code-review-method/overview.md` | — |
 | Hardcoded secrets | `tier1-sources/swebok-v4/ka13-security.md` | `tier2-core/security-practices/python-pyscg.md` |
@@ -577,6 +595,15 @@ Alphabetical. Each term → primary wiki page. Use Ctrl+F / grep to find a term 
 | spy (test double) | `tier3-working/python-testing/thea-style-guide.md` | — |
 | stub (test double) | `tier3-working/python-testing/thea-style-guide.md` | — |
 | tox | `tier3-working/python-testing/realpython-getting-started.md` | `tier3-working/python-testing/hitchhikers-guide.md` |
+| Go testing | `tier3-working/golang-testing/overview.md` | `tier1-sources/swebok-v4/ka05-testing.md` |
+| Go unit testing | `tier3-working/golang-testing/overview.md` | `tier2-core/testing-strategies/test-pyramid.md` |
+| go-cmp | `tier3-working/golang-testing/go-cmp.md` | `tier3-working/golang-testing/test-comments.md` |
+| go test -fuzz | `tier3-working/golang-testing/fuzzing.md` | `tier2-core/testing-strategies/property-based-testing.md` |
+| race detector | `tier3-working/golang-testing/race-detector.md` | `tier3-working/golang/toolchain.md` |
+| synctest | `tier3-working/golang-testing/synctest.md` | `tier3-working/golang-testing/testing-time.md` |
+| table-driven test (Go) | `tier3-working/golang-testing/table-driven-tests.md` | `tier3-working/golang-testing/overview.md` |
+| testable example (Go) | `tier3-working/golang-testing/testable-examples.md` | `tier3-working/golang-testing/testing-package.md` |
+| Go statement coverage | `tier3-working/golang-testing/cover.md` | `tier1-sources/swebok-v4/ka05-testing.md` |
 | Threat modeling | `tier2-core/security-practices/threat-modeling.md` | `tier1-sources/swebok-v4/ka13-security.md` |
 | Timeout pattern | `tier2-core/distributed-systems/resilience-patterns.md` | — |
 | TLS | `tier1-sources/owasp/a02-cryptographic-failures.md` | `tier2-core/security-practices/zero-trust.md` |
@@ -594,7 +621,7 @@ Alphabetical. Each term → primary wiki page. Use Ctrl+F / grep to find a term 
 | Value Object | `tier2-core/architecture-patterns/domain-model.md` | `tier2-core/architecture-patterns/aggregates.md` |
 | Version control | `tier1-sources/swebok-v4/ka08-config-management.md` | `tier2-core/engineering-playbook/source-control.md` |
 | Virtual environment | `tier3-working/python/overview.md` | — |
-| WaitGroup (Go) | `tier3-working/golang/concurrency.md` | — |
+| WaitGroup (Go) | `tier3-working/golang/concurrency.md` | `tier3-working/golang-testing/synctest.md` |
 | Working agreements | `tier2-core/engineering-playbook/agile-development.md` | — |
 | with statement | `tier3-working/python/idioms.md` | `tier2-core/security-practices/python-pyscg.md` |
 | XDG Base Directory | `tier2-core/xdg-base-directory/overview.md` | `tier2-core/twelve-factor-app/factors.md` |
@@ -625,9 +652,10 @@ Alphabetical. Each term → primary wiki page. Use Ctrl+F / grep to find a term 
 | `linus-torvalds-skill/SKILL.md` | `wiki/tier2-core/code-review-method/overview.md`, `wiki/tier2-core/code-review-method/triggers.md` |
 | `orosz-how-to-make-good-code-reviews-better.md` | `wiki/tier2-core/code-review-good-to-better/overview.md` |
 | `python-testing/` | `wiki/tier3-working/python-testing/` (7 pages) and `wiki/tier3-working/python/pytest-patterns.md`. Summaries, not reproductions. Tier 1 and Tier 2 testing pages win on pyramid levels, coverage targets, Hypothesis, and mutation testing |
+| `golang-testing/` | `wiki/tier3-working/golang-testing/` (17 pages). Summaries, not reproductions. SWEBOK KA5 and Tier 2 testing pages win on pyramid levels, coverage numbers, properties, and mutation score. Uber's `testify` samples are rejected. Go versions before 1.22 for loop capture, and the Go 1.24 `synctest` experiment, are historical |
 | `software-design-practices/` | `wiki/tier3-working/software-design-practices/` (9 pages). Summaries, not reproductions. The Manning book text and Refactoring.Guru examples were not ingested. Real Python tutorial bodies linked from the category index were not ingested. SWEBOK, PEP 8, PEP 20, SOLID, GoF, architecture-patterns, and the testing pages win on conflict |
 
 ---
 
 *This file is part of the software-backend-wiki. Updated whenever new pages are created.*
-*Last updated: 2026-11-09*
+*Last updated: 2026-12-03*

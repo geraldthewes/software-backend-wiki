@@ -1,0 +1,47 @@
+Go Test Comments
+https://go.dev/wiki/TestComments
+
+Table-Driven Tests
+https://go.dev/wiki/TableDrivenTests
+
+Using Subtests and Sub-benchmarks
+https://go.dev/blog/subtests
+
+testing package
+https://pkg.go.dev/testing
+
+Go FAQ on assertions
+https://go.dev/doc/faq#assertions
+
+Google Go Style Decisions, useful test failures
+https://google.github.io/styleguide/go/decisions#useful-test-failures
+
+Google Go Style Best Practices, tests
+https://google.github.io/styleguide/go/best-practices#tests
+
+Uber Go Style Guide, test tables
+https://github.com/uber-go/guide/blob/master/src/test-table.md
+
+Go Fuzzing
+https://go.dev/doc/security/fuzz/
+
+Data Race Detector
+https://go.dev/doc/articles/race_detector
+
+Testing Time
+https://go.dev/blog/testing-time
+
+testing/synctest package
+https://pkg.go.dev/testing/synctest
+
+go-cmp
+https://pkg.go.dev/github.com/google/go-cmp/cmp
+
+Add a test
+https://go.dev/doc/tutorial/add-a-test
+
+Testable Examples
+https://go.dev/blog/examples
+
+The cover story
+https://go.dev/blog/cover

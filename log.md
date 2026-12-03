@@ -280,3 +280,48 @@ Append-only record of all ingest, creation, and update events. Never edit or del
 | 2026-11-09 | UPDATE | wiki/tier2-core/solid-principles/overview.md | — | grok-4.7 | See Also: software-design-practices overview |
 | 2026-11-09 | UPDATE | wiki/tier3-working/python/functional-core.md | — | grok-4.7 | See Also: design-practices overview and NSLS-II principles |
 | 2026-11-09 | UPDATE | README.md | — | grok-4.7 | Third-party notices for the eight design sources. Book and catalog examples excluded |
+| 2026-12-03 | INGEST | references/golang-testing/SOURCE.txt | golang-testing-references.txt | grok-4.7 | Provenance for the Go testing ingest. Sixteen URLs. Summaries, not reproductions |
+| 2026-12-03 | INGEST | references/golang-testing/test-comments.md | https://go.dev/wiki/TestComments | grok-4.7 | Structured summary of Go Wiki Test Comments. BSD-3-Clause |
+| 2026-12-03 | INGEST | references/golang-testing/table-driven-tests.md | https://go.dev/wiki/TableDrivenTests | grok-4.7 | Structured summary. Loop-variable capture marked as Go before 1.22 |
+| 2026-12-03 | INGEST | references/golang-testing/subtests.md | https://go.dev/blog/subtests | grok-4.7 | Structured summary of Marcel van Lohuizen, 2016-10-03. Range capture is historical on Go 1.22+ |
+| 2026-12-03 | INGEST | references/golang-testing/testing-package.md | https://pkg.go.dev/testing | grok-4.7 | Contract summary of package testing rendered for go1.27.4. Method index not copied |
+| 2026-12-03 | INGEST | references/golang-testing/faq-assertions.md | https://go.dev/doc/faq#assertions | grok-4.7 | Structured summary of the assertions and testing-framework answers. Rest of the FAQ excluded |
+| 2026-12-03 | INGEST | references/golang-testing/google-useful-test-failures.md | https://google.github.io/styleguide/go/decisions#useful-test-failures | grok-4.7 | Testing sections only. CC BY 3.0. Remainder of the decisions document excluded |
+| 2026-12-03 | INGEST | references/golang-testing/google-style-tests.md | https://google.github.io/styleguide/go/best-practices#tests | grok-4.7 | Tests chapter plus test-double package naming. CC BY 3.0. Remainder excluded |
+| 2026-12-03 | INGEST | references/golang-testing/uber-test-tables.md | https://github.com/uber-go/guide/blob/master/src/test-table.md | grok-4.7 | Structured summary. Apache-2.0. testify assertions marked as rejected |
+| 2026-12-03 | INGEST | references/golang-testing/fuzzing.md | https://go.dev/doc/security/fuzz/ | grok-4.7 | Structured summary of native fuzzing since Go 1.18. Fuzz tutorial body not fetched |
+| 2026-12-03 | INGEST | references/golang-testing/race-detector.md | https://go.dev/doc/articles/race_detector | grok-4.7 | Structured summary. Legacy // +build !race line marked historical |
+| 2026-12-03 | INGEST | references/golang-testing/testing-time.md | https://go.dev/blog/testing-time | grok-4.7 | Structured summary of Damien Neil, 2025-08-26. synctest.Sleep is on the package page |
+| 2026-12-03 | INGEST | references/golang-testing/synctest.md | https://pkg.go.dev/testing/synctest | grok-4.7 | API summary rendered for go1.27.4. Test since 1.25.0, Sleep since 1.27.0 |
+| 2026-12-03 | INGEST | references/golang-testing/go-cmp.md | https://pkg.go.dev/github.com/google/go-cmp/cmp | grok-4.7 | Equality rules and options. cmpopts links at v0.7.0. Examples not copied |
+| 2026-12-03 | INGEST | references/golang-testing/add-a-test.md | https://go.dev/doc/tutorial/add-a-test | grok-4.7 | Structured summary of the tutorial page. Surrounding module steps excluded |
+| 2026-12-03 | INGEST | references/golang-testing/testable-examples.md | https://go.dev/blog/examples | grok-4.7 | Structured summary of Andrew Gerrand, 2015-05-07. Unordered output is on the package page |
+| 2026-12-03 | INGEST | references/golang-testing/cover.md | https://go.dev/blog/cover | grok-4.7 | Structured summary of Rob Pike, 2013-12-02. 42.9% is the post's weak suite, not a target |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-testing/overview.md | references/golang-testing/ | grok-4.7 | Reconciled Go testing practices. KA5 and Tier 2 win on levels, coverage, properties, and mutation score |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-testing/test-comments.md | references/golang-testing/test-comments.md | grok-4.7 | Failure text, cmp.Diff(want, got), keep going, no assert libraries |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-testing/table-driven-tests.md | references/golang-testing/table-driven-tests.md | grok-4.7 | Slice tables and subtests. Per-iteration capture omitted on Go 1.22+ |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-testing/subtests.md | references/golang-testing/subtests.md | grok-4.7 | t.Run, -run filters, grouped parallelism. Cleanup preferred over the 2016 teardown |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-testing/testing-package.md | references/golang-testing/testing-package.md | grok-4.7 | Signatures, b.Loop, isolation helpers, examples, TestMain |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-testing/faq-assertions.md | references/golang-testing/faq-assertions.md | grok-4.7 | No assert in the language and no assert helper in tests |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-testing/google-useful-test-failures.md | references/golang-testing/google-useful-test-failures.md | grok-4.7 | Failure bar, errors.Is, package placement, protocmp. cmp.Diff order standardized by this wiki |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-testing/google-style-tests.md | references/golang-testing/google-style-tests.md | grok-4.7 | Helpers, real clients, Fatal only on the test goroutine |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-testing/uber-test-tables.md | references/golang-testing/uber-test-tables.md | grok-4.7 | give/want and split tables kept. testify samples rejected |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-testing/fuzzing.md | references/golang-testing/fuzzing.md | grok-4.7 | FuzzXxx, seeds, bounded -fuzztime. Does not replace property tests |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-testing/race-detector.md | references/golang-testing/race-detector.md | grok-4.7 | -race, cost, typical races. New files use //go:build !race |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-testing/testing-time.md | references/golang-testing/testing-time.md | grok-4.7 | Why real-clock waits fail. Go 1.25 bubble. Go 1.24 experiment rejected |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-testing/synctest.md | references/golang-testing/synctest.md | grok-4.7 | Current API: Test, Wait, Sleep. No real network inside the bubble |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-testing/go-cmp.md | references/golang-testing/go-cmp.md | grok-4.7 | Tests-only comparison. Unexported fields panic unless ignored or exported |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-testing/add-a-test.md | references/golang-testing/add-a-test.md | grok-4.7 | Tutorial entry point for file names and go test. Not the style bar |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-testing/testable-examples.md | references/golang-testing/testable-examples.md | grok-4.7 | Example functions and output comments. Package docs win on Unordered output |
+| 2026-12-03 | CREATE | wiki/tier3-working/golang-testing/cover.md | references/golang-testing/cover.md | grok-4.7 | Statement coverage via source rewrite. KA5 branch target still applies |
+| 2026-12-03 | UPDATE | index.md | — | grok-4.7 | Quick Reference, Tier 3 catalog, keyword index, source mapping for golang-testing |
+| 2026-12-03 | UPDATE | KNOWLEDGE_GRAPH.md | — | grok-4.7 | Adjacency rows; Write Production Go and Test a Go Module paths |
+| 2026-12-03 | UPDATE | AGENTS.md | — | grok-4.7 | Write Go tests routing and Test a Go module path |
+| 2026-12-03 | UPDATE | wiki/tier3-working/checklists/testing-review.md | references/golang-testing/ | grok-4.7 | Appended Go test-style checks. Python checks kept |
+| 2026-12-03 | UPDATE | wiki/tier3-working/golang/overview.md | — | grok-4.7 | Sub-page table and See Also include golang-testing overview |
+| 2026-12-03 | UPDATE | wiki/tier3-working/golang/toolchain.md | — | grok-4.7 | Pointer to golang-testing overview. go test command sample unchanged |
+| 2026-12-03 | UPDATE | wiki/tier2-core/testing-strategies/overview.md | — | grok-4.7 | See Also: golang-testing overview |
+| 2026-12-03 | UPDATE | wiki/tier2-core/testing-strategies/test-pyramid.md | — | grok-4.7 | See Also: golang-testing overview |
+| 2026-12-03 | UPDATE | wiki/tier2-core/testing-strategies/property-based-testing.md | — | grok-4.7 | See Also: Go fuzzing as a complement, not a replacement |
+| 2026-12-03 | UPDATE | wiki/tier2-core/testing-strategies/mutation-testing.md | — | grok-4.7 | See Also: cover story and golang-testing overview |
+| 2026-12-03 | UPDATE | README.md | — | grok-4.7 | Third-party notices for Go, Google style, Uber tables, and go-cmp. Coverage row. Total recounts wiki markdown files |

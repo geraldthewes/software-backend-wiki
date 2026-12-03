@@ -66,6 +66,8 @@ go tool cover -html=coverage.out -o coverage.html
 
 Minimum CI command: `go test -race -cover ./...`
 
+Flags and this CI sample stay on this page. Failure messages, table shape, `cmp`, fuzzing, the race-detector report, what `-cover` measures, and `testing/synctest` are in `wiki/tier3-working/golang-testing/overview.md`.
+
 ## go vet — Basic Static Analysis
 
 ```bash
@@ -224,6 +226,7 @@ govulncheck ./...
 - wiki/tier3-working/golang/idioms.md
 - wiki/tier1-sources/swebok-v4/ka04-construction.md
 - wiki/tier3-working/checklists/pre-commit.md
+- wiki/tier3-working/golang-testing/overview.md
 
 ## Source
 
