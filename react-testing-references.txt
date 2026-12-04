@@ -1,0 +1,41 @@
+React Testing Library introduction
+https://testing-library.com/docs/react-testing-library/intro/
+
+React Testing Library FAQ
+https://testing-library.com/docs/react-testing-library/faq/
+
+React Testing Library, Migrate from Enzyme
+https://testing-library.com/docs/react-testing-library/migrate-from-enzyme/
+
+React Testing Library setup
+https://testing-library.com/docs/react-testing-library/setup/
+
+React Testing Library API
+https://testing-library.com/docs/react-testing-library/api/
+
+user-event introduction
+https://testing-library.com/docs/user-event/intro/
+
+jest-dom
+https://testing-library.com/docs/ecosystem-jest-dom/
+
+eslint-plugin-testing-library
+https://github.com/testing-library/eslint-plugin-testing-library
+
+React, act
+https://react.dev/reference/react/act
+
+React, react-dom/test-utils deprecation
+https://react.dev/warnings/react-dom-test-utils
+
+Kent C. Dodds, Test Isolation with React
+https://kentcdodds.com/blog/test-isolation-with-react
+
+Kent C. Dodds, Fix the "not wrapped in act(...)" warning
+https://kentcdodds.com/blog/fix-the-not-wrapped-in-act-warning
+
+Kent C. Dodds, How to test custom React hooks
+https://kentcdodds.com/blog/how-to-test-custom-react-hooks
+
+Next.js, Testing
+https://nextjs.org/docs/app/guides/testing

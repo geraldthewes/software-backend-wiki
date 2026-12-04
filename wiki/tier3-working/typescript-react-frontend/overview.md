@@ -112,6 +112,7 @@ Leave compiler `strict` on. Lint with typescript-eslint `recommended` or `recomm
 - wiki/tier3-working/typescript-react-frontend/wcag-22.md
 - wiki/tier3-working/typescript-react-frontend/web-vitals.md
 - wiki/tier3-working/typescript-frontend-testing/overview.md
+- wiki/tier3-working/react-testing/overview.md
 - wiki/tier3-working/checklists/pre-commit.md
 
 ## Source

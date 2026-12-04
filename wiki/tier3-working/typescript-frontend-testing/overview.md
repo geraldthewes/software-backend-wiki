@@ -122,6 +122,7 @@ Integration and end-to-end tests are marked or live where the fast unit run can 
 - wiki/tier3-working/typescript-frontend-testing/msw.md
 - wiki/tier3-working/checklists/testing-review.md
 - wiki/tier3-working/typescript-react-frontend/overview.md
+- wiki/tier3-working/react-testing/overview.md
 
 ## Source
 

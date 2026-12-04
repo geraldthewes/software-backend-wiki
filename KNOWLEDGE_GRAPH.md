@@ -206,6 +206,17 @@
 | typescript-frontend-testing/cypress | CONFLICTS_WITH | typescript-frontend-testing/overview | data-cy as the default selector loses to role and accessible name. Cypress remains valid where the repo already uses it |
 | typescript-frontend-testing/write-tests | CONFLICTS_WITH | ka05-testing | The made-up 70% coverage figure loses to KA5 unit-level statement coverage above 90% and branch coverage above 80% |
 | testing-review checklist | ENFORCES | typescript-frontend-testing/overview | The TypeScript and frontend section of the checklist is the overview's scan |
+| react-testing/overview | EXTENDS | ka05-testing | React component-test habits implement KA5. KA5 wins on coverage targets and test levels |
+| react-testing/overview | REQUIRES | typescript-frontend-testing/overview | Query priority, MSW, Playwright, and the pyramid stay on the frontend testing pages |
+| react-testing/overview | COMPLEMENTS | typescript-react-frontend/overview | Production React rules stay on the production pages. render and user-event stay here |
+| react-testing/user-event | IMPLEMENTS | react-testing/overview | setup before render, await the interaction, advanceTimers with fake timers |
+| react-testing/react-act | CONFLICTS_WITH | react-testing/overview | The page's createRoot and querySelector sample loses to render. await act remains for updates RTL does not wrap |
+| react-testing/rtl-faq | CONFLICTS_WITH | react-testing/overview | fireEvent and container.firstChild samples lose to user-event and screen. selectOptions replaces the select sample |
+| react-testing/act-warning | CONFLICTS_WITH | react-testing/react-act | Sync act and the react-dom/test-utils import lose to await act from react, re-exported by React Testing Library |
+| react-testing/rtl-setup | CONFLICTS_WITH | typescript-frontend-testing/overview | The data-cy custom query example loses to role and accessible name |
+| react-testing/test-isolation | COMPLEMENTS | typescript-frontend-testing/overview | One use case may hold several assertions. Each test still renders its own tree |
+| react-testing/nextjs-testing | COMPLEMENTS | typescript-frontend-testing/playwright | Async Server Components use an end-to-end test. Client components stay on React Testing Library |
+| testing-review checklist | ENFORCES | react-testing/overview | The React component section of the checklist is the overview's scan |
 | typescript-react-frontend/overview | EXTENDS | ka04-construction | Production TypeScript and React habits implement KA4. KA4 wins on construction |
 | typescript-react-frontend/overview | REQUIRES | typescript-react-frontend/rules-of-react | React docs define render, hooks, and effects. A style guide does not |
 | typescript-react-frontend/overview | REQUIRES | typescript-react-frontend/tsconfig-strict | New TypeScript leaves compiler strict on. The nine family flags are that page's list |
@@ -330,7 +341,8 @@ These are the recommended reading sequences for common agent tasks. Follow in or
 1. wiki/tier1-sources/swebok-v4/ka04-construction.md       # Construction principles
 2. wiki/tier3-working/typescript-react-frontend/overview.md  # Sourced UI habits. KA4, React, the handbook, and WCAG 2.2 win
 3. wiki/tier3-working/typescript-frontend-testing/overview.md  # When the change includes tests. KA5 and Tier 2 win
-4. wiki/tier3-working/checklists/pre-commit.md             # Apply before every commit
+4. wiki/tier3-working/react-testing/overview.md            # React render, user-event, act. The frontend pages win on queries and runners
+5. wiki/tier3-working/checklists/pre-commit.md             # Apply before every commit
 ```
 
 ### "Test a TypeScript or Frontend Module"
@@ -340,7 +352,8 @@ These are the recommended reading sequences for common agent tasks. Follow in or
 3. wiki/tier2-core/testing-strategies/property-based-testing.md       # Properties. fast-check is the TypeScript tool
 4. wiki/tier2-core/testing-strategies/mutation-testing.md             # Verify suite quality
 5. wiki/tier3-working/typescript-frontend-testing/overview.md         # UI habits. Tier 1 and Tier 2 win conflicts
-6. wiki/tier3-working/checklists/testing-review.md                    # Apply before PR
+6. wiki/tier3-working/react-testing/overview.md                       # React component tests. Current RTL and React docs win on the API
+7. wiki/tier3-working/checklists/testing-review.md                    # Apply before PR
 ```
 
 ### "Security Audit"

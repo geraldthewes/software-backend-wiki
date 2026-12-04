@@ -89,6 +89,21 @@ Applies when the change includes TypeScript or browser UI tests. Rules are recon
 - [ ] A bug fix includes the failing test that reproduced it
 - [ ] Owned unit-level coverage meets KA5. A made-up 70% figure and a heading-only render check are not the gate
 
+## React Component Tests
+
+Applies when the change renders React. Rules are reconciled in `wiki/tier3-working/react-testing/overview.md`. Query priority, Mock Service Worker, Playwright, and the pyramid stay on `wiki/tier3-working/typescript-frontend-testing/overview.md`.
+
+- [ ] `userEvent.setup()` runs before `render`, and clicks, typing, clearing, selecting, and uploads are awaited
+- [ ] Each test renders its own tree. The title is one use case. Several assertions inside that use case are fine
+- [ ] Queries use `screen` and a role or accessible name. `container`, `firstChild`, and `data-cy` are not the query
+- [ ] `act` is `await act(async () => ...)` and only for a hook setter, an imperative method, or a timer advance that user-event does not own
+- [ ] The file does not import `react-dom/test-utils`. Enzyme APIs are not added
+- [ ] A published hook uses an example component or `renderHook`. It is not called as a plain function
+- [ ] Providers live in a custom `render`. A new suite sets `reactStrictMode`
+- [ ] Vitest without globals calls `cleanup` from the setup file. Jest 27+ uses a jsdom environment
+- [ ] `eslint-plugin-testing-library`'s React preset covers the test file, with `prefer-user-event` and `prefer-user-event-setup`
+- [ ] An async Server Component is covered by an end-to-end test
+
 ## CI Integration
 
 - [ ] All tests run automatically on every push (not just on PRs)
@@ -108,7 +123,8 @@ Applies when the change includes TypeScript or browser UI tests. Rules are recon
 - wiki/tier3-working/golang-testing/overview.md
 - wiki/tier3-working/golang/toolchain.md
 - wiki/tier3-working/typescript-frontend-testing/overview.md
+- wiki/tier3-working/react-testing/overview.md
 
 ## Source
 
-SWEBOK V4, KA5 (Testing), KA12 (Quality). "Working Effectively with Legacy Code" (Feathers, 2004). Hypothesis documentation (hypothesis.readthedocs.io). mutmut documentation (github.com/boxed/mutmut). Go test style is reconciled in `wiki/tier3-working/golang-testing/overview.md` from the summaries in `references/golang-testing/`. TypeScript and frontend test style is reconciled in `wiki/tier3-working/typescript-frontend-testing/overview.md` from the summaries in `references/typescript-frontend-testing/`.
+SWEBOK V4, KA5 (Testing), KA12 (Quality). "Working Effectively with Legacy Code" (Feathers, 2004). Hypothesis documentation (hypothesis.readthedocs.io). mutmut documentation (github.com/boxed/mutmut). Go test style is reconciled in `wiki/tier3-working/golang-testing/overview.md` from the summaries in `references/golang-testing/`. TypeScript and frontend test style is reconciled in `wiki/tier3-working/typescript-frontend-testing/overview.md` from the summaries in `references/typescript-frontend-testing/`. React component-test style is reconciled in `wiki/tier3-working/react-testing/overview.md` from the summaries in `references/react-testing/`.

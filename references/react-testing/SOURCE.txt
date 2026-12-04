@@ -1,0 +1,117 @@
+React testing best-practices ingest
+Captured: 2026-12-03
+Method: structured summaries for wiki re-synthesis. These files are not reproductions of the articles.
+URL list: react-testing-references.txt at the repository root.
+
+Sources
+1. rtl-intro.md
+   https://testing-library.com/docs/react-testing-library/intro/
+   React Testing Library, "Introduction".
+   Testing Library project. See the project LICENSE (MIT). Summary only.
+
+2. rtl-faq.md
+   https://testing-library.com/docs/react-testing-library/faq/
+   React Testing Library, "FAQ".
+   Summary only. The DOM Testing Library FAQ linked from this page was not ingested.
+   The onChange samples use fireEvent and container.firstChild. Those samples lose
+   to user-event and screen where user-event can express the interaction.
+
+3. migrate-from-enzyme.md
+   https://testing-library.com/docs/react-testing-library/migrate-from-enzyme/
+   React Testing Library, "Migrate from Enzyme".
+   Summary only. The Welcome component listing was not copied.
+
+4. rtl-setup.md
+   https://testing-library.com/docs/react-testing-library/setup/
+   React Testing Library, "Setup".
+   Summary only. The data-cy custom-query example is the Cypress selector.
+   It loses to Testing Library query priority. Jest 24's jsdom-fifteen note is historical.
+
+5. rtl-api.md
+   https://testing-library.com/docs/react-testing-library/api/
+   React Testing Library, "API".
+   Summary only. Per-option examples were not copied.
+
+6. user-event.md
+   https://testing-library.com/docs/user-event/intro/
+   user-event, "Introduction". Docs describe user-event@14.
+   The intro points at setup and at the options used with setup.
+   Those two pages were read so the v14 session rules are not left as a link:
+   https://testing-library.com/docs/user-event/setup/
+   https://testing-library.com/docs/user-event/options/
+   The utility page was read because the intro says to describe interactions,
+   and the FAQ's select sample otherwise has no current API:
+   https://testing-library.com/docs/user-event/utility/
+   Keyboard, pointer, convenience, and clipboard API pages were not ingested.
+   Summary only. v13 docs were not ingested.
+
+7. jest-dom.md
+   https://testing-library.com/docs/ecosystem-jest-dom/
+   Testing Library ecosystem page for jest-dom.
+   The ecosystem page is an install pointer. The matcher list and the Vitest
+   import are on the README it links:
+   https://github.com/testing-library/jest-dom
+   Raw README from testing-library/jest-dom main, read 2026-12-03.
+   The fetch truncated inside toHaveAccessibleDescription. Matcher names after
+   that heading are taken from the table of contents on the same README:
+   toHaveAccessibleName, toHaveAttribute, toHaveClass, toHaveFocus, toHaveFormValues,
+   toHaveStyle, toHaveTextContent, toHaveValue, toHaveDisplayValue, toBeChecked,
+   toBePartiallyChecked, toHaveRole, toHaveErrorMessage, toHaveSelection, toBePressed,
+   toBePartiallyPressed, toAppearBefore, toAppearAfter, and the toContainAnyBy* family.
+   Their example blocks were not read. Deprecated names were read from the contents:
+   toBeEmpty, toBeInTheDOM, toHaveDescription.
+   MIT. Summary only. eslint-plugin-jest-dom is named by the README. Its rules were not ingested.
+
+8. eslint-plugin-testing-library.md
+   https://github.com/testing-library/eslint-plugin-testing-library
+   README on main, read 2026-12-03.
+   Summary only. Per-rule docs under docs/rules/ were not ingested.
+   Preset membership is the README table: a React badge in the error column or the warn column.
+
+9. react-act.md
+   https://react.dev/reference/react/act
+   React, "act". Docs content CC BY 4.0.
+   Summary only. The Counter listing was not copied.
+
+10. react-dom-test-utils.md
+    https://react.dev/warnings/react-dom-test-utils
+    React, "react-dom/test-utils Deprecation Warnings".
+    Summary only.
+
+11. test-isolation.md
+    https://kentcdodds.com/blog/test-isolation-with-react
+    Kent C. Dodds, "Test Isolation with React." 2018-07-02.
+    © Kent C. Dodds. All rights reserved. Summary only.
+    The Counter listings were not copied.
+    The post's userEvent.click without setup() and the extend-expect import are historical.
+
+12. act-warning.md
+    https://kentcdodds.com/blog/fix-the-not-wrapped-in-act-warning
+    Kent C. Dodds, "Fix the not wrapped in act(...) warning." 2020-02-03.
+    © Kent C. Dodds. All rights reserved. Summary only.
+    Component listings were not copied.
+    Sync act and the react-dom/test-utils import path are historical.
+    React's act page wins: await act(async () => ...), imported from react,
+    or from @testing-library/react which forwards to it.
+
+13. custom-hooks.md
+    https://kentcdodds.com/blog/how-to-test-custom-react-hooks
+    Kent C. Dodds, "How to test custom React hooks." 2020-03-22.
+    © Kent C. Dodds. All rights reserved. Summary only.
+    The useUndo reducer was not copied.
+
+14. nextjs-testing.md
+    https://nextjs.org/docs/app/guides/testing
+    Next.js, "Testing". The page says it was last updated 2026-02-03.
+    Summary only. The Cypress, Jest, Playwright, and Vitest setup guides linked
+    from this page were not ingested.
+
+Read-only after ingest. Re-synthesize wiki/tier3-working/react-testing/ from these summaries.
+Do not paste the articles into the wiki.
+
+Tier: 3 (working React component-test guides).
+They do not override SWEBOK KA5 or wiki/tier2-core/testing-strategies/.
+Query priority, MSW, Playwright, and the pyramid stay on wiki/tier3-working/typescript-frontend-testing/.
+Inside this set, current Testing Library and React docs win over a 2018 or 2020 code sample
+on an API. user-event@14 wins over fireEvent when it can express the interaction.
+React's act page wins over a sync act() sample.

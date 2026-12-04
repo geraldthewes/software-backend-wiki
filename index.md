@@ -17,6 +17,7 @@
 | Write Python tests | `wiki/tier3-working/python-testing/overview.md` | `checklists/testing-review.md` |
 | Write Go tests | `wiki/tier3-working/golang-testing/overview.md` | `checklists/testing-review.md` |
 | Write TypeScript or frontend tests | `wiki/tier3-working/typescript-frontend-testing/overview.md` | `checklists/testing-review.md` |
+| Write React component tests | `wiki/tier3-working/react-testing/overview.md` | `checklists/testing-review.md` |
 | Write TypeScript or React | `wiki/tier1-sources/swebok-v4/ka04-construction.md` + `typescript-react-frontend/overview.md` | `checklists/pre-commit.md` |
 | Security review | `wiki/tier1-sources/swebok-v4/ka13-security.md` + `owasp/top10-2021-overview.md` | `checklists/security-review.md` |
 | Code review | `wiki/tier1-sources/swebok-v4/ka12-quality.md` + `wiki/tier2-core/code-review-method/overview.md` | `checklists/code-review.md` |
@@ -295,6 +296,21 @@
 | `wiki/tier3-working/typescript-frontend-testing/cypress.md` | Cypress Best Practices | cy.env, no numeric wait, data-cy is not the default elsewhere |
 | `wiki/tier3-working/typescript-frontend-testing/msw.md` | Mock Service Worker | happy path, server.use, resetHandlers |
 | `wiki/tier3-working/typescript-frontend-testing/storybook-interaction-tests.md` | Storybook Interaction Tests | play, canvas, Vitest addon |
+| `wiki/tier3-working/react-testing/overview.md` | React Testing | user-event setup, render per test, await act, Enzyme port |
+| `wiki/tier3-working/react-testing/rtl-intro.md` | React Testing Library Introduction | DOM nodes, not a test runner |
+| `wiki/tier3-working/react-testing/rtl-api.md` | React Testing Library API | render, renderHook, reactStrictMode |
+| `wiki/tier3-working/react-testing/rtl-setup.md` | React Testing Library Setup | provider wrapper, Vitest cleanup, jsdom |
+| `wiki/tier3-working/react-testing/rtl-faq.md` | React Testing Library FAQ | error boundaries, no shallow, selectOptions |
+| `wiki/tier3-working/react-testing/migrate-from-enzyme.md` | Migrate from Enzyme | side by side, no instance or state |
+| `wiki/tier3-working/react-testing/user-event.md` | user-event v14 | setup, advanceTimers, selectOptions |
+| `wiki/tier3-working/react-testing/jest-dom.md` | jest-dom | matchers, Vitest import, deprecated names |
+| `wiki/tier3-working/react-testing/eslint-plugin-testing-library.md` | eslint-plugin-testing-library | React preset on test files only |
+| `wiki/tier3-working/react-testing/react-act.md` | React act | await act, sync form goes away |
+| `wiki/tier3-working/react-testing/react-dom-test-utils.md` | react-dom/test-utils | act moved to react, other APIs removed |
+| `wiki/tier3-working/react-testing/test-isolation.md` | React Test Isolation | one render per test, one use case |
+| `wiki/tier3-working/react-testing/act-warning.md` | act Warning | missing assertion, fake timers |
+| `wiki/tier3-working/react-testing/custom-hooks.md` | Testing Custom Hooks | example component, then renderHook |
+| `wiki/tier3-working/react-testing/nextjs-testing.md` | Next.js Testing | async Server Components use end to end |
 | `wiki/tier3-working/typescript-react-frontend/overview.md` | TypeScript and React Production | strict, Rules of React, WCAG 2.2, Web Vitals |
 | `wiki/tier3-working/typescript-react-frontend/google-style.md` | Google TypeScript Style | Google-only musts, no column gate |
 | `wiki/tier3-working/typescript-react-frontend/tsconfig-strict.md` | TypeScript strict | nine family flags, not the lint preset |
@@ -701,6 +717,15 @@ Alphabetical. Each term → primary wiki page. Use Ctrl+F / grep to find a term 
 | Cypress | `tier3-working/typescript-frontend-testing/cypress.md` | `tier3-working/typescript-frontend-testing/playwright.md` |
 | Mock Service Worker | `tier3-working/typescript-frontend-testing/msw.md` | `tier3-working/typescript-frontend-testing/webdev-component-testing.md` |
 | Storybook interaction test | `tier3-working/typescript-frontend-testing/storybook-interaction-tests.md` | `tier3-working/typescript-frontend-testing/testing-library-queries.md` |
+| React Testing Library | `tier3-working/react-testing/overview.md` | `tier3-working/typescript-frontend-testing/testing-library-queries.md` |
+| user-event | `tier3-working/react-testing/user-event.md` | `tier3-working/react-testing/overview.md` |
+| renderHook | `tier3-working/react-testing/custom-hooks.md` | `tier3-working/react-testing/rtl-api.md` |
+| jest-dom | `tier3-working/react-testing/jest-dom.md` | `tier3-working/typescript-frontend-testing/rtl-common-mistakes.md` |
+| eslint-plugin-testing-library | `tier3-working/react-testing/eslint-plugin-testing-library.md` | `tier3-working/react-testing/overview.md` |
+| act (React) | `tier3-working/react-testing/react-act.md` | `tier3-working/react-testing/act-warning.md` |
+| react-dom/test-utils | `tier3-working/react-testing/react-dom-test-utils.md` | `tier3-working/react-testing/react-act.md` |
+| Enzyme | `tier3-working/react-testing/migrate-from-enzyme.md` | `tier3-working/typescript-frontend-testing/testing-implementation-details.md` |
+| Next.js testing | `tier3-working/react-testing/nextjs-testing.md` | `tier3-working/typescript-frontend-testing/playwright.md` |
 | TypeScript production | `tier3-working/typescript-react-frontend/overview.md` | `tier1-sources/swebok-v4/ka04-construction.md` |
 | React production | `tier3-working/typescript-react-frontend/overview.md` | `tier3-working/typescript-react-frontend/rules-of-react.md` |
 | Google TypeScript style | `tier3-working/typescript-react-frontend/google-style.md` | `tier3-working/typescript-react-frontend/tsconfig-strict.md` |
@@ -769,6 +794,7 @@ Alphabetical. Each term → primary wiki page. Use Ctrl+F / grep to find a term 
 | `golang-testing/` | `wiki/tier3-working/golang-testing/` (17 pages). Summaries, not reproductions. SWEBOK KA5 and Tier 2 testing pages win on pyramid levels, coverage numbers, properties, and mutation score. Uber's `testify` samples are rejected. Go versions before 1.22 for loop capture, and the Go 1.24 `synctest` experiment, are historical |
 | `golang-production/` | `wiki/tier3-working/golang-production/` (22 pages). Summaries, not reproductions. SWEBOK KA4 wins on construction. OWASP wins on secrets and key generation. Later official Go docs win over Effective Go. The Google style guide is canonical. Decisions are normative and not canonical. Best practices are neither. Uber's 99-column limit and underscore-prefixed globals lose. testify stays rejected. Tests stay on the Go testing pages |
 | `typescript-frontend-testing/` | `wiki/tier3-working/typescript-frontend-testing/` (18 pages). Summaries, not reproductions. SWEBOK KA5 and Tier 2 testing pages win on pyramid levels, coverage numbers, properties, and mutation score. The testing trophy does not replace the pyramid for service or domain code. Cypress `data-*` defaults do not apply to Testing Library or Playwright. Enzyme and the web.dev `fetch` stub are rejected |
+| `react-testing/` | `wiki/tier3-working/react-testing/` (15 pages). Summaries, not reproductions. SWEBOK KA5 and Tier 2 testing pages win on levels, coverage, properties, and mutation score. Query priority, MSW, and Playwright stay on the TypeScript frontend testing pages. user-event v14 and React's `await act` win over 2018 and 2020 samples. `react-dom/test-utils` is deprecated. Enzyme is ported in place. Async Server Components use end-to-end tests |
 | `typescript-react-frontend/` | `wiki/tier3-working/typescript-react-frontend/` (24 pages). Summaries, not reproductions. SWEBOK KA4 wins on construction. OWASP wins on untrusted HTML, authorization, and security headers. The WCAG 2.2 Recommendation wins on conformance. React docs win on components, state, and effects. The TypeScript handbook and compiler `strict` win on the type system. Google's TypeScript style applies to code meant to import into Google. Tests stay on the TypeScript frontend testing pages |
 | `software-design-practices/` | `wiki/tier3-working/software-design-practices/` (9 pages). Summaries, not reproductions. The Manning book text and Refactoring.Guru examples were not ingested. Real Python tutorial bodies linked from the category index were not ingested. SWEBOK, PEP 8, PEP 20, SOLID, GoF, architecture-patterns, and the testing pages win on conflict |
 

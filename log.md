@@ -498,3 +498,41 @@ Append-only record of all ingest, creation, and update events. Never edit or del
 | 2026-12-03 | UPDATE | wiki/tier3-working/typescript-frontend-testing/overview.md | — | grok-4.7 | See Also: typescript-react-frontend overview |
 | 2026-12-03 | UPDATE | wiki/tier3-working/typescript-frontend-testing/webdev-static-analysis.md | — | grok-4.7 | See Also: tsconfig strict and typescript-eslint configs |
 | 2026-12-03 | UPDATE | README.md | — | grok-4.7 | Third-party notices. Coverage row. Wiki markdown total is 250 |
+| 2026-12-03 | INGEST | references/react-testing/SOURCE.txt | react-testing-references.txt | grok-4.7 | Provenance for the React testing ingest. Fourteen URLs. Summaries, not reproductions |
+| 2026-12-03 | INGEST | references/react-testing/rtl-intro.md | https://testing-library.com/docs/react-testing-library/intro/ | grok-4.7 | Structured summary. DOM nodes. Not a runner |
+| 2026-12-03 | INGEST | references/react-testing/rtl-faq.md | https://testing-library.com/docs/react-testing-library/faq/ | grok-4.7 | Structured summary. fireEvent samples marked as losing to user-event |
+| 2026-12-03 | INGEST | references/react-testing/migrate-from-enzyme.md | https://testing-library.com/docs/react-testing-library/migrate-from-enzyme/ | grok-4.7 | Structured summary. Welcome listing not copied |
+| 2026-12-03 | INGEST | references/react-testing/rtl-setup.md | https://testing-library.com/docs/react-testing-library/setup/ | grok-4.7 | Structured summary. data-cy factory marked as losing. Jest 24 note historical |
+| 2026-12-03 | INGEST | references/react-testing/rtl-api.md | https://testing-library.com/docs/react-testing-library/api/ | grok-4.7 | Structured summary of render, renderHook, and configure |
+| 2026-12-03 | INGEST | references/react-testing/user-event.md | https://testing-library.com/docs/user-event/intro/ | grok-4.7 | v14 summary. Setup, options, and utility pages included because the intro requires them |
+| 2026-12-03 | INGEST | references/react-testing/jest-dom.md | https://testing-library.com/docs/ecosystem-jest-dom/ | grok-4.7 | Ecosystem page plus README. Matcher bodies after toHaveAccessibleDescription not read |
+| 2026-12-03 | INGEST | references/react-testing/eslint-plugin-testing-library.md | https://github.com/testing-library/eslint-plugin-testing-library | grok-4.7 | README summary. React preset membership from the table. Per-rule docs excluded |
+| 2026-12-03 | INGEST | references/react-testing/react-act.md | https://react.dev/reference/react/act | grok-4.7 | Structured summary. await act. Sync form marked for removal |
+| 2026-12-03 | INGEST | references/react-testing/react-dom-test-utils.md | https://react.dev/warnings/react-dom-test-utils | grok-4.7 | Structured summary. act moved to react. Other APIs removed |
+| 2026-12-03 | INGEST | references/react-testing/test-isolation.md | https://kentcdodds.com/blog/test-isolation-with-react | grok-4.7 | Structured summary. 2018 user-event calls marked historical |
+| 2026-12-03 | INGEST | references/react-testing/act-warning.md | https://kentcdodds.com/blog/fix-the-not-wrapped-in-act-warning | grok-4.7 | Structured summary. Sync act and react-dom/test-utils import marked historical |
+| 2026-12-03 | INGEST | references/react-testing/custom-hooks.md | https://kentcdodds.com/blog/how-to-test-custom-react-hooks | grok-4.7 | Structured summary. useUndo reducer not copied |
+| 2026-12-03 | INGEST | references/react-testing/nextjs-testing.md | https://nextjs.org/docs/app/guides/testing | grok-4.7 | Overview only. Linked Cypress, Jest, Playwright, and Vitest guides not fetched |
+| 2026-12-03 | CREATE | wiki/tier3-working/react-testing/overview.md | references/react-testing/ | grok-4.7 | Reconciled React component tests. KA5, the pyramid, and the frontend testing pages win on conflict |
+| 2026-12-03 | CREATE | wiki/tier3-working/react-testing/rtl-intro.md | references/react-testing/rtl-intro.md | grok-4.7 | DOM nodes. Vitest remains the new runner |
+| 2026-12-03 | CREATE | wiki/tier3-working/react-testing/rtl-api.md | references/react-testing/rtl-api.md | grok-4.7 | render, renderHook, Strict Mode option |
+| 2026-12-03 | CREATE | wiki/tier3-working/react-testing/rtl-setup.md | references/react-testing/rtl-setup.md | grok-4.7 | Providers and cleanup. data-cy factory rejected |
+| 2026-12-03 | CREATE | wiki/tier3-working/react-testing/rtl-faq.md | references/react-testing/rtl-faq.md | grok-4.7 | Boundaries, mocks, tree height. selectOptions replaces the select sample |
+| 2026-12-03 | CREATE | wiki/tier3-working/react-testing/migrate-from-enzyme.md | references/react-testing/migrate-from-enzyme.md | grok-4.7 | Incremental port. No instance or state |
+| 2026-12-03 | CREATE | wiki/tier3-working/react-testing/user-event.md | references/react-testing/user-event.md | grok-4.7 | setup before render. advanceTimers. delay null rejected |
+| 2026-12-03 | CREATE | wiki/tier3-working/react-testing/jest-dom.md | references/react-testing/jest-dom.md | grok-4.7 | Runner imports and matcher choice. Deprecated names rejected |
+| 2026-12-03 | CREATE | wiki/tier3-working/react-testing/eslint-plugin-testing-library.md | references/react-testing/eslint-plugin-testing-library.md | grok-4.7 | React preset plus the two user-event rules the preset omits |
+| 2026-12-03 | CREATE | wiki/tier3-working/react-testing/react-act.md | references/react-testing/react-act.md | grok-4.7 | await act. Direct calls only outside RTL helpers |
+| 2026-12-03 | CREATE | wiki/tier3-working/react-testing/react-dom-test-utils.md | references/react-testing/react-dom-test-utils.md | grok-4.7 | Import path retired |
+| 2026-12-03 | CREATE | wiki/tier3-working/react-testing/test-isolation.md | references/react-testing/test-isolation.md | grok-4.7 | One render per test. One use case may hold several assertions |
+| 2026-12-03 | CREATE | wiki/tier3-working/react-testing/act-warning.md | references/react-testing/act-warning.md | grok-4.7 | The warning is a missing assertion |
+| 2026-12-03 | CREATE | wiki/tier3-working/react-testing/custom-hooks.md | references/react-testing/custom-hooks.md | grok-4.7 | Example component first. renderHook for a published hook |
+| 2026-12-03 | CREATE | wiki/tier3-working/react-testing/nextjs-testing.md | references/react-testing/nextjs-testing.md | grok-4.7 | Async Server Components use end-to-end tests |
+| 2026-12-03 | UPDATE | index.md | — | grok-4.7 | Quick Reference, Tier 3 catalog, keyword index, source mapping for react-testing |
+| 2026-12-03 | UPDATE | KNOWLEDGE_GRAPH.md | — | grok-4.7 | Adjacency rows and TypeScript or React navigation paths |
+| 2026-12-03 | UPDATE | AGENTS.md | — | grok-4.7 | React testing added to TypeScript and frontend test routing |
+| 2026-12-03 | UPDATE | wiki/tier3-working/checklists/testing-review.md | references/react-testing/ | grok-4.7 | Appended React component checks. Existing checks kept |
+| 2026-12-03 | UPDATE | wiki/tier3-working/typescript-frontend-testing/overview.md | — | grok-4.7 | See Also: react-testing overview |
+| 2026-12-03 | UPDATE | wiki/tier3-working/typescript-react-frontend/overview.md | — | grok-4.7 | See Also: react-testing overview |
+| 2026-12-03 | UPDATE | wiki/tier2-core/testing-strategies/overview.md | — | grok-4.7 | See Also: react-testing overview |
+| 2026-12-03 | UPDATE | README.md | — | grok-4.7 | Third-party notices. Coverage row. Wiki markdown total is 265 |

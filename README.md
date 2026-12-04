@@ -41,6 +41,7 @@ wiki/
 | Go production practices (Effective Go, Google style, Uber, slog) | 22 |
 | Go testing practices (go test, Google style, Uber tables) | 17 |
 | TypeScript and frontend testing (Testing Library, Vitest, Playwright) | 18 |
+| React testing (React Testing Library, user-event, act) | 15 |
 | TypeScript and React production (style, React, WCAG, Web Vitals) | 24 |
 | Database patterns | 4 |
 | API design (REST, OpenAPI, gRPC) | 4 |
@@ -49,7 +50,7 @@ wiki/
 | Google engineering practices (code review) | 11 |
 | Good-to-better code reviews (Orosz) | 1 |
 | Worked examples (executable Python code) | 3 |
-| **Total** | **250** |
+| **Total** | **265** |
 
 The total counts every markdown file under `wiki/`. The rows name the areas this table calls out, and earlier areas are only partly listed, so the row counts add up to less than the total.
 
@@ -117,6 +118,11 @@ This wiki synthesizes and summarizes content from authoritative third-party sour
 - **Cypress**, "Best practices" — [docs.cypress.io](https://docs.cypress.io/app/core-concepts/best-practices). Structured summary only. The fetch was truncated after `baseUrl`. Cypress Cloud is not required. The page's `data-*` default does not apply to Testing Library or Playwright.
 - **Mock Service Worker**, best-practice guides — MIT. [mswjs.io/guides/best-practices](https://mswjs.io/guides/best-practices/). The hub returned no article body. The summary uses the child guides under that section and the related docs page "Avoid request assertions". Full pages were not copied.
 - **Storybook**, "Interaction tests" — MIT. [storybook.js.org](https://storybook.js.org/docs/writing-tests/interaction-testing). Structured summary only. The sample's `getByTestId` loses to the page's own query priority.
+- **React Testing Library** (introduction, FAQ, API, setup, migrate from Enzyme), **user-event** v14, and **jest-dom** — MIT. [testing-library.com](https://testing-library.com/docs/react-testing-library/intro/). Structured summaries only. user-event's keyboard, pointer, convenience, and clipboard pages were not ingested. jest-dom matcher bodies after `toHaveAccessibleDescription` were not read. The setup page's `data-cy` example is not the selector.
+- **eslint-plugin-testing-library** — MIT. [github.com/testing-library/eslint-plugin-testing-library](https://github.com/testing-library/eslint-plugin-testing-library). README summary only. Per-rule docs were not ingested.
+- **React `act` and `react-dom/test-utils` deprecation** — docs content [CC BY 4.0](https://github.com/reactjs/react.dev/blob/main/LICENSE-DOCS.md). [react.dev/reference/react/act](https://react.dev/reference/react/act). Structured summaries only.
+- **Kent C. Dodds**, "Test Isolation with React", "Fix the not wrapped in act(...) warning", and "How to test custom React hooks" — © Kent C. Dodds. All rights reserved. [kentcdodds.com](https://kentcdodds.com/blog/test-isolation-with-react). Structured summaries only. Component listings were not copied. The 2018 and 2020 `user-event` and sync `act` samples are historical.
+- **Next.js**, "Testing" — [nextjs.org/docs/app/guides/testing](https://nextjs.org/docs/app/guides/testing). Structured summary only. The Cypress, Jest, Playwright, and Vitest setup guides linked from the page were not ingested.
 
 - **Google TypeScript/JavaScript Style Guide** — © Google. Style guides licensed [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Code samples Apache 2.0. [google.github.io/styleguide/tsguide.html](https://google.github.io/styleguide/tsguide.html). Structured summary only. The published column-limit and formatter anchors are empty. The guide says the advice may not apply outside Google.
 - **TypeScript handbook and TSConfig** (`strict`, declaration-file do's and don'ts, narrowing) — TypeScript website. The pages state no license of their own. The website repository is [CC BY 4.0](https://github.com/microsoft/TypeScript-Website/blob/v2/LICENSE). Structured summaries only.
