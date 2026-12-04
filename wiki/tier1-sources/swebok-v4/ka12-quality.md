@@ -158,7 +158,7 @@ SWEBOK V4's primary shift in KA 12 is the explicit rejection of the "test phase"
 - wiki/tier1-sources/swebok-v4/ka13-security.md
 - wiki/tier1-sources/swebok-v4/ka02-architecture.md
 - wiki/tier2-core/testing-strategies/test-pyramid.md
-- wiki/tier3-working/checklists/definition-of-done.md
+- wiki/tier2-core/engineering-playbook/agile-development.md
 - wiki/tier3-working/checklists/code-review.md
 
 ## Source

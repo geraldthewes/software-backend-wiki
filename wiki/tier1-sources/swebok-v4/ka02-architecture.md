@@ -299,10 +299,10 @@ When an agent must make an architectural decision, it must follow this protocol:
 - wiki/tier1-sources/swebok-v4/ka03-design.md
 - wiki/tier1-sources/swebok-v4/ka04-construction.md
 - wiki/tier1-sources/swebok-v4/ka13-security.md
-- wiki/tier2-core/distributed-systems/cap-theorem.md
-- wiki/tier2-core/distributed-systems/twelve-factor.md
-- wiki/tier2-core/design-patterns/adr-template.md
-- wiki/tier3-working/checklists/architecture-review.md
+- wiki/tier2-core/distributed-systems/cap-pacelc.md
+- wiki/tier2-core/distributed-systems/fallacies.md
+- wiki/tier2-core/twelve-factor-app/factors.md
+- wiki/tier3-working/checklists/design-review.md
 
 ## Source
 

@@ -1,7 +1,7 @@
 Go testing best-practices ingest
 Captured: 2026-12-03
 Method: structured summaries for wiki re-synthesis. These files are not reproductions of the articles.
-URL list: golang-testing-references.txt at the repository root.
+URL list: references/golang-testing/golang-testing-references.txt
 
 Sources
 1. test-comments.md

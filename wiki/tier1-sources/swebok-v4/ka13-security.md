@@ -408,10 +408,10 @@ In SWEBOK V3, security was a sub-topic within Software Quality (KA 10). V4 promo
 - wiki/tier1-sources/swebok-v4/ka04-construction.md
 - wiki/tier1-sources/swebok-v4/ka05-testing.md
 - wiki/tier1-sources/swebok-v4/ka12-quality.md
-- wiki/tier1-sources/owasp/top10.md
+- wiki/tier1-sources/owasp/top10-2021-overview.md
 - wiki/tier2-core/security-practices/threat-modeling.md
 - wiki/tier2-core/security-practices/zero-trust.md
-- wiki/tier3-working/python/secure-coding.md
+- wiki/tier2-core/security-practices/python-pyscg.md
 - wiki/tier3-working/checklists/security-review.md
 
 ## Source

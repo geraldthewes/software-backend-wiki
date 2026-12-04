@@ -293,8 +293,8 @@ SWEBOK V4 endorses "just enough design upfront" — enough to avoid costly rewor
 - wiki/tier1-sources/swebok-v4/ka05-testing.md
 - wiki/tier2-core/solid-principles/overview.md
 - wiki/tier2-core/design-patterns/overview.md
-- wiki/tier3-working/python/protocols-and-abc.md
-- wiki/tier3-working/python/dataclasses.md
+- wiki/tier3-working/python/type-system.md
+- wiki/tier3-working/python/idioms.md
 
 ## Source
 

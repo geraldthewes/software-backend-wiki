@@ -1,12 +1,8 @@
-# Bounded Context by Martin Fowler
+# Bounded Context (Tier 1)
 
-**Title**: Bounded Context  
-**Author**: Martin Fowler  
-**Publisher**: martinfowler.com  
-**Date**: 15 January 2014  
-**URL**: https://martinfowler.com/bliki/BoundedContext.html  
+> **Tier 1** | Source: Martin Fowler, "Bounded Context", martinfowler.com, 15 January 2014 | Authority: immutable
 
-## Abstract
+## Summary
 
 Bounded Context is a central pattern in Domain-Driven Design (DDD). It is the focus of DDD's strategic design section which is all about dealing with large models and teams. DDD deals with large models by dividing them into different Bounded Contexts and being explicit about their interrelationships.
 
@@ -21,3 +17,46 @@ Bounded Contexts have both unrelated concepts (such as a support ticket only exi
 Various factors draw boundaries between contexts. Usually the dominant one is human culture, since models act as Ubiquitous Language, you need a different model when the language changes. You also find multiple contexts within the same domain context, such as the separation between in-memory and relational database models in a single application. This boundary is set by the different way we represent models.
 
 DDD's strategic design goes on to describe a variety of ways that you have relationships between Bounded Contexts. It's usually worthwhile to depict these using a context map.
+
+## Key Concepts
+
+Terms the article uses, condensed from the summary above.
+
+| Term | What the article says |
+|------|----------------------|
+| Bounded Context | The boundary of one unified model. Large models are divided into contexts, and the relationships between those contexts are explicit. |
+| Ubiquitous Language | The model as the language shared by developers and domain experts. A different model is required when that language changes. |
+| Polyseme | One word used for different things in different parts of an organization. The article's examples are meter, Customer, and Product. |
+| Context map | A depiction of the relationships between bounded contexts. |
+| Shared concept, different model | Contexts may share a word and still use different models, with a mapping between those models. |
+
+## Agent Guidance
+
+### Do
+- Treat a bounded context as the scope of one unified model and one ubiquitous language
+- State the relationship when two contexts share a word such as Customer or Product
+- Expect a context boundary where the language changes, including between an in-memory model and a relational model in one application
+
+### Do Not
+- Force one unified model of a large domain when the article's condition holds: total unification is not feasible or cost-effective
+- Treat a polyseme as the same object in every context because conversation can hide the difference
+
+## Checklist
+- [ ] A large model is divided into bounded contexts instead of forced into one unified model
+- [ ] Shared words that differ by context have an explicit mapping
+- [ ] Relationships between contexts are depicted with a context map
+
+## See Also
+- wiki/tier1-sources/eric-evans/domainlanguage-ddd-reference.md
+- wiki/tier3-working/ddd/overview.md
+- wiki/tier3-working/awesome-ddd/overview.md
+- wiki/tier2-core/architecture-patterns/overview.md
+- wiki/tier2-core/architecture-patterns/domain-model.md
+- wiki/tier2-core/architecture-patterns/aggregates.md
+- wiki/tier2-core/data-mesh/overview.md
+- wiki/tier1-sources/swebok-v4/ka02-architecture.md
+
+## Source
+
+Martin Fowler. *Bounded Context*. martinfowler.com, 15 January 2014.
+https://martinfowler.com/bliki/BoundedContext.html
