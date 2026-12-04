@@ -38,6 +38,16 @@ Scan invariants first (Correctness > Performance > Complexity > Style). Style fi
 - [ ] No unused imports or variables
 - [ ] No commented-out code without an explanation comment
 
+## TypeScript and React
+
+Standard: `wiki/tier3-working/typescript-react-frontend/overview.md`. Apply when the change includes TypeScript or React UI. KA4, OWASP, and the WCAG 2.2 Recommendation win. Tests stay on `wiki/tier3-working/typescript-frontend-testing/overview.md`.
+
+- [ ] Compiler `strict` was not loosened, and it was not confused with a typescript-eslint `strict` preset
+- [ ] Render stays pure. Derived state and click handlers are not in an effect
+- [ ] Controls are native elements with accessible names. ARIA was not added to restyle a native control
+- [ ] Untrusted HTML and CSP were left intact
+- [ ] Google TypeScript musts were applied only to a repository under that guide
+
 ## Design (SOLID)
 
 - [ ] Each class/function has a single, clearly stated responsibility (SRP)
@@ -115,8 +125,9 @@ Standard: wiki/tier2-core/code-review-good-to-better/overview.md. The approval b
 - wiki/tier3-working/checklists/testing-review.md
 - wiki/tier3-working/code-review-guidelines/overview.md
 - wiki/tier1-sources/swebok-v4/ka12-quality.md
+- wiki/tier3-working/typescript-react-frontend/overview.md
 - wiki/tier2-core/solid-principles/overview.md
 
 ## Source
 
-SWEBOK V4, KA4 (Construction), KA12 (Quality). PEP 8, PEP 484. OWASP Top 10. Effective Go. "Clean Code" (Martin, 2008). Linus Torvalds review method: wiki/tier2-core/code-review-method/overview.md (Mte90/linus-torvalds-skill, CC0). Google engineering practices: wiki/tier2-core/google-eng-practices/overview.md (google/eng-practices, CC BY 3.0). Good-to-better conduct: wiki/tier2-core/code-review-good-to-better/overview.md (Gergely Orosz, Stack Overflow Blog, 2019-09-30).
+SWEBOK V4, KA4 (Construction), KA12 (Quality). PEP 8, PEP 484. OWASP Top 10. Effective Go. "Clean Code" (Martin, 2008). Linus Torvalds review method: wiki/tier2-core/code-review-method/overview.md (Mte90/linus-torvalds-skill, CC0). Google engineering practices: wiki/tier2-core/google-eng-practices/overview.md (google/eng-practices, CC BY 3.0). Good-to-better conduct: wiki/tier2-core/code-review-good-to-better/overview.md (Gergely Orosz, Stack Overflow Blog, 2019-09-30). TypeScript and React checks summarize `references/typescript-react-frontend/`.

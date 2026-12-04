@@ -1,0 +1,68 @@
+Google TypeScript/JavaScript Style Guide
+https://google.github.io/styleguide/tsguide.html
+
+TypeScript TSConfig Option: strict
+https://www.typescriptlang.org/tsconfig/strict
+
+TypeScript Do's and Don'ts
+https://www.typescriptlang.org/docs/handbook/declaration-files/do-s-and-don-ts.html
+
+TypeScript Handbook: Narrowing
+https://www.typescriptlang.org/docs/handbook/2/narrowing.html
+
+typescript-eslint Shared Configs
+https://typescript-eslint.io/users/configs/
+
+typescript-eslint, Linting with Type Information
+https://typescript-eslint.io/getting-started/typed-linting/
+
+Rules of React
+https://react.dev/reference/rules
+
+Thinking in React
+https://react.dev/learn/thinking-in-react
+
+Keeping Components Pure
+https://react.dev/learn/keeping-components-pure
+
+You Might Not Need an Effect
+https://react.dev/learn/you-might-not-need-an-effect
+
+Choosing the State Structure
+https://react.dev/learn/choosing-the-state-structure
+
+Sharing State Between Components
+https://react.dev/learn/sharing-state-between-components
+
+React Strict Mode
+https://react.dev/reference/react/StrictMode
+
+eslint-plugin-react-hooks
+https://github.com/react/react/blob/main/packages/eslint-plugin-react-hooks/README.md
+
+Using TypeScript with React
+https://react.dev/learn/typescript
+
+Modern Web Guidance guides
+https://developer.chrome.com/docs/modern-web-guidance/guides
+
+web.dev Learn Accessibility
+https://web.dev/learn/accessibility
+
+WCAG 2.2 Quick Reference
+https://www.w3.org/WAI/WCAG22/quickref/
+
+MDN, HTML: A good basis for accessibility
+https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility/HTML
+
+MDN, CSS and JavaScript accessibility best practices
+https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility/CSS_and_JavaScript
+
+ARIA Authoring Practices Guide
+https://www.w3.org/WAI/ARIA/apg/
+
+web.dev Learn Performance
+https://web.dev/learn/performance
+
+Web Vitals
+https://web.dev/articles/vitals

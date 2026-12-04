@@ -52,6 +52,8 @@ Types describe what the program constructed. They do not describe a form post or
 - wiki/tier3-working/typescript-frontend-testing/rtl-common-mistakes.md
 - wiki/tier2-core/google-eng-practices/what-to-look-for.md
 - wiki/tier1-sources/swebok-v4/ka05-testing.md
+- wiki/tier3-working/typescript-react-frontend/tsconfig-strict.md
+- wiki/tier3-working/typescript-react-frontend/typescript-eslint-configs.md
 
 ## Source
 

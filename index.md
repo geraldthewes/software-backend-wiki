@@ -17,6 +17,7 @@
 | Write Python tests | `wiki/tier3-working/python-testing/overview.md` | `checklists/testing-review.md` |
 | Write Go tests | `wiki/tier3-working/golang-testing/overview.md` | `checklists/testing-review.md` |
 | Write TypeScript or frontend tests | `wiki/tier3-working/typescript-frontend-testing/overview.md` | `checklists/testing-review.md` |
+| Write TypeScript or React | `wiki/tier1-sources/swebok-v4/ka04-construction.md` + `typescript-react-frontend/overview.md` | `checklists/pre-commit.md` |
 | Security review | `wiki/tier1-sources/swebok-v4/ka13-security.md` + `owasp/top10-2021-overview.md` | `checklists/security-review.md` |
 | Code review | `wiki/tier1-sources/swebok-v4/ka12-quality.md` + `wiki/tier2-core/code-review-method/overview.md` | `checklists/code-review.md` |
 | Review with Google's engineering practices | `wiki/tier2-core/google-eng-practices/overview.md` | `checklists/code-review.md` |
@@ -294,6 +295,30 @@
 | `wiki/tier3-working/typescript-frontend-testing/cypress.md` | Cypress Best Practices | cy.env, no numeric wait, data-cy is not the default elsewhere |
 | `wiki/tier3-working/typescript-frontend-testing/msw.md` | Mock Service Worker | happy path, server.use, resetHandlers |
 | `wiki/tier3-working/typescript-frontend-testing/storybook-interaction-tests.md` | Storybook Interaction Tests | play, canvas, Vitest addon |
+| `wiki/tier3-working/typescript-react-frontend/overview.md` | TypeScript and React Production | strict, Rules of React, WCAG 2.2, Web Vitals |
+| `wiki/tier3-working/typescript-react-frontend/google-style.md` | Google TypeScript Style | Google-only musts, no column gate |
+| `wiki/tier3-working/typescript-react-frontend/tsconfig-strict.md` | TypeScript strict | nine family flags, not the lint preset |
+| `wiki/tier3-working/typescript-react-frontend/declaration-files.md` | TypeScript Do's and Don'ts | .d.ts, unknown, overloads |
+| `wiki/tier3-working/typescript-react-frontend/narrowing.md` | TypeScript Narrowing | typeof, discriminants, never |
+| `wiki/tier3-working/typescript-react-frontend/typescript-eslint-configs.md` | typescript-eslint Configs | recommended, do not extend all |
+| `wiki/tier3-working/typescript-react-frontend/typed-linting.md` | Typed Linting | projectService, type-checked preset |
+| `wiki/tier3-working/typescript-react-frontend/rules-of-react.md` | Rules of React | pure render, hooks at top level |
+| `wiki/tier3-working/typescript-react-frontend/thinking-in-react.md` | Thinking in React | minimal state, closest parent |
+| `wiki/tier3-working/typescript-react-frontend/keeping-components-pure.md` | Keeping Components Pure | same inputs, same JSX |
+| `wiki/tier3-working/typescript-react-frontend/you-might-not-need-an-effect.md` | You Might Not Need an Effect | derive in render, sync outside |
+| `wiki/tier3-working/typescript-react-frontend/choosing-state-structure.md` | Choosing the State Structure | one status, store an id |
+| `wiki/tier3-working/typescript-react-frontend/sharing-state.md` | Sharing State | lift state, no store |
+| `wiki/tier3-working/typescript-react-frontend/strict-mode.md` | React Strict Mode | development-only extra render |
+| `wiki/tier3-working/typescript-react-frontend/eslint-plugin-react-hooks.md` | eslint-plugin-react-hooks | enforces the rules, does not redefine them |
+| `wiki/tier3-working/typescript-react-frontend/react-typescript.md` | Using TypeScript with React | props, events, context typing |
+| `wiki/tier3-working/typescript-react-frontend/modern-web-guidance.md` | Modern Web Guidance | platform patterns, samples are not dependencies |
+| `wiki/tier3-working/typescript-react-frontend/webdev-accessibility.md` | web.dev Learn Accessibility | course habits, criterion names from the quick reference |
+| `wiki/tier3-working/typescript-react-frontend/wcag-22.md` | WCAG 2.2 Quick Reference | number, name, level, Recommendation wins |
+| `wiki/tier3-working/typescript-react-frontend/mdn-html-accessibility.md` | MDN HTML Accessibility | semantic elements, labels, buttons |
+| `wiki/tier3-working/typescript-react-frontend/mdn-css-javascript-accessibility.md` | MDN CSS and JavaScript Accessibility | focus, color, keyboard |
+| `wiki/tier3-working/typescript-react-frontend/aria-apg.md` | ARIA Authoring Practices | informative patterns, native HTML first |
+| `wiki/tier3-working/typescript-react-frontend/webdev-performance.md` | web.dev Learn Performance | loading and fonts, no Vitals bands |
+| `wiki/tier3-working/typescript-react-frontend/web-vitals.md` | Web Vitals | LCP 2.5s, INP 200ms, CLS 0.1, p75 |
 | `wiki/tier3-working/database-patterns/overview.md` | Database Patterns | ORM, repository, migrations, connection pool |
 | `wiki/tier3-working/database-patterns/repository-pattern.md` | Repository Pattern | persistence abstraction, domain separation |
 | `wiki/tier3-working/database-patterns/migrations.md` | Database Migrations | alembic, golang-migrate, schema versioning |
@@ -676,6 +701,22 @@ Alphabetical. Each term → primary wiki page. Use Ctrl+F / grep to find a term 
 | Cypress | `tier3-working/typescript-frontend-testing/cypress.md` | `tier3-working/typescript-frontend-testing/playwright.md` |
 | Mock Service Worker | `tier3-working/typescript-frontend-testing/msw.md` | `tier3-working/typescript-frontend-testing/webdev-component-testing.md` |
 | Storybook interaction test | `tier3-working/typescript-frontend-testing/storybook-interaction-tests.md` | `tier3-working/typescript-frontend-testing/testing-library-queries.md` |
+| TypeScript production | `tier3-working/typescript-react-frontend/overview.md` | `tier1-sources/swebok-v4/ka04-construction.md` |
+| React production | `tier3-working/typescript-react-frontend/overview.md` | `tier3-working/typescript-react-frontend/rules-of-react.md` |
+| Google TypeScript style | `tier3-working/typescript-react-frontend/google-style.md` | `tier3-working/typescript-react-frontend/tsconfig-strict.md` |
+| strict (TypeScript) | `tier3-working/typescript-react-frontend/tsconfig-strict.md` | `tier3-working/typescript-frontend-testing/webdev-static-analysis.md` |
+| typescript-eslint | `tier3-working/typescript-react-frontend/typescript-eslint-configs.md` | `tier3-working/typescript-react-frontend/typed-linting.md` |
+| narrowing (TypeScript) | `tier3-working/typescript-react-frontend/narrowing.md` | `tier3-working/typescript-react-frontend/tsconfig-strict.md` |
+| Rules of React | `tier3-working/typescript-react-frontend/rules-of-react.md` | `tier3-working/typescript-react-frontend/eslint-plugin-react-hooks.md` |
+| useEffect | `tier3-working/typescript-react-frontend/you-might-not-need-an-effect.md` | `tier3-working/typescript-react-frontend/rules-of-react.md` |
+| React Strict Mode | `tier3-working/typescript-react-frontend/strict-mode.md` | `tier3-working/typescript-react-frontend/keeping-components-pure.md` |
+| WCAG 2.2 | `tier3-working/typescript-react-frontend/wcag-22.md` | `tier3-working/typescript-react-frontend/aria-apg.md` |
+| ARIA APG | `tier3-working/typescript-react-frontend/aria-apg.md` | `tier3-working/typescript-react-frontend/mdn-html-accessibility.md` |
+| Web Vitals | `tier3-working/typescript-react-frontend/web-vitals.md` | `tier3-working/typescript-react-frontend/webdev-performance.md` |
+| INP | `tier3-working/typescript-react-frontend/web-vitals.md` | `tier3-working/typescript-react-frontend/modern-web-guidance.md` |
+| LCP | `tier3-working/typescript-react-frontend/web-vitals.md` | `tier3-working/typescript-react-frontend/modern-web-guidance.md` |
+| CLS | `tier3-working/typescript-react-frontend/web-vitals.md` | `tier3-working/typescript-react-frontend/webdev-performance.md` |
+| Modern Web Guidance | `tier3-working/typescript-react-frontend/modern-web-guidance.md` | `tier3-working/typescript-react-frontend/web-vitals.md` |
 | Threat modeling | `tier2-core/security-practices/threat-modeling.md` | `tier1-sources/swebok-v4/ka13-security.md` |
 | Timeout pattern | `tier2-core/distributed-systems/resilience-patterns.md` | — |
 | TLS | `tier1-sources/owasp/a02-cryptographic-failures.md` | `tier2-core/security-practices/zero-trust.md` |
@@ -728,9 +769,10 @@ Alphabetical. Each term → primary wiki page. Use Ctrl+F / grep to find a term 
 | `golang-testing/` | `wiki/tier3-working/golang-testing/` (17 pages). Summaries, not reproductions. SWEBOK KA5 and Tier 2 testing pages win on pyramid levels, coverage numbers, properties, and mutation score. Uber's `testify` samples are rejected. Go versions before 1.22 for loop capture, and the Go 1.24 `synctest` experiment, are historical |
 | `golang-production/` | `wiki/tier3-working/golang-production/` (22 pages). Summaries, not reproductions. SWEBOK KA4 wins on construction. OWASP wins on secrets and key generation. Later official Go docs win over Effective Go. The Google style guide is canonical. Decisions are normative and not canonical. Best practices are neither. Uber's 99-column limit and underscore-prefixed globals lose. testify stays rejected. Tests stay on the Go testing pages |
 | `typescript-frontend-testing/` | `wiki/tier3-working/typescript-frontend-testing/` (18 pages). Summaries, not reproductions. SWEBOK KA5 and Tier 2 testing pages win on pyramid levels, coverage numbers, properties, and mutation score. The testing trophy does not replace the pyramid for service or domain code. Cypress `data-*` defaults do not apply to Testing Library or Playwright. Enzyme and the web.dev `fetch` stub are rejected |
+| `typescript-react-frontend/` | `wiki/tier3-working/typescript-react-frontend/` (24 pages). Summaries, not reproductions. SWEBOK KA4 wins on construction. OWASP wins on untrusted HTML, authorization, and security headers. The WCAG 2.2 Recommendation wins on conformance. React docs win on components, state, and effects. The TypeScript handbook and compiler `strict` win on the type system. Google's TypeScript style applies to code meant to import into Google. Tests stay on the TypeScript frontend testing pages |
 | `software-design-practices/` | `wiki/tier3-working/software-design-practices/` (9 pages). Summaries, not reproductions. The Manning book text and Refactoring.Guru examples were not ingested. Real Python tutorial bodies linked from the category index were not ingested. SWEBOK, PEP 8, PEP 20, SOLID, GoF, architecture-patterns, and the testing pages win on conflict |
 
 ---
 
 *This file is part of the software-backend-wiki. Updated whenever new pages are created.*
-*Last updated: 2026-12-04*
+*Last updated: 2026-12-03*

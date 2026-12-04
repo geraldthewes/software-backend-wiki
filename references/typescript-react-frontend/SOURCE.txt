@@ -1,0 +1,158 @@
+TypeScript, React, and frontend production ingest
+Captured: 2026-12-03
+Method: structured summaries for wiki re-synthesis. These files are not reproductions of the articles.
+URL list: typescript-react-frontend-production-references.txt at the repository root.
+
+Tier: 3 (working TypeScript and React guides). They do not override SWEBOK KA4 or KA12, or OWASP on injection, access control, and security configuration.
+The WCAG 2.2 Recommendation (https://www.w3.org/TR/WCAG22/) wins on conformance. The quick reference in this set is a map of numbers, names, and levels. It is not the Recommendation.
+Inside this tier, React docs win on components, state, and effects. The TypeScript handbook and the strict option win on the type system. Google's TypeScript style applies to code meant to import into Google and loses outside that scope and on type-system facts.
+Tests stay on wiki/tier3-working/typescript-frontend-testing/.
+
+Sources
+1. google-style.md
+   https://google.github.io/styleguide/tsguide.html
+   Google TypeScript/JavaScript Style Guide. Public text based on the internal guide. The page says the advice may not apply outside Google.
+   Style guides CC BY 3.0. Code samples Apache 2.0. The guide page itself prints no license line.
+   https://creativecommons.org/licenses/by/3.0/
+   Summary only. Column-limit and formatter anchors are empty. No column limit and no formatter name were stated.
+
+2. tsconfig-strict.md
+   https://www.typescriptlang.org/tsconfig/strict
+   TypeScript website, option strict. The page states no date and no license of its own.
+   TypeScript website repository: CC BY 4.0. https://github.com/microsoft/TypeScript-Website/blob/v2/LICENSE
+   Summary only. The nine family flags are the ones the reference lists. The page's prose does not state the compiler default.
+
+3. declaration-files.md
+   https://www.typescriptlang.org/docs/handbook/declaration-files/do-s-and-don-ts.html
+   TypeScript handbook, Do's and Don'ts. Page says last updated Nov 30, 2026. No license line on the page.
+   TypeScript website repository: CC BY 4.0.
+   Summary only. Rules are for .d.ts authoring.
+
+4. narrowing.md
+   https://www.typescriptlang.org/docs/handbook/2/narrowing.html
+   TypeScript handbook, Narrowing. Page says last updated Nov 30, 2026. No license line on the page.
+   TypeScript website repository: CC BY 4.0.
+   The HTML fetch was truncated. The rest was read from packages/documentation/copy/en/handbook-v2/Narrowing.md on the TypeScript-Website v2 branch.
+   Summary only. Assertion-function signatures and the 3.7 notes were not copied.
+
+5. typescript-eslint-configs.md
+   https://typescript-eslint.io/users/configs/
+   typescript-eslint shared configs. The page states no date and no license line.
+   Repository license MIT, covering software and associated documentation.
+   https://github.com/typescript-eslint/typescript-eslint/blob/main/LICENSE
+   Summary only. Linked rule source files were not read. Severities were not invented.
+
+6. typed-linting.md
+   https://typescript-eslint.io/getting-started/typed-linting/
+   typescript-eslint, Linting with Type Information. The page states no date and no license line.
+   Repository license MIT.
+   Summary only. Linked troubleshooting FAQs and the parser reference were not ingested.
+
+7. rules-of-react.md
+   https://react.dev/reference/rules
+   React docs. No byline or date on the page.
+   Docs content CC BY 4.0. https://github.com/reactjs/react.dev/blob/main/LICENSE-DOCS.md
+   Summary only.
+
+8. thinking-in-react.md
+   https://react.dev/learn/thinking-in-react
+   React docs. CC BY 4.0 as above.
+   Summary only.
+
+9. keeping-components-pure.md
+   https://react.dev/learn/keeping-components-pure
+   React docs. CC BY 4.0 as above.
+   Summary only.
+
+10. you-might-not-need-an-effect.md
+    https://react.dev/learn/you-might-not-need-an-effect
+    React docs. CC BY 4.0 as above.
+    Summary only. The page does not name React Query or SWR.
+
+11. choosing-state-structure.md
+    https://react.dev/learn/choosing-the-state-structure
+    React docs. CC BY 4.0 as above.
+    Summary only.
+
+12. sharing-state.md
+    https://react.dev/learn/sharing-state-between-components
+    React docs. CC BY 4.0 as above.
+    Summary only. The page does not mention context.
+
+13. strict-mode.md
+    https://react.dev/reference/react/StrictMode
+    React docs. CC BY 4.0 as above.
+    Summary only. The linked legacy class-method list was not read. The page names constructor, render, and shouldComponentUpdate.
+
+14. eslint-plugin-react-hooks.md
+    https://github.com/react/react/blob/main/packages/eslint-plugin-react-hooks/README.md
+    The GitHub blob did not supply the body. The summary was taken from
+    https://raw.githubusercontent.com/facebook/react/main/packages/eslint-plugin-react-hooks/README.md
+    The README states MIT. The package LICENSE path returned 404.
+    Repository root LICENSE: MIT, Meta Platforms, Inc. and affiliates.
+    https://github.com/facebook/react/blob/main/LICENSE
+    Summary only. The README does not say which rule ids sit in which preset.
+
+15. react-typescript.md
+    https://react.dev/learn/typescript
+    React docs. CC BY 4.0 as above.
+    Summary only. The page does not teach useRef, DOM refs, or React.FC.
+
+16. modern-web-guidance.md
+    https://developer.chrome.com/docs/modern-web-guidance/guides
+    Chrome Developers hub, published 2026-12-01. The hub says the guides are written for AI coding agents.
+    Guide text CC BY 4.0 and sample code Apache 2.0, from the GitHub README the hub links.
+    https://github.com/GoogleChrome/modern-web-guidance
+    Individual guide pages do not repeat a license line.
+    The hub plus 213 guide markdown exports were read. Orientation pages were read as prose. The other guides were reduced from headings and DO/DON'T lines. Code fences were not treated as requirements.
+    Summary only. The hub states no Core Web Vitals bands and no Lighthouse score gate.
+
+17. webdev-accessibility.md
+    https://web.dev/learn/accessibility
+    Google, web.dev. Welcome module names Carie Fisher. Course index Last-Modified 1 December 2026.
+    Content CC BY 4.0. Code samples Apache 2.0.
+    Summary only. 21 module pages plus the index. Quizzes, videos, and CodePens were not read.
+    The course's criterion count is not the quick reference's count.
+
+18. wcag-22.md
+    https://www.w3.org/WAI/WCAG22/quickref/
+    W3C WAI, How to Meet WCAG (Quick Reference). Status line updated 22 September 2025.
+    Copyright © 2025 W3C. The page points at Permission to Use WAI Material. It is not marked Creative Commons. The permission page names the W3C Document License unless a page is marked CC.
+    Summary only. Techniques and Understanding pages were not read. The reference lists 87 criterion headings with number, short name, and level. 4.1.1 is marked 2.0 and 2.1 only.
+    The Recommendation is https://www.w3.org/TR/WCAG22/. This file does not reproduce it.
+
+19. mdn-html-accessibility.md
+    https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility/HTML
+    MDN, Mozilla Contributors. Footer ©1998–2026.
+    CC-BY-SA 2.5 or any later version, via the MDN attribution page.
+    https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license
+    Summary only.
+
+20. mdn-css-javascript-accessibility.md
+    https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility/CSS_and_JavaScript
+    MDN, Mozilla Contributors. Same CC-BY-SA statement.
+    Summary only. The page does not mention prefers-reduced-motion.
+
+21. aria-apg.md
+    https://www.w3.org/WAI/ARIA/apg/
+    W3C WAI, ARIA Authoring Practices Guide. Copyright © 2026 W3C.
+    Fetched pages link the W3C Software License and Permission to Use WAI Material. License text was not copied.
+    Summary only. The introduction says the library has more than 30 patterns. 30 names were taken from the index. Individual pattern pages were not opened.
+    practices/read-me-first/ was read. about/read-me-first/ is a 404.
+    The APG says it is not a normative standard.
+
+22. webdev-performance.md
+    https://web.dev/learn/performance
+    Google, web.dev Learn Performance. No single author on the fetched pages.
+    Content CC BY 4.0. Code samples Apache 2.0.
+    Summary only. Index, welcome, 13 modules, and the badge quiz. The course does not state LCP, INP, or CLS good bands.
+
+23. web-vitals.md
+    https://web.dev/articles/vitals
+    Philip Walton. Published 2020-05-04. Updated 2024-10-31.
+    Content CC BY 4.0. Code samples Apache 2.0.
+    Child pages read for definitions: https://web.dev/articles/lcp , https://web.dev/articles/inp , https://web.dev/articles/cls
+    Summary only. Optimize guides were not fetched. The beacon snippet is an example.
+
+Read-only after ingest. Re-synthesize wiki/tier3-working/typescript-react-frontend/ from these summaries.
+Do not paste the articles into the wiki.

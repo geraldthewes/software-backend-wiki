@@ -41,6 +41,7 @@ wiki/
 | Go production practices (Effective Go, Google style, Uber, slog) | 22 |
 | Go testing practices (go test, Google style, Uber tables) | 17 |
 | TypeScript and frontend testing (Testing Library, Vitest, Playwright) | 18 |
+| TypeScript and React production (style, React, WCAG, Web Vitals) | 24 |
 | Database patterns | 4 |
 | API design (REST, OpenAPI, gRPC) | 4 |
 | Observability (logging, metrics, SLO/SLI) | 4 |
@@ -48,7 +49,7 @@ wiki/
 | Google engineering practices (code review) | 11 |
 | Good-to-better code reviews (Orosz) | 1 |
 | Worked examples (executable Python code) | 3 |
-| **Total** | **226** |
+| **Total** | **250** |
 
 The total counts every markdown file under `wiki/`. The rows name the areas this table calls out, and earlier areas are only partly listed, so the row counts add up to less than the total.
 
@@ -116,5 +117,17 @@ This wiki synthesizes and summarizes content from authoritative third-party sour
 - **Cypress**, "Best practices" — [docs.cypress.io](https://docs.cypress.io/app/core-concepts/best-practices). Structured summary only. The fetch was truncated after `baseUrl`. Cypress Cloud is not required. The page's `data-*` default does not apply to Testing Library or Playwright.
 - **Mock Service Worker**, best-practice guides — MIT. [mswjs.io/guides/best-practices](https://mswjs.io/guides/best-practices/). The hub returned no article body. The summary uses the child guides under that section and the related docs page "Avoid request assertions". Full pages were not copied.
 - **Storybook**, "Interaction tests" — MIT. [storybook.js.org](https://storybook.js.org/docs/writing-tests/interaction-testing). Structured summary only. The sample's `getByTestId` loses to the page's own query priority.
+
+- **Google TypeScript/JavaScript Style Guide** — © Google. Style guides licensed [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Code samples Apache 2.0. [google.github.io/styleguide/tsguide.html](https://google.github.io/styleguide/tsguide.html). Structured summary only. The published column-limit and formatter anchors are empty. The guide says the advice may not apply outside Google.
+- **TypeScript handbook and TSConfig** (`strict`, declaration-file do's and don'ts, narrowing) — TypeScript website. The pages state no license of their own. The website repository is [CC BY 4.0](https://github.com/microsoft/TypeScript-Website/blob/v2/LICENSE). Structured summaries only.
+- **typescript-eslint** shared configs and typed linting — repository license MIT. [typescript-eslint.io](https://typescript-eslint.io/users/configs/). Structured summaries only. Rule-source files were not read.
+- **React documentation** (Rules of React, Thinking in React, Keeping Components Pure, You Might Not Need an Effect, Choosing the State Structure, Sharing State, Strict Mode, Using TypeScript) — docs content [CC BY 4.0](https://github.com/reactjs/react.dev/blob/main/LICENSE-DOCS.md). [react.dev](https://react.dev/reference/rules). Structured summaries only.
+- **eslint-plugin-react-hooks** — README states MIT. React repository root license MIT, © Meta Platforms, Inc. and affiliates. [github.com/facebook/react](https://github.com/facebook/react/blob/main/LICENSE). Structured summary only. The README does not assign rule ids to presets.
+- **Modern Web Guidance** — Chrome Developers hub, published 2026-12-01. Guide text [CC BY 4.0](https://github.com/GoogleChrome/modern-web-guidance) and sample code Apache 2.0. Structured summary of the hub and 213 guides. Samples are not required dependencies. The hub states no Core Web Vitals bands.
+- **web.dev Learn Accessibility** and **web.dev Learn Performance** — © Google. Content [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Code samples Apache 2.0. Structured summaries only. Quizzes and videos were not ingested. The accessibility course's criterion count is not the quick reference's count.
+- **How to Meet WCAG 2.2 (Quick Reference)** — © 2025 W3C. [w3.org/WAI/WCAG22/quickref](https://www.w3.org/WAI/WCAG22/quickref/). The page points at Permission to Use WAI Material and is not marked Creative Commons. Structured summary of organization plus criterion number, short name, and level. Techniques were not copied. The Recommendation is [WCAG 2.2](https://www.w3.org/TR/WCAG22/) and wins on conformance.
+- **MDN accessibility guides** (HTML, and CSS and JavaScript) — © Mozilla Contributors. [CC BY-SA 2.5 or later](https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license). Structured summaries only.
+- **ARIA Authoring Practices Guide** — © 2026 W3C. [w3.org/WAI/ARIA/apg](https://www.w3.org/WAI/ARIA/apg/). The APG says it is not a normative standard. Pattern names were listed. Pattern pages were not opened.
+- **Web Vitals** — Philip Walton, published 2020-05-04, updated 2024-10-31. Content CC BY 4.0. Code samples Apache 2.0. [web.dev/articles/vitals](https://web.dev/articles/vitals). Structured summary only, including the LCP, INP, and CLS definition pages. The beacon snippet is an example.
 
 The summaries and wiki pages in this repository are transformative works for educational purposes. No claim of ownership is made over the original standards, specifications, or publications referenced herein.

@@ -206,6 +206,18 @@
 | typescript-frontend-testing/cypress | CONFLICTS_WITH | typescript-frontend-testing/overview | data-cy as the default selector loses to role and accessible name. Cypress remains valid where the repo already uses it |
 | typescript-frontend-testing/write-tests | CONFLICTS_WITH | ka05-testing | The made-up 70% coverage figure loses to KA5 unit-level statement coverage above 90% and branch coverage above 80% |
 | testing-review checklist | ENFORCES | typescript-frontend-testing/overview | The TypeScript and frontend section of the checklist is the overview's scan |
+| typescript-react-frontend/overview | EXTENDS | ka04-construction | Production TypeScript and React habits implement KA4. KA4 wins on construction |
+| typescript-react-frontend/overview | REQUIRES | typescript-react-frontend/rules-of-react | React docs define render, hooks, and effects. A style guide does not |
+| typescript-react-frontend/overview | REQUIRES | typescript-react-frontend/tsconfig-strict | New TypeScript leaves compiler strict on. The nine family flags are that page's list |
+| typescript-react-frontend/wcag-22 | COMPLEMENTS | typescript-react-frontend/overview | The quick reference supplies number, name, and level. The WCAG 2.2 Recommendation wins on conformance |
+| typescript-react-frontend/aria-apg | CONFLICTS_WITH | typescript-react-frontend/overview | A custom ARIA widget loses to a native element that already has the role and the keyboard behavior |
+| typescript-react-frontend/google-style | CONFLICTS_WITH | typescript-react-frontend/overview | Google musts apply to code meant to import into Google. They lose to the handbook on type-system facts, and they are not a column gate |
+| typescript-react-frontend/you-might-not-need-an-effect | IMPLEMENTS | typescript-react-frontend/rules-of-react | Derive in render. An effect syncs with an outside system. The hooks plugin does not redefine that split |
+| typescript-react-frontend/web-vitals | COMPLEMENTS | ka12-quality | Field LCP, INP, and CLS bands. A faster paint does not outrank KA12 or OWASP |
+| typescript-react-frontend/modern-web-guidance | COMPLEMENTS | typescript-react-frontend/web-vitals | The 50/250 millisecond split is a main-thread heuristic. It is not the INP good band |
+| typescript-frontend-testing/overview | COMPLEMENTS | typescript-react-frontend/overview | Tests stay on the testing pages. Query priority is not restated here |
+| typescript-frontend-testing/webdev-static-analysis | COMPLEMENTS | typescript-react-frontend/tsconfig-strict | Both say new TypeScript ships compiler strict. The option page lists the family |
+| pre-commit checklist | ENFORCES | typescript-react-frontend/overview | The TypeScript and React section of the checklist is the overview's scan |
 | golang-production/overview | EXTENDS | ka04-construction | Production Go habits implement KA4. KA4 wins on construction principles |
 | golang-production/overview | REQUIRES | golang-production/google-style-guide | The style guide is the canonical normative document in this set |
 | golang-production/google-style-decisions | IMPLEMENTS | golang-production/overview | Normative, not canonical, and subordinate to the style guide |
@@ -311,6 +323,14 @@ These are the recommended reading sequences for common agent tasks. Follow in or
 5. wiki/tier3-working/golang-testing/overview.md                      # Go habits; Tier 1 and Tier 2 win conflicts
 6. wiki/tier3-working/golang/toolchain.md                             # go test flags, including -race and -cover
 7. wiki/tier3-working/checklists/testing-review.md                    # Apply before PR
+```
+
+### "Write Production TypeScript or React"
+```
+1. wiki/tier1-sources/swebok-v4/ka04-construction.md       # Construction principles
+2. wiki/tier3-working/typescript-react-frontend/overview.md  # Sourced UI habits. KA4, React, the handbook, and WCAG 2.2 win
+3. wiki/tier3-working/typescript-frontend-testing/overview.md  # When the change includes tests. KA5 and Tier 2 win
+4. wiki/tier3-working/checklists/pre-commit.md             # Apply before every commit
 ```
 
 ### "Test a TypeScript or Frontend Module"

@@ -34,6 +34,23 @@
 - [ ] Keys and other secret material use `crypto/rand`, not `math/rand`
 - [ ] Exported names have a doc comment. A deprecation starts with `Deprecated:`
 
+### Code Style (TypeScript and React)
+
+Applies when the change includes TypeScript or React UI. Rules are reconciled in `wiki/tier3-working/typescript-react-frontend/overview.md`. SWEBOK KA4 wins on construction. The WCAG 2.2 Recommendation wins on conformance. Do not invent an AA mandate. Google style musts apply only when the repository is under that guide.
+
+- [ ] Compiler `strict` stays on. It was not loosened. A typescript-eslint `strict` preset was not described as that flag
+- [ ] New lint starts from `recommended` or `recommended-type-checked`. The config does not extend `all`. Typed linting sets `parserOptions.projectService`
+- [ ] Hooks follow the Rules of React. An effect is not used to derive state or to handle an event that belongs in a handler
+- [ ] React Strict Mode's extra effect run is not treated as production behavior
+- [ ] Shared state is lifted to the closest common parent. No global store was added because a page exists
+- [ ] Untrusted HTML is not assigned to `innerHTML` or `dangerouslySetInnerHTML`. CSP is not weakened for a metric
+- [ ] Hiding a control is not the authorization check
+- [ ] Native HTML comes before ARIA. A custom widget follows the APG only when the native element cannot express it
+- [ ] No column-count gate was added from the Google guide. Google musts were not applied to a repository outside that guide
+- [ ] A cited WCAG failure has a number, a short name, a level, and the product's chosen target
+- [ ] A field performance claim uses the Web Vitals bands (LCP within 2.5 seconds, INP at or under 200 milliseconds, CLS at or under 0.1, at the 75th percentile). No Lighthouse score was invented
+- [ ] Tests, if any, follow the TypeScript and frontend testing overview
+
 ### Type Safety
 
 - [ ] All new public functions/methods have type hints (Python) or explicit types (Go)
@@ -85,9 +102,10 @@
 - wiki/tier1-sources/python-peps/pep-484-type-hints.md
 - wiki/tier3-working/golang/toolchain.md
 - wiki/tier3-working/golang-production/overview.md
+- wiki/tier3-working/typescript-react-frontend/overview.md
 - wiki/tier3-working/python/logging.md
 - wiki/tier3-working/observability/structured-logging.md
 
 ## Source
 
-OpenSSF Pyscg secure coding standard. PEP 8, PEP 484. OWASP Top 10. SWEBOK V4, KA13 Security. Go production checks summarize `references/golang-production/`.
+OpenSSF Pyscg secure coding standard. PEP 8, PEP 484. OWASP Top 10. SWEBOK V4, KA13 Security. Go production checks summarize `references/golang-production/`. TypeScript and React checks summarize `references/typescript-react-frontend/`.
