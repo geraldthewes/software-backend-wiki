@@ -536,7 +536,7 @@ This curve is the economic justification for TDD, shift-left testing, and the Te
 - wiki/tier2-core/testing-strategies/property-based-testing.md
 - wiki/tier2-core/testing-strategies/mutation-testing.md
 - wiki/tier3-working/python/pytest-patterns.md
-- wiki/tier3-working/checklists/definition-of-done.md
+- wiki/tier2-core/engineering-playbook/agile-development.md
 
 ## Source
 

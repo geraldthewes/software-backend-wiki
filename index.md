@@ -101,13 +101,13 @@
 
 | File | Standard | Key Terms |
 |------|---------|-----------|
-| `wiki/tier1-sources/martin-fowler/bounded-context.md` | Bounded Context | domain-driven design, ubiquitous language, strategic design |
+| `wiki/tier1-sources/martin-fowler/martin-fowler-bounded-context.md` | Bounded Context | domain-driven design, ubiquitous language, strategic design |
 
 ### Eric Evans
 
 | File | Standard | Key Terms |
 |------|---------|-----------|
-| `wiki/tier1-sources/eric-evans/ddd-reference.md` | Domain-Driven Design Reference | bounded context, ubiquitous language, aggregates, entities, value objects |
+| `wiki/tier1-sources/eric-evans/domainlanguage-ddd-reference.md` | Domain-Driven Design Reference | bounded context, ubiquitous language, aggregates, entities, value objects |
 
 ### W3C Standards
 
@@ -194,7 +194,7 @@
 | File | Topic | Key Terms |
 |------|-------|-----------|
 | `wiki/tier3-working/python/overview.md` | Python Best Practices | Python, idiomatic, PEP |
-| `wiki/tier3-working/ddd/overview.md` | Domain-Driven Design Crew Resources | DDD Crew / DDD | welcome to DDD, starter modelling, bounded context canvas, event storming |
+| `wiki/tier3-working/ddd/overview.md` | DDD Crew — Welcome to DDD | bounded context, ubiquitous language, entity, value object, aggregate, domain event |
 | `wiki/tier3-working/python/idioms.md` | Python Idioms | list comprehension, dataclass, context manager, Pythonic |
 | `wiki/tier3-working/python/type-system.md` | Python Type System | typing, Optional, Union, TypeVar, Protocol |
 | `wiki/tier3-working/python/functional-core.md` | Functional Core / Imperative Shell | pure functions, side effects, immutability |
@@ -233,7 +233,7 @@
 | `wiki/tier3-working/software-design-practices/manning-mak.md` | Software Design for Python Programmers | Manning product page, cohesion, book text not ingested |
 | `wiki/tier3-working/software-design-practices/refactoring-guru-python.md` | Refactoring.Guru Python Catalog | GoF name map, Python substitutes, examples not ingested |
 | `wiki/tier3-working/golang/overview.md` | Go Best Practices | Go, Effective Go, idiomatic |
-| `wiki/tier3-working/awesome-ddd/overview.md` | Awesome Domain-Driven Design | heynickc / DDD, CQRS, Event Sourcing | books, free eBooks, training, videos, community, blogs, sample projects |
+| `wiki/tier3-working/awesome-ddd/overview.md` | Awesome Domain-Driven Design | books, training, CQRS, event sourcing, event storming, sample projects |
 | `wiki/tier3-working/golang/idioms.md` | Go Idioms | error wrapping, interfaces, defer, named returns |
 | `wiki/tier3-working/golang/concurrency.md` | Go Concurrency | goroutines, channels, WaitGroup, select, context |
 | `wiki/tier3-working/golang/toolchain.md` | Go Toolchain | go build, go test, golangci-lint, go mod |
@@ -338,6 +338,7 @@ Alphabetical. Each term → primary wiki page. Use Ctrl+F / grep to find a term 
 | Abstract Base Class (ABC) | `tier2-core/solid-principles/ocp.md` | `tier3-working/python/idioms.md` |
 | Aggregate | `tier2-core/architecture-patterns/aggregates.md` | `tier2-core/architecture-patterns/overview.md` |
 | Aggregate Root | `tier2-core/architecture-patterns/aggregates.md` | `tier2-core/architecture-patterns/domain-model.md` |
+| Awesome DDD | `tier3-working/awesome-ddd/overview.md` | `tier3-working/ddd/overview.md` |
 | Annotations (__annotations__) | `tier3-working/python/annotations.md` | `tier1-sources/python-peps/pep-484-type-hints.md` |
 | argparse | `tier3-working/python/argparse.md` | `tier3-working/python/overview.md` |
 | Access control | `tier1-sources/owasp/a01-broken-access-control.md` | `tier1-sources/swebok-v4/ka13-security.md` |
@@ -356,6 +357,7 @@ Alphabetical. Each term → primary wiki page. Use Ctrl+F / grep to find a term 
 | Bisectability | `tier2-core/code-review-method/overview.md` | `tier2-core/engineering-playbook/source-control.md` |
 | Bootstrap (composition root) | `tier2-core/architecture-patterns/dependency-injection-bootstrap.md` | `tier3-working/worked-examples/dependency-injection.md` |
 | Bounded Context | `tier2-core/architecture-patterns/aggregates.md` | `tier2-core/architecture-patterns/overview.md` |
+| Bounded Context (Fowler) | `tier1-sources/martin-fowler/martin-fowler-bounded-context.md` | `tier1-sources/eric-evans/domainlanguage-ddd-reference.md` |
 | Bandwidth fallacy | `tier2-core/distributed-systems/fallacies.md` | — |
 | bcrypt | `tier1-sources/owasp/a02-cryptographic-failures.md` | `tier2-core/security-practices/python-pyscg.md` |
 | Behavioral patterns | `tier2-core/design-patterns/behavioral.md` | `tier2-core/design-patterns/overview.md` |
@@ -424,6 +426,8 @@ Alphabetical. Each term → primary wiki page. Use Ctrl+F / grep to find a term 
 | Dependency injection | `tier2-core/architecture-patterns/dependency-injection-bootstrap.md` | `tier3-working/worked-examples/dependency-injection.md` |
 | Domain event | `tier2-core/architecture-patterns/domain-events-message-bus.md` | `tier2-core/architecture-patterns/aggregates.md` |
 | Domain-Driven Design | `tier2-core/architecture-patterns/aggregates.md` | `tier2-core/architecture-patterns/overview.md` |
+| Domain-Driven Design Reference | `tier1-sources/eric-evans/domainlanguage-ddd-reference.md` | `tier1-sources/martin-fowler/martin-fowler-bounded-context.md` |
+| DDD Crew | `tier3-working/ddd/overview.md` | `tier3-working/awesome-ddd/overview.md` |
 | Domain Model | `tier2-core/architecture-patterns/domain-model.md` | `tier2-core/architecture-patterns/overview.md` |
 | Developer experience | `tier2-core/engineering-playbook/developer-experience.md` | `tier1-sources/swebok-v4/ka06-operations.md` |
 | DevEx | `tier2-core/engineering-playbook/developer-experience.md` | — |
@@ -677,6 +681,7 @@ Alphabetical. Each term → primary wiki page. Use Ctrl+F / grep to find a term 
 | TLS | `tier1-sources/owasp/a02-cryptographic-failures.md` | `tier2-core/security-practices/zero-trust.md` |
 | Type hints | `tier1-sources/python-peps/pep-484-type-hints.md` | `tier3-working/python/type-system.md` |
 | TypeVar | `tier3-working/python/type-system.md` | `tier1-sources/python-peps/pep-484-type-hints.md` |
+| Ubiquitous Language | `tier1-sources/eric-evans/domainlanguage-ddd-reference.md` | `tier1-sources/martin-fowler/martin-fowler-bounded-context.md` |
 | UML | `tier1-sources/swebok-v4/ka11-models-methods.md` | — |
 | Unit of Work | `tier2-core/architecture-patterns/unit-of-work.md` | `tier2-core/architecture-patterns/service-layer.md` |
 | Use Case | `tier2-core/architecture-patterns/service-layer.md` | `tier2-core/architecture-patterns/commands-vs-events.md` |
@@ -709,8 +714,8 @@ Alphabetical. Each term → primary wiki page. Use Ctrl+F / grep to find a term 
 | `Software Development Best Practices for Agent.md` | All wiki pages (primary synthesis source) |
 | `architecture-patterns-with-python.md` | `wiki/tier2-core/architecture-patterns/` (13 pages) |
 | `w3c-skos-primer.md` | `wiki/tier1-sources/w3c/skos-primer.md` |
-| `martin-fowler-bounded-context.md` | `wiki/tier1-sources/martin-fowler/bounded-context.md` |
-| `domainlanguage-ddd-reference.md` | `wiki/tier1-sources/eric-evans/ddd-reference.md` |
+| *(no raw file in `references/`; the wiki page is the stored abstract)* | `wiki/tier1-sources/martin-fowler/martin-fowler-bounded-context.md` |
+| *(no raw file in `references/`; the wiki page is the stored abstract)* | `wiki/tier1-sources/eric-evans/domainlanguage-ddd-reference.md` |
 | `ddd-crew-welcome-to-ddd.md` | `wiki/tier3-working/ddd/overview.md` |
 | `awesome-ddd.md` | `wiki/tier3-working/awesome-ddd/overview.md` |
 | `dotnet-microservices-architecture.md` | `wiki/tier3-working/dotnet/overview.md` |
@@ -728,4 +733,4 @@ Alphabetical. Each term → primary wiki page. Use Ctrl+F / grep to find a term 
 ---
 
 *This file is part of the software-backend-wiki. Updated whenever new pages are created.*
-*Last updated: 2026-12-03*
+*Last updated: 2026-12-04*

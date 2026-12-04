@@ -48,7 +48,7 @@ wiki/
 | Google engineering practices (code review) | 11 |
 | Good-to-better code reviews (Orosz) | 1 |
 | Worked examples (executable Python code) | 3 |
-| **Total** | **227** |
+| **Total** | **226** |
 
 The total counts every markdown file under `wiki/`. The rows name the areas this table calls out, and earlier areas are only partly listed, so the row counts add up to less than the total.
 

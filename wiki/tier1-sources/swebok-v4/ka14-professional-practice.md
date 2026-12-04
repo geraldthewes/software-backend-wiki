@@ -125,7 +125,7 @@ Software engineers make decisions with societal consequences:
 
 ## See Also
 - `wiki/tier1-sources/swebok-v4/ka09-engineering-management.md`
-- `wiki/tier1-sources/swebok-v4/acm-ieee-ethics/code-of-ethics.md`
+- `wiki/tier1-sources/acm-ieee-ethics/code-of-ethics.md`
 - `wiki/tier1-sources/swebok-v4/ka12-quality.md`
 
 ## Source

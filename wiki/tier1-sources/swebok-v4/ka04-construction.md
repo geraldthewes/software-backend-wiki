@@ -393,8 +393,8 @@ Code review is a mandatory construction activity, not a bureaucratic step. Its p
 - wiki/tier1-sources/swebok-v4/ka05-testing.md
 - wiki/tier1-sources/swebok-v4/ka12-quality.md
 - wiki/tier1-sources/swebok-v4/ka13-security.md
-- wiki/tier1-sources/python-peps/pep8-style.md
-- wiki/tier3-working/python/type-hints.md
+- wiki/tier1-sources/python-peps/pep-008-style.md
+- wiki/tier3-working/python/type-system.md
 - wiki/tier3-working/checklists/code-review.md
 
 ## Source

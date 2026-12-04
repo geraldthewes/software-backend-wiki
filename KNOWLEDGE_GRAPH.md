@@ -229,6 +229,15 @@
 | software-design-practices/wikipedia-coding-practices | REFERENCES | ka12-quality | The survey's quality lists defer to KA12; name the attribute the change optimizes |
 | software-design-practices/refactoring-guru-python | REFERENCES | design-patterns/overview | Catalog names map onto the Tier 2 pages; examples were not ingested |
 | design-review checklist | ENFORCES | software-design-practices/overview | The module-design section is the overview's scan |
+| martin-fowler/bounded-context | REFERENCES | eric-evans/ddd-reference | Fowler's article applies Evans. File: `wiki/tier1-sources/martin-fowler/martin-fowler-bounded-context.md` |
+| eric-evans/ddd-reference | REFERENCES | ka03-design | Evans' definitions are the Tier 1 vocabulary. File: `wiki/tier1-sources/eric-evans/domainlanguage-ddd-reference.md` |
+| architecture-patterns/overview | REFERENCES | eric-evans/ddd-reference | The pattern catalog uses Evans' terms. Evans wins on the definitions |
+| architecture-patterns/domain-model | REFERENCES | eric-evans/ddd-reference | Entity and value object |
+| architecture-patterns/aggregates | REFERENCES | martin-fowler/bounded-context | An aggregate's consistency stays inside one bounded context |
+| ddd/overview | COMPLEMENTS | eric-evans/ddd-reference | Crew starter list. Evans remains the reference. File: `wiki/tier3-working/ddd/overview.md` |
+| awesome-ddd/overview | REFERENCES | ddd/overview | Curated list, not an authority over Tier 1 or the architecture-pattern pages |
+| data-mesh/overview | REFERENCES | martin-fowler/bounded-context | Domain ownership follows bounded contexts |
+| data-mesh/overview | REFERENCES | eric-evans/ddd-reference | Data mesh applies DDD terms |
 
 ---
 
@@ -464,4 +473,4 @@ These are the recommended reading sequences for common agent tasks. Follow in or
 ---
 
 *This file is part of the software-backend-wiki. Update when new entities or relationships are added.*
-*Last updated: 2026-12-03 (golang-production added)*
+*Last updated: 2026-12-04 (DDD source pages added to the adjacency table)*

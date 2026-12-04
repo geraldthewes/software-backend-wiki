@@ -425,3 +425,20 @@ Append-only record of all ingest, creation, and update events. Never edit or del
 | 2026-12-03 | UPDATE | wiki/tier3-working/observability/structured-logging.md | — | grok-4.7 | See Also: slog |
 | 2026-12-03 | UPDATE | wiki/tier3-working/observability/overview.md | — | grok-4.7 | See Also: slog |
 | 2026-12-03 | UPDATE | README.md | — | grok-4.7 | Third-party notices for the Go production sources. Coverage row. Total is 227 wiki markdown files |
+| 2026-12-04 | UPDATE | wiki/tier1-sources/swebok-v4/ka02-architecture.md | — | grok-4.7 | See Also: cap-pacelc, fallacies, twelve-factor-app/factors, design-review. Removed adr-template; the ADR template is in this page |
+| 2026-12-04 | UPDATE | wiki/tier1-sources/swebok-v4/ka03-design.md | — | grok-4.7 | See Also: protocols and ABCs retargeted to python/type-system; dataclasses retargeted to python/idioms |
+| 2026-12-04 | UPDATE | wiki/tier1-sources/swebok-v4/ka04-construction.md | — | grok-4.7 | See Also: pep8-style retargeted to pep-008-style; type-hints retargeted to python/type-system |
+| 2026-12-04 | UPDATE | wiki/tier1-sources/swebok-v4/ka05-testing.md | — | grok-4.7 | See Also: definition-of-done retargeted to engineering-playbook/agile-development |
+| 2026-12-04 | UPDATE | wiki/tier1-sources/swebok-v4/ka12-quality.md | — | grok-4.7 | See Also: definition-of-done retargeted to engineering-playbook/agile-development |
+| 2026-12-04 | UPDATE | wiki/tier1-sources/swebok-v4/ka13-security.md | — | grok-4.7 | See Also: owasp/top10 retargeted to top10-2021-overview; secure-coding retargeted to python-pyscg |
+| 2026-12-04 | UPDATE | wiki/tier1-sources/swebok-v4/ka14-professional-practice.md | — | grok-4.7 | See Also: ethics path corrected to acm-ieee-ethics/code-of-ethics |
+| 2026-12-04 | UPDATE | wiki/tier2-core/data-mesh/overview.md | — | grok-4.7 | See Also: DDD paths corrected to the files on disk |
+| 2026-12-04 | UPDATE | wiki/tier1-sources/martin-fowler/martin-fowler-bounded-context.md | — | grok-4.7 | Template sections added. Abstract kept. The 2026-05-19 CREATE row names a path this file never had |
+| 2026-12-04 | UPDATE | wiki/tier1-sources/eric-evans/domainlanguage-ddd-reference.md | — | grok-4.7 | Template sections added. Abstract kept. The 2026-05-19 CREATE row names a path this file never had. references/domainlanguage-ddd-reference.md was never committed |
+| 2026-12-04 | UPDATE | wiki/tier3-working/ddd/overview.md | references/ddd-crew-welcome-to-ddd.md | grok-4.7 | Template sections added. Abstract kept. Identical duplicate removed |
+| 2026-12-04 | DELETE | wiki/tier3-working/ddd/ddd-crew-welcome-to-ddd.md | references/ddd-crew-welcome-to-ddd.md | grok-4.7 | Byte-identical to ddd/overview.md. Overview kept as the directory entry |
+| 2026-12-04 | UPDATE | wiki/tier3-working/awesome-ddd/overview.md | references/awesome-ddd.md | grok-4.7 | Template sections added. Abstract kept |
+| 2026-12-04 | UPDATE | index.md | — | grok-4.7 | DDD catalog paths, keyword rows, and source map now match the files on disk. Fowler and Evans raw reference files are not in references/ |
+| 2026-12-04 | UPDATE | KNOWLEDGE_GRAPH.md | — | grok-4.7 | Adjacency rows for Evans, Fowler bounded context, DDD Crew, awesome-ddd, and data mesh |
+| 2026-12-04 | UPDATE | references/golang-testing/SOURCE.txt | references/golang-testing/golang-testing-references.txt | grok-4.7 | URL list moved from the repository root into references/golang-testing/ |
+| 2026-12-04 | UPDATE | README.md | — | grok-4.7 | Wiki markdown total is 226 after the duplicate DDD page was removed |

@@ -65,8 +65,8 @@ The fundamental building block of a data mesh, consisting of:
 - wiki/tier2-core/architecture-patterns/overview.md
 - wiki/tier2-core/architecture-patterns/domain-model.md
 - wiki/tier2-core/architecture-patterns/aggregates.md
-- wiki/tier1-sources/martin-fowler/bounded-context.md
-- wiki/tier1-sources/eric-evans/ddd-reference.md
+- wiki/tier1-sources/martin-fowler/martin-fowler-bounded-context.md
+- wiki/tier1-sources/eric-evans/domainlanguage-ddd-reference.md
 - wiki/tier2-core/distributed-systems/cap-pacelc.md
 - wiki/tier3-working/api-design/overview.md
 - wiki/tier3-working/observability/overview.md
