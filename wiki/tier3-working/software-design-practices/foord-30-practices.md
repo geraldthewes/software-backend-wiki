@@ -6,7 +6,7 @@
 
 Michael Foord published thirty personal practices on Opensource.com in 2017, drawn from joining the Ansible team. He is a Python core developer and the author of the mock library that became `unittest.mock`. The article says the list is not dogma. It is licensed CC BY-SA 4.0.
 
-The design points that this wiki keeps are YAGNI, the rule of three, fail fast, injection, no work in constructors, generators over iterator objects, and discussing design before the code is finished. The coverage number loses to SWEBOK KA5. The class-versus-function point is context-dependent and is decided on the overview page.
+The design points that this wiki keeps are YAGNI, the rule of three, fail fast, injection, no work in constructors, generators over iterator objects, and discussing design before the code is finished. The coverage number loses to SWEBOK KA5. The class-versus-function point is context-dependent and is decided on the overview page. The statements of yagni and of the rule of three are `wiki/tier2-core/design-heuristics/yagni.md` and `wiki/tier2-core/design-heuristics/rule-of-three.md`. This page keeps Foord's Python consequences. When a helper grows a per-caller conditional, `wiki/tier2-core/design-heuristics/wrong-abstraction.md` wins over keeping the helper.
 
 ## Key Concepts
 
@@ -79,6 +79,9 @@ Point 30 is management: uninterrupted feature work with no debt payment slows th
 ## See Also
 
 - wiki/tier3-working/software-design-practices/overview.md
+- wiki/tier2-core/design-heuristics/yagni.md
+- wiki/tier2-core/design-heuristics/rule-of-three.md
+- wiki/tier2-core/design-heuristics/wrong-abstraction.md
 - wiki/tier3-working/software-design-practices/nsls-ii-principles.md
 - wiki/tier1-sources/swebok-v4/ka05-testing.md
 - wiki/tier3-working/python-testing/overview.md

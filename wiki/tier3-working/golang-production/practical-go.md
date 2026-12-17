@@ -129,6 +129,7 @@ Do not start a goroutine unless you know when it stops. Two servers should retur
 
 - wiki/tier1-sources/swebok-v4/ka04-construction.md
 - wiki/tier3-working/golang-production/overview.md
+- wiki/tier2-core/design-heuristics/deep-modules.md
 - wiki/tier3-working/golang-production/google-style-guide.md
 - wiki/tier3-working/golang-production/google-style-decisions.md
 - wiki/tier3-working/golang/idioms.md

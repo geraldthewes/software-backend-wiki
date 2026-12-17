@@ -1,12 +1,14 @@
 # Software Design Practices (Tier 3)
 
-> **Tier 3** | Source: eight practitioner and survey sources in `references/software-design-practices/` | Authority: working | Derives From: SWEBOK KA3, SWEBOK KA4, PEP 8, PEP 20, SOLID, `wiki/tier2-core/design-patterns/`
+> **Tier 3** | Source: eight practitioner and survey sources in `references/software-design-practices/` | Authority: working | Derives From: SWEBOK KA3, SWEBOK KA4, PEP 8, PEP 20, SOLID, `wiki/tier2-core/design-heuristics/overview.md`, `wiki/tier2-core/design-patterns/`
 
 ## Summary
 
 This page is the working guide for designing Python modules and small services. It reconciles eight sources captured on 2026-11-09. Refactoring.Guru was listed twice and is one source. The sources agree on a short list: state the problem before coding, keep each unit small and explicit, separate I/O from logic, fail with a useful error, and add abstraction only after the shape of the problem has been seen more than once.
 
 They disagree on classes versus functions, on coverage numbers, on line length, and on how private a name is. SWEBOK, the PEPs, SOLID, the architecture-patterns pages, and the testing pages win those disagreements. Use this page while designing. Open a source page only for that author's specific rule.
+
+Yagni, the rule of three, a wrong extraction, and module depth are decided on `wiki/tier2-core/design-heuristics/overview.md`. That page wins over the restatements below. This page keeps the Python-shaped consequences.
 
 The Manning book and the Refactoring.Guru example pages were not read. Do not attribute chapter rules or pattern code to them.
 
@@ -39,6 +41,10 @@ The Manning book and the Refactoring.Guru example pages were not read. Do not at
 | Wikipedia: Pascal case is often the better variable name. Comment what each variable is for | PEP 8 | Python variables are `snake_case`. The name carries the meaning. Comment why, and only when the code cannot show it |
 | Real Python index and the Hitchhiker's Guide restate the Zen and PEP 8 | The PEP pages | Do not maintain a second copy of PEP 8 or PEP 20 from these guides |
 | Refactoring.Guru catalog shows class-shaped Singleton, Strategy, Iterator, Visitor | `design-patterns/overview.md` | Try a module-level instance or an injected object, a callable, a generator, a decorator, or `singledispatch` before the class hierarchy |
+| Foord and the bullets below restate yagni and the rule of three | `design-heuristics/overview.md` | The Tier 2 pages state the rules. This page keeps the Python consequences: no commented-out code, room for a later keyword, a tested helper |
+| NSLS-II "wide over deep" versus a deep module | Both, on different axes | NSLS-II forbids a tall special-purpose stack. Ousterhout requires a small interface with the functionality behind it. Do not split a deep module into pass-throughs, and do not add unused features to make a module "general" |
+| Ousterhout's 200–2000 line remark versus Foord's 30-line and 500-line prompts | Neither number | Cohesion and depth decide. A line count is not a failing gate |
+| Ousterhout: handle an error inside the module rather than throw it | Library code still raises for invalid input | A normal end may be designed out of the error channel. A real failure is not discarded. See `design-heuristics/deep-modules.md` |
 
 ### Order of work
 
@@ -54,14 +60,14 @@ For a small change, steps 3 and 4 can be one decision. Do not skip step 2.
 
 ### Shape of a Python unit
 
-- YAGNI for behavior. Do not implement a use that has no caller. An external API may be shaped so a later use can be added without a break. That is part of the signature, not dead code. Commented-out code does not ship.
+- YAGNI for behavior. Do not implement a use that has no caller. An external API may be shaped so a later use can be added without a break. That is part of the signature, not dead code. Commented-out code does not ship. The statement of the rule is `wiki/tier2-core/design-heuristics/yagni.md`.
 - Simple case first, with as few options as possible. Complex cases become extra arguments or extra functions when they are real.
 - A friendly function that guesses may sit on a strict function that accepts only what it needs. Test the strict function. Library code raises. Application code, such as a GUI or a request handler, catches and decides. The exception names the bad value, what is wrong, and what would fix it.
 - Keep I/O in functions that only do I/O. Logic takes and returns ordinary values. This is `python/functional-core.md`.
 - Arguments that would be misread by position are keyword-only (`*` in the signature). Do not hide them in an `options` dict. A mutable default is already forbidden.
 - The return type does not depend on an optional flag. If it must, split the function.
 - Early returns are for the error cases. The success value has one exit. Raising beats returning `None` to mean "the arguments were invalid".
-- Extract a helper the third time the same code appears, and test the helper. Two copies can stay. A helper that exists only to support one test does not need its own tests until something else calls it.
+- Extract a helper the third time the same code appears, and test the helper. Two copies can stay. A helper that exists only to support one test does not need its own tests until something else calls it. The timing rule is `wiki/tier2-core/design-heuristics/rule-of-three.md`. If the helper grows a parameter or a conditional per caller, inline it; see `wiki/tier2-core/design-heuristics/wrong-abstraction.md`.
 - A function past about 30 lines, or a module past about 500, is a prompt to look for a split. Those numbers are Foord's heuristics. They are not a failing gate. Test modules may be longer.
 - Do not do work in `__init__` beyond storing the already-built dependencies. Do not put behavior in `__init__.py` beyond the imports that define the package's public names.
 - Dependencies arrive as parameters. A signature with a long list of collaborators is a sign the function does too much. See `architecture-patterns/dependency-injection-bootstrap.md`.
@@ -124,6 +130,7 @@ Testing mechanics, coverage numbers, and doubles: `python-testing/overview.md`. 
 - wiki/tier1-sources/python-peps/pep-008-style.md
 - wiki/tier1-sources/python-peps/pep-020-zen.md
 - wiki/tier2-core/solid-principles/overview.md
+- wiki/tier2-core/design-heuristics/overview.md
 - wiki/tier2-core/design-patterns/overview.md
 - wiki/tier2-core/architecture-patterns/domain-model.md
 - wiki/tier3-working/python/functional-core.md

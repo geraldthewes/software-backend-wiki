@@ -536,3 +536,30 @@ Append-only record of all ingest, creation, and update events. Never edit or del
 | 2026-12-03 | UPDATE | wiki/tier3-working/typescript-react-frontend/overview.md | — | grok-4.7 | See Also: react-testing overview |
 | 2026-12-03 | UPDATE | wiki/tier2-core/testing-strategies/overview.md | — | grok-4.7 | See Also: react-testing overview |
 | 2026-12-03 | UPDATE | README.md | — | grok-4.7 | Third-party notices. Coverage row. Wiki markdown total is 265 |
+| 2026-12-17 | INGEST | references/design-heuristics/SOURCE.txt | five requested URLs plus two Ousterhout course pages | grok-4.7 | Provenance. Book text not ingested. Summaries, not reproductions |
+| 2026-12-17 | INGEST | references/design-heuristics/ousterhout-book-page.md | https://web.stanford.edu/~ouster/cgi-bin/book.php | grok-4.7 | Second-edition notice only. Extract PDF not fetched. Chapter titles named, chapter text not read |
+| 2026-12-17 | INGEST | references/design-heuristics/ousterhout-modular-design.md | https://web.stanford.edu/~ouster/cgi-bin/cs190-winter18/lecture.php?topic=modularDesign | grok-4.7 | Winter 2018 notes. Public statement of deep and shallow modules. Course files not opened |
+| 2026-12-17 | INGEST | references/design-heuristics/ousterhout-aposd-discussion-2024.md | https://web.stanford.edu/~ouster/cs190-winter24/lectures/aposd/ | grok-4.7 | Agenda only. Define-errors warning recorded. Topic names are not chapter rules |
+| 2026-12-17 | INGEST | references/design-heuristics/metz-wrong-abstraction.md | https://sandimetz.com/blog/2016/1/20/the-wrong-abstraction | grok-4.7 | Structured summary. Talk and 99 Bottles not ingested |
+| 2026-12-17 | INGEST | references/design-heuristics/fowler-yagni.md | https://martinfowler.com/bliki/Yagni.html | grok-4.7 | Four costs and the malleability boundary. Kohavi fraction is a citation, not a gate |
+| 2026-12-17 | INGEST | references/design-heuristics/fowler-beck-design-rules.md | https://martinfowler.com/bliki/BeckDesignRules.html | grok-4.7 | Four rules in priority order. White Book cited, not read |
+| 2026-12-17 | INGEST | references/design-heuristics/wikipedia-rule-of-three.md | https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming) | grok-4.7 | CC BY-SA 4.0. Count and Don Roberts attribution. Refactoring (1999) not read |
+| 2026-12-17 | CREATE | wiki/tier2-core/design-heuristics/overview.md | references/design-heuristics/ | grok-4.7 | Order of application. KA3, KA7, and SOLID win |
+| 2026-12-17 | CREATE | wiki/tier2-core/design-heuristics/deep-modules.md | references/design-heuristics/ousterhout-modular-design.md | grok-4.7 | Depth test from the 2018 notes. Book body excluded. Line counts are not gates |
+| 2026-12-17 | CREATE | wiki/tier2-core/design-heuristics/yagni.md | references/design-heuristics/fowler-yagni.md | grok-4.7 | Presumptive features and the four costs. Refactoring and tests are not violations |
+| 2026-12-17 | CREATE | wiki/tier2-core/design-heuristics/beck-design-rules.md | references/design-heuristics/fowler-beck-design-rules.md | grok-4.7 | Passes the tests, reveals intention, no duplication, fewest elements |
+| 2026-12-17 | CREATE | wiki/tier2-core/design-heuristics/rule-of-three.md | references/design-heuristics/wikipedia-rule-of-three.md | grok-4.7 | Two copies do not require extraction. The third copy does |
+| 2026-12-17 | CREATE | wiki/tier2-core/design-heuristics/wrong-abstraction.md | references/design-heuristics/metz-wrong-abstraction.md | grok-4.7 | Inline a helper that has grown per-caller conditionals |
+| 2026-12-17 | UPDATE | index.md | — | grok-4.7 | Quick Reference, Tier 2 catalog, keywords, source mapping for design-heuristics |
+| 2026-12-17 | UPDATE | KNOWLEDGE_GRAPH.md | — | grok-4.7 | Adjacency rows. Design a New Service, Design a Python Module, and Write Production Python include the overview |
+| 2026-12-17 | UPDATE | AGENTS.md | — | grok-4.7 | Service, detailed-design, and write-Python routing include design-heuristics |
+| 2026-12-17 | UPDATE | wiki/tier3-working/checklists/design-review.md | references/design-heuristics/ | grok-4.7 | Appended module-depth checks. Existing checks kept |
+| 2026-12-17 | UPDATE | wiki/tier3-working/software-design-practices/overview.md | — | grok-4.7 | Yagni, extraction, and depth defer to the Tier 2 pages |
+| 2026-12-17 | UPDATE | wiki/tier3-working/software-design-practices/foord-30-practices.md | — | grok-4.7 | See Also and a pointer. Foord's Python consequences kept |
+| 2026-12-17 | UPDATE | wiki/tier3-working/software-design-practices/nsls-ii-principles.md | — | grok-4.7 | Wide-over-deep disambiguated from a deep module |
+| 2026-12-17 | UPDATE | wiki/tier3-working/software-design-practices/hitchhikers-style.md | — | grok-4.7 | Yagni sentence points at the Tier 2 page |
+| 2026-12-17 | UPDATE | wiki/tier3-working/software-design-practices/wikipedia-coding-practices.md | — | grok-4.7 | Reuse row points at yagni and the rule of three |
+| 2026-12-17 | UPDATE | wiki/tier2-core/solid-principles/overview.md | — | grok-4.7 | See Also: design-heuristics overview |
+| 2026-12-17 | UPDATE | wiki/tier2-core/design-patterns/overview.md | — | grok-4.7 | See Also: design-heuristics overview |
+| 2026-12-17 | UPDATE | wiki/tier3-working/golang-production/practical-go.md | — | grok-4.7 | See Also: deep-modules. Define-errors credit already on the page |
+| 2026-12-17 | UPDATE | README.md | — | grok-4.7 | Third-party notices. Coverage row. Wiki markdown total is 271 |

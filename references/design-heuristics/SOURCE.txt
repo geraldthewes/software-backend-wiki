@@ -1,0 +1,34 @@
+# Design heuristics ingest
+
+Captured: 2026-12-17
+Agent: grok-4.7
+Tier: 2 established practice. SWEBOK KA3 and KA7 win on conflict. SOLID wins on cohesion and on a single reason to change. PEP 8 wins on Python layout and on comment style.
+
+The five URLs below were not catalog sources before this ingest. YAGNI and the rule of three were only restated inside the Tier 3 Foord summary. Ousterhout and Metz appeared only as credits inside the Practical Go summary.
+
+## Requested URLs
+
+1. https://web.stanford.edu/~ouster/cgi-bin/book.php
+2. https://sandimetz.com/blog/2016/1/20/the-wrong-abstraction
+3. https://martinfowler.com/bliki/Yagni.html
+4. https://martinfowler.com/bliki/BeckDesignRules.html
+5. https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming)
+
+## Additional Ousterhout pages
+
+The book page is a second-edition notice. It does not define deep and shallow modules. The book text was not ingested. These two public course pages are his own statement of that idea and of which book topics the course still assigns:
+
+6. https://web.stanford.edu/~ouster/cgi-bin/cs190-winter18/lecture.php?topic=modularDesign
+7. https://web.stanford.edu/~ouster/cs190-winter24/lectures/aposd/
+
+## Not fetched
+
+- Body of *A Philosophy of Software Design*, first or second edition
+- Second-edition extract linked from the book page: https://web.stanford.edu/~ouster/cgi-bin/aposd2ndEdExtract.pdf
+- Course files named by the 2018 notes (`User.java`, `TransportDispatcher.cc`)
+- Wrapup slide PDFs
+- Fowler further-reading pages (Is Design Dead, Rainsberger, Jeffries, Ward's Wiki) and the text of *Extreme Programming Explained*
+- Metz's RailsConf 2014 talk, beyond the two claims the blog attributes to it
+- *99 Bottles of OOP*
+
+Summaries, not reproductions.

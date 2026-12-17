@@ -63,14 +63,26 @@
 - [ ] A pattern, if used, was checked against a callable, a generator, or a decorator first
 - [ ] Style taken from a practitioner guide does not override PEP 8, ruff, or a SWEBOK page
 
+## Module depth and when to abstract
+
+- [ ] No behavior was added for a caller that does not exist; a seam adds no unused behavior
+- [ ] The caller can use the module without learning the steps inside it
+- [ ] No pass-through wrapper was added to satisfy a length preference
+- [ ] The third copy of one behavior is a named, tested helper; the first copy is not a framework
+- [ ] A shared function that would need a per-caller conditional was inlined instead of extended
+- [ ] Tests passed before the structural edit, and that edit did not change behavior
+- [ ] Elements that no current test, name, or shared behavior requires were removed
+- [ ] Invalid input still fails visibly; a normal end is not modeled as an error; a real failure is not discarded
+
 ## See Also
 
 - wiki/tier3-working/checklists/security-review.md
 - wiki/tier2-core/solid-principles/overview.md
 - wiki/tier2-core/distributed-systems/overview.md
 - wiki/tier1-sources/swebok-v4/ka02-architecture.md
+- wiki/tier2-core/design-heuristics/overview.md
 - wiki/tier3-working/software-design-practices/overview.md
 
 ## Source
 
-SWEBOK V4, KA2 (Architecture), KA3 (Design), KA13 (Security). "Designing Distributed Systems" (Burns, O'Reilly 2018). "Building Microservices" (Newman, O'Reilly 2021). OWASP Threat Modeling Cheat Sheet. The Python and module design section enforces `wiki/tier3-working/software-design-practices/overview.md`, which reconciles the 2026-11-09 design-practice ingest. Tier 1 and Tier 2 still win on conflict.
+SWEBOK V4, KA2 (Architecture), KA3 (Design), KA13 (Security). "Designing Distributed Systems" (Burns, O'Reilly 2018). "Building Microservices" (Newman, O'Reilly 2021). OWASP Threat Modeling Cheat Sheet. The Python and module design section enforces `wiki/tier3-working/software-design-practices/overview.md`, which reconciles the 2026-11-09 design-practice ingest. The module-depth section enforces `wiki/tier2-core/design-heuristics/overview.md`. Tier 1 still wins on conflict. KA3, KA7, and SOLID win over the heuristics.

@@ -16,7 +16,7 @@ Positional parameters are the ones whose order is obvious and which the function
 
 `*args` is for an open list of one kind of value. If the caller already has a sequence, take the sequence as one argument so iterators work. `**kwargs` is for an open set of names. Both are the wrong place to hide parameters the author could have named.
 
-YAGNI, as the guide uses it: an optional argument added for a caller who does not exist is harder to remove than it is to add later.
+YAGNI, as the guide uses it: an optional argument added for a caller who does not exist is harder to remove than it is to add later. The rule is `wiki/tier2-core/design-heuristics/yagni.md`.
 
 ### Control flow
 
@@ -78,6 +78,7 @@ The guide demonstrates `pycodestyle` and names autopep8, yapf, and black. New Py
 ## See Also
 
 - wiki/tier3-working/software-design-practices/overview.md
+- wiki/tier2-core/design-heuristics/yagni.md
 - wiki/tier1-sources/python-peps/pep-008-style.md
 - wiki/tier1-sources/python-peps/pep-020-zen.md
 - wiki/tier3-working/python/idioms.md

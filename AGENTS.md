@@ -34,7 +34,7 @@ Content is organized into four tiers by directory. When content in a lower tier 
 | Tier | Directory | Sources | Rule |
 |------|-----------|---------|------|
 | **1** | `wiki/tier1-sources/` | IEEE SWEBOK v4, OWASP Top 10, Python PEPs, ACM/IEEE-CS Code of Ethics | **Immutable authority. Never contradicted. If your implementation conflicts with Tier 1, you are wrong — revise.** |
-| **2** | `wiki/tier2-core/` | SOLID principles, 12-Factor App, CAP/PACELC, GoF design patterns, Pyscg | Applies unless Tier 1 overrides. These are established practices derived from Tier 1 standards. |
+| **2** | `wiki/tier2-core/` | SOLID principles, 12-Factor App, CAP/PACELC, GoF design patterns, design heuristics, Pyscg | Applies unless Tier 1 overrides. These are established practices derived from Tier 1 standards. |
 | **3** | `wiki/tier3-working/` | Language guides, checklists, worked examples, observability, API design | Context-dependent. Check that Tier 3 guidance aligns with Tier 2 and Tier 1 before applying. |
 | **4** | `wiki/tier4-archive/` | Superseded or deprecated content | **Do not use** without explicit human instruction. |
 
@@ -48,9 +48,9 @@ For each task type, read the listed files **in order** before producing output:
 
 | Task Type | Read First | Then Read | Apply Checklist |
 |-----------|-----------|-----------|-----------------|
-| **Design a service/component** | `wiki/tier1-sources/swebok-v4/ka02-architecture.md` | `wiki/tier2-core/solid-principles/overview.md`, `wiki/tier2-core/twelve-factor-app/overview.md` | `wiki/tier3-working/checklists/design-review.md` |
-| **Detailed design (classes/modules)** | `wiki/tier1-sources/swebok-v4/ka03-design.md` | `wiki/tier2-core/solid-principles/overview.md`, `wiki/tier2-core/design-patterns/overview.md`, `wiki/tier3-working/software-design-practices/overview.md` | `wiki/tier3-working/checklists/design-review.md` |
-| **Write Python code** | `wiki/tier1-sources/swebok-v4/ka04-construction.md` | `wiki/tier1-sources/python-peps/pep-008-style.md`, `wiki/tier1-sources/python-peps/pep-484-type-hints.md`, `wiki/tier3-working/software-design-practices/overview.md`, `wiki/tier3-working/python/idioms.md` | `wiki/tier3-working/checklists/pre-commit.md` |
+| **Design a service/component** | `wiki/tier1-sources/swebok-v4/ka02-architecture.md` | `wiki/tier2-core/solid-principles/overview.md`, `wiki/tier2-core/design-heuristics/overview.md`, `wiki/tier2-core/twelve-factor-app/overview.md` | `wiki/tier3-working/checklists/design-review.md` |
+| **Detailed design (classes/modules)** | `wiki/tier1-sources/swebok-v4/ka03-design.md` | `wiki/tier2-core/solid-principles/overview.md`, `wiki/tier2-core/design-heuristics/overview.md`, `wiki/tier2-core/design-patterns/overview.md`, `wiki/tier3-working/software-design-practices/overview.md` | `wiki/tier3-working/checklists/design-review.md` |
+| **Write Python code** | `wiki/tier1-sources/swebok-v4/ka04-construction.md` | `wiki/tier1-sources/python-peps/pep-008-style.md`, `wiki/tier1-sources/python-peps/pep-484-type-hints.md`, `wiki/tier2-core/design-heuristics/overview.md`, `wiki/tier3-working/software-design-practices/overview.md`, `wiki/tier3-working/python/idioms.md` | `wiki/tier3-working/checklists/pre-commit.md` |
 | **Write Go code** | `wiki/tier1-sources/swebok-v4/ka04-construction.md` | `wiki/tier3-working/golang-production/overview.md`, `wiki/tier3-working/golang/idioms.md`, `wiki/tier3-working/golang/toolchain.md` | `wiki/tier3-working/checklists/pre-commit.md` |
 | **Write tests** | `wiki/tier1-sources/swebok-v4/ka05-testing.md` | `wiki/tier2-core/testing-strategies/test-pyramid.md`, `wiki/tier2-core/testing-strategies/property-based-testing.md`, `wiki/tier3-working/python-testing/overview.md`, `wiki/tier3-working/python/pytest-patterns.md` | `wiki/tier3-working/checklists/testing-review.md` |
 | **Write Go tests** | `wiki/tier1-sources/swebok-v4/ka05-testing.md` | `wiki/tier2-core/testing-strategies/test-pyramid.md`, `wiki/tier2-core/testing-strategies/property-based-testing.md`, `wiki/tier3-working/golang-testing/overview.md`, `wiki/tier3-working/golang/toolchain.md` | `wiki/tier3-working/checklists/testing-review.md` |
@@ -180,9 +180,9 @@ These paths are defined in full in `KNOWLEDGE_GRAPH.md`. Abbreviated here for qu
 
 | Goal | Navigation Path |
 |------|----------------|
-| Design a new service | ka02 → ka03 → solid-principles → twelve-factor-app → software-design-practices → design-review |
-| Design a Python module | ka03 → solid-principles → design-patterns → software-design-practices → functional-core → design-review |
-| Write production Python | ka04 → pep-008 → pep-484 → software-design-practices → python/idioms → pre-commit |
+| Design a new service | ka02 → ka03 → solid-principles → design-heuristics → twelve-factor-app → software-design-practices → design-review |
+| Design a Python module | ka03 → solid-principles → design-heuristics → design-patterns → software-design-practices → functional-core → design-review |
+| Write production Python | ka04 → pep-008 → pep-484 → design-heuristics → software-design-practices → python/idioms → pre-commit |
 | Write production Go | ka04 → golang-production/overview → golang/idioms → golang/toolchain → golang-testing/overview → pre-commit |
 | Write production TypeScript or React | ka04 → typescript-react-frontend/overview → typescript-frontend-testing/overview → react-testing/overview → pre-commit |
 | Test a module | ka05 → test-pyramid → property-based-testing → mutation-testing → python-testing/overview → pytest-patterns → testing-review |
@@ -206,4 +206,4 @@ These paths are defined in full in `KNOWLEDGE_GRAPH.md`. Abbreviated here for qu
 ---
 
 *This file is part of the software-backend-wiki. Maintained by LLM agents; Tier 1 changes require human approval.*
-*Last updated: 2026-12-03*
+*Last updated: 2026-12-17*

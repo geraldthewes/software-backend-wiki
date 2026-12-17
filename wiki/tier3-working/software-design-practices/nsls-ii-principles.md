@@ -23,6 +23,8 @@ The repository is BSD 3-Clause, Copyright (c) 2019, Brookhaven National Laborato
 | Readability | Optimize for the next reader. Temporary code becomes permanent |
 | Complexity is conserved | Do not fold real parameters into an `options` dict. Prefer keyword-only parameters. One function does one thing. The return kind does not depend on a flag |
 
+"Wide over deep" here means a reusable piece should support a use the author did not plan, without a jump in complexity, and the author should understand the lowest level before stacking wrappers. Ousterhout's deep module, on `wiki/tier2-core/design-heuristics/deep-modules.md`, means a small interface hiding a lot of functionality. The two uses of "deep" are different. A module can be deep in his sense and still be wide enough to reuse. A stack of pass-through wrappers is the failure both pages reject. Unused features added so the module will be "wide" fail yagni.
+
 Perlis, as quoted by the page: it is better to have many functions operate on one data structure than a few functions on many data structures. That quote supports the scientific-data rule. It is not a reason to remove an invariant from an aggregate.
 
 Keyword-only form the page recommends:
@@ -64,6 +66,7 @@ def get_image(filename: str, *, normalize: bool = True, beginning: int = 0, end:
 ## See Also
 
 - wiki/tier3-working/software-design-practices/overview.md
+- wiki/tier2-core/design-heuristics/deep-modules.md
 - wiki/tier3-working/python/functional-core.md
 - wiki/tier3-working/python/type-system.md
 - wiki/tier2-core/architecture-patterns/domain-model.md

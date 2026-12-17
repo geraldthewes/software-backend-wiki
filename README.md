@@ -16,7 +16,7 @@ log.md                 # Append-only ingest history
 references/            # Raw source documents (read-only)
 wiki/
   tier1-sources/       # Immutable authority: SWEBOK v4, OWASP, PEPs, ethics
-  tier2-core/          # Established practices: SOLID, 12-factor, patterns
+  tier2-core/          # Established practices: SOLID, 12-factor, patterns, design heuristics
   tier3-working/       # Language guides, checklists, worked examples
   tier4-archive/       # Superseded content
 ```
@@ -35,6 +35,7 @@ wiki/
 | Testing strategies (pyramid, property-based, mutation) | 4 |
 | Python testing practices (pytest and six practitioner guides) | 8 |
 | GoF design patterns | 4 |
+| Design heuristics (deep modules, yagni, simple design, rule of three) | 6 |
 | Security practices (Pyscg, STRIDE, Zero Trust) | 4 |
 | Python best practices | 5 |
 | Go best practices | 4 |
@@ -50,7 +51,7 @@ wiki/
 | Google engineering practices (code review) | 11 |
 | Good-to-better code reviews (Orosz) | 1 |
 | Worked examples (executable Python code) | 3 |
-| **Total** | **265** |
+| **Total** | **271** |
 
 The total counts every markdown file under `wiki/`. The rows name the areas this table calls out, and earlier areas are only partly listed, so the row counts add up to less than the total.
 
@@ -100,6 +101,10 @@ This wiki synthesizes and summarizes content from authoritative third-party sour
 - **Refactoring.Guru, "Design Patterns in Python"** — © Refactoring.Guru. [refactoring.guru/design-patterns/python](https://refactoring.guru/design-patterns/python). Catalog summary only. Code examples were not ingested.
 - **"30 best practices for software development and testing"** — Michael Foord, Opensource.com. Licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [opensource.com](https://opensource.com/article/17/5/30-best-practices-software-development-and-testing). Structured summary only.
 - **Wikipedia, "Coding best practices"** — Licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [en.wikipedia.org](https://en.wikipedia.org/wiki/Coding_best_practices). Structured summary only. The article is a weakly cited survey and does not override SWEBOK.
+- ***A Philosophy of Software Design***, John Ousterhout. Second-edition notice, July 2021, [web.stanford.edu/~ouster/cgi-bin/book.php](https://web.stanford.edu/~ouster/cgi-bin/book.php). The book was not read. The second-edition extract was not fetched. Depth is summarized from his CS 190 notes, Winter 2018, [lecture.php?topic=modularDesign](https://web.stanford.edu/~ouster/cgi-bin/cs190-winter18/lecture.php?topic=modularDesign), and the Winter 2024 discussion agenda, [cs190-winter24/lectures/aposd](https://web.stanford.edu/~ouster/cs190-winter24/lectures/aposd/). Those pages state no license. Structured summaries only.
+- **"The Wrong Abstraction"** — © Sandi Metz, 2016-01-20. [sandimetz.com](https://sandimetz.com/blog/2016/1/20/the-wrong-abstraction). Structured summary only. The RailsConf 2014 talk was not ingested.
+- **"Yagni"** and **"Beck Design Rules"** — © Martin Fowler, 26 May 2015 and 2 March 2015. [martinfowler.com/bliki/Yagni.html](https://martinfowler.com/bliki/Yagni.html), [martinfowler.com/bliki/BeckDesignRules.html](https://martinfowler.com/bliki/BeckDesignRules.html). Structured summaries only. *Extreme Programming Explained* was not read.
+- **Wikipedia, "Rule of three (computer programming)"** — Licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Last edited 20 November 2026. [en.wikipedia.org](https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming)). Structured summary only. *Refactoring* (Fowler, 1999) was not read. The article does not override SWEBOK KA7.
 - **Go documentation, wiki, blog, and package docs** used for testing (Test Comments, TableDrivenTests, subtests, `testing`, the FAQ answers on assertions, fuzzing, the race detector, Testing Time, `testing/synctest`, the add-a-test tutorial, testable examples, and The cover story) — © The Go Authors. Licensed [BSD-3-Clause](https://go.dev/LICENSE). Structured summaries only. Package docs were rendered for go1.27.4.
 - **Google Go Style Decisions and Best Practices**, testing sections only — © Google. Licensed [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). [google.github.io/styleguide/go](https://google.github.io/styleguide/go/). Decisions are normative inside Google's style set and subordinate to the core style guide. Best practices are neither normative nor canonical. Structured summaries only. The testing sections were ingested with the Go testing pages. The rest of each document, plus the style index and the style guide, is summarized with the Go production practices below.
 - **Uber Go Style Guide, "Test Tables"** — © Uber Technologies, Inc. Licensed [Apache-2.0](https://github.com/uber-go/guide/blob/master/LICENSE). [github.com/uber-go/guide](https://github.com/uber-go/guide/blob/master/src/test-table.md). Structured summary only. The page's `testify` assertions are rejected. The rest of the guide is summarized with the Go production practices below.

@@ -38,7 +38,7 @@ KA12 remains the quality model. The actionable claim from Weinberg, as the artic
 | Descriptive names; the article prefers Pascal case in its truck-weight example | PEP 8 `snake_case`. No Hungarian notation |
 | Comment what a variable is for; old file headers with an author log | The name carries the what. Comment the why. Version control replaces the author log (KA8) |
 | No hardcoded paths, hosts, ports, or user names | 12-factor III and `xdg-base-directory/overview.md` |
-| Design for later features and reuse tested components | YAGNI and the rule of three still gate new abstraction. KA7 and KA15 cover debt and reuse cost |
+| Design for later features and reuse tested components | Yagni and the rule of three still gate new abstraction. The statements are `wiki/tier2-core/design-heuristics/yagni.md` and `wiki/tier2-core/design-heuristics/rule-of-three.md`. KA7 and KA15 cover debt and reuse cost |
 | Daily build, CI, or continuous delivery | KA6 and KA8 |
 | Plan tests before and during coding | KA5 and `python-testing/overview.md`. The article gives no coverage number |
 | Debug a module when the module is done | Test pyramid. Do not save all debugging for the end of a large change |
@@ -75,6 +75,7 @@ The ninety-ninety rule is an observation about estimation, not a scheduling meth
 ## See Also
 
 - wiki/tier3-working/software-design-practices/overview.md
+- wiki/tier2-core/design-heuristics/overview.md
 - wiki/tier1-sources/swebok-v4/ka01-requirements.md
 - wiki/tier1-sources/swebok-v4/ka02-architecture.md
 - wiki/tier1-sources/swebok-v4/ka03-design.md

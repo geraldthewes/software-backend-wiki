@@ -252,6 +252,20 @@
 | software-design-practices/wikipedia-coding-practices | REFERENCES | ka12-quality | The survey's quality lists defer to KA12; name the attribute the change optimizes |
 | software-design-practices/refactoring-guru-python | REFERENCES | design-patterns/overview | Catalog names map onto the Tier 2 pages; examples were not ingested |
 | design-review checklist | ENFORCES | software-design-practices/overview | The module-design section is the overview's scan |
+| design-heuristics/overview | EXTENDS | ka03-design | Depth, deletion of surplus, and the refusal to abstract early apply KA3. KA3 wins on the definitions |
+| design-heuristics/overview | EXTENDS | ka07-maintenance | The rule of three and Metz's rewind say when. KA7 says how a refactoring is performed |
+| design-heuristics/overview | REQUIRES | solid-principles/overview | A deep module still has one reason to change. SRP wins over a large class that only looks deep |
+| design-heuristics/overview | COMPLEMENTS | design-patterns/overview | A pattern is an abstraction and still needs a current problem. A pass-through pattern is shallow |
+| design-heuristics/deep-modules | IMPLEMENTS | design-heuristics/overview | Interface cost against hidden functionality. Book text was not ingested |
+| design-heuristics/yagni | IMPLEMENTS | design-heuristics/overview | No capability for a caller that does not exist. Malleability work is not a violation |
+| design-heuristics/beck-design-rules | IMPLEMENTS | design-heuristics/overview | Tests, intention, no duplication, fewest elements, in that priority |
+| design-heuristics/rule-of-three | IMPLEMENTS | design-heuristics/overview | Two copies do not require extraction. The third copy does |
+| design-heuristics/wrong-abstraction | IMPLEMENTS | design-heuristics/overview | Inline a shared function that has grown per-caller conditionals |
+| design-heuristics/rule-of-three | COMPLEMENTS | design-heuristics/wrong-abstraction | The count delays extraction. Metz undoes an extraction that later forks |
+| design-heuristics/yagni | COMPLEMENTS | design-heuristics/deep-modules | Somewhat generic means today's callers share a simple interface. It does not mean unused features |
+| design-heuristics/deep-modules | CONFLICTS_WITH | software-design-practices/nsls-ii-principles | "Wide over deep" and "deep module" use deep for different things. A pass-through stack fails both |
+| software-design-practices/foord-30-practices | REFERENCES | design-heuristics/yagni | Foord's YAGNI and rule of three defer to the Tier 2 statements |
+| design-review checklist | ENFORCES | design-heuristics/overview | The module-depth section is the overview's scan |
 | martin-fowler/bounded-context | REFERENCES | eric-evans/ddd-reference | Fowler's article applies Evans. File: `wiki/tier1-sources/martin-fowler/martin-fowler-bounded-context.md` |
 | eric-evans/ddd-reference | REFERENCES | ka03-design | Evans' definitions are the Tier 1 vocabulary. File: `wiki/tier1-sources/eric-evans/domainlanguage-ddd-reference.md` |
 | architecture-patterns/overview | REFERENCES | eric-evans/ddd-reference | The pattern catalog uses Evans' terms. Evans wins on the definitions |
@@ -275,19 +289,21 @@ These are the recommended reading sequences for common agent tasks. Follow in or
 3. wiki/tier2-core/distributed-systems/fallacies.md        # Distributed system assumptions to avoid
 4. wiki/tier1-sources/swebok-v4/ka03-design.md             # Detailed design principles
 5. wiki/tier2-core/solid-principles/overview.md            # SOLID application
-6. wiki/tier2-core/twelve-factor-app/factors.md            # Cloud-native operational requirements
-7. wiki/tier3-working/software-design-practices/overview.md  # Module shape; Tier 1 and Tier 2 win conflicts
-8. wiki/tier3-working/checklists/design-review.md          # Apply before finalizing design
+6. wiki/tier2-core/design-heuristics/overview.md           # Depth and when to abstract; KA3 and KA7 win
+7. wiki/tier2-core/twelve-factor-app/factors.md            # Cloud-native operational requirements
+8. wiki/tier3-working/software-design-practices/overview.md  # Module shape; Tier 1 and Tier 2 win conflicts
+9. wiki/tier3-working/checklists/design-review.md          # Apply before finalizing design
 ```
 
 ### "Design a Python Module"
 ```
 1. wiki/tier1-sources/swebok-v4/ka03-design.md             # Coupling, cohesion, abstraction
 2. wiki/tier2-core/solid-principles/overview.md            # SOLID
-3. wiki/tier2-core/design-patterns/overview.md             # Use a pattern only when a simpler form fails
-4. wiki/tier3-working/software-design-practices/overview.md  # Reconciled practitioner rules
-5. wiki/tier3-working/python/functional-core.md            # I/O separated from decisions
-6. wiki/tier3-working/checklists/design-review.md          # Apply before finalizing design
+3. wiki/tier2-core/design-heuristics/overview.md           # Depth, yagni, when to extract
+4. wiki/tier2-core/design-patterns/overview.md             # Use a pattern only when a simpler form fails
+5. wiki/tier3-working/software-design-practices/overview.md  # Reconciled practitioner rules
+6. wiki/tier3-working/python/functional-core.md            # I/O separated from decisions
+7. wiki/tier3-working/checklists/design-review.md          # Apply before finalizing design
 ```
 
 ### "Write Production Python"
@@ -296,10 +312,11 @@ These are the recommended reading sequences for common agent tasks. Follow in or
 2. wiki/tier1-sources/python-peps/pep-008-style.md         # Style requirements
 3. wiki/tier1-sources/python-peps/pep-484-type-hints.md    # Type annotation requirements
 4. wiki/tier1-sources/python-peps/pep-020-zen.md           # Python philosophy
-5. wiki/tier3-working/software-design-practices/overview.md  # Signatures, errors, class vs function; PEPs win
-6. wiki/tier3-working/python/idioms.md                     # Pythonic patterns
-7. wiki/tier3-working/python/functional-core.md            # Separate pure logic from I/O
-8. wiki/tier3-working/checklists/pre-commit.md             # Apply before every commit
+5. wiki/tier2-core/design-heuristics/overview.md           # Depth and when to abstract; KA3 and KA7 win
+6. wiki/tier3-working/software-design-practices/overview.md  # Signatures, errors, class vs function; PEPs win
+7. wiki/tier3-working/python/idioms.md                     # Pythonic patterns
+8. wiki/tier3-working/python/functional-core.md            # Separate pure logic from I/O
+9. wiki/tier3-working/checklists/pre-commit.md             # Apply before every commit
 ```
 
 ### "Write Production Go"
