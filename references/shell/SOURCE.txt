@@ -1,0 +1,58 @@
+Shell programming ingest
+Captured: 2026-12-21
+Method: structured summaries for wiki re-synthesis, except field-notes.md, which is verbatim.
+URL list: shell-references.txt at the repository root.
+
+Sources
+1. field-notes.md
+   Notes on shell programming, testing, and review, supplied by the repository owner on 2026-12-21.
+   Verbatim. The notes name no author. They supplied the four "good references" and the test tools below.
+   Known errors are corrected in the wiki, not here. See wiki/tier3-working/shell/overview.md.
+
+2. posix-shell-language.md
+   https://pubs.opengroup.org/onlinepubs/9799919799/utilities/V3_chap02.html
+   IEEE Std 1003.1-2024 / The Open Group Base Specifications Issue 8, XCU chapter 2.
+   © IEEE and The Open Group. All rights reserved. Summary only.
+   Read: quoting, parameters, pipelines, command search, set, trap, exit, export, and the utilities index.
+   Not read closely: parameter expansion, redirection, field splitting, and the grammar.
+
+3. bash-pitfalls.md
+   https://mywiki.wooledge.org/BashPitfalls
+   Greg's Wiki. The page states no license. Summary only.
+   Read through pitfall 61. Pitfalls 62 to 65 are recorded by title only.
+
+4. bashfaq-105.md
+   https://mywiki.wooledge.org/BashFAQ/105
+   Greg's Wiki. The page states no license. Summary only.
+   The linked Answers page was not ingested.
+
+5. google-shell-style.md
+   https://google.github.io/styleguide/shellguide.html
+   © Google. Style guides are licensed CC BY 3.0. Summary only.
+
+6. shellcheck-wiki.md
+   https://www.shellcheck.net/wiki/
+   ShellCheck project (GPL-3.0). Summary only.
+   Read: the index, SC2086, SC2115, SC2155, SC2164, SC2310, SC3043, Directive, and Optional.
+   Every other per-code page was not ingested.
+
+7. test-tools.md
+   bats-core (MIT), ShellSpec (MIT), shUnit2 (Apache-2.0), shfmt (BSD-3-Clause).
+   https://bats-core.readthedocs.io/en/stable/writing-tests.html
+   https://bats-core.readthedocs.io/en/stable/gotchas.html
+   https://github.com/shellspec/shellspec
+   https://github.com/kward/shunit2
+   https://github.com/mvdan/sh
+   Summary only. The ShellSpec README was truncated. Its mocking and coverage sections were
+   read through an extracted summary, not the original text.
+
+8. local-checks.md
+   Commands run on 2026-12-21 to test claims in sources 1 to 7. Not a third-party document.
+
+Read-only after ingest. Re-synthesize wiki/tier3-working/shell/ from these files.
+Do not paste the articles into the wiki.
+
+Tier: 3 (working shell guides).
+They do not override SWEBOK KA4, KA5, KA13, or OWASP A03.
+Inside this set, POSIX.1-2024 wins on what sh guarantees. An observed failure in a target shell wins
+on what that shell does. The Google guide applies to Bash scripts.

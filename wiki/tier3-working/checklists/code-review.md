@@ -48,6 +48,17 @@ Standard: `wiki/tier3-working/typescript-react-frontend/overview.md`. Apply when
 - [ ] Untrusted HTML and CSP were left intact
 - [ ] Google TypeScript musts were applied only to a repository under that guide
 
+## Shell Scripts
+
+Standard: `wiki/tier3-working/shell/overview.md`. Lookup table: `wiki/tier3-working/shell/bash-pitfalls.md`. Apply when the change includes a shell script.
+
+- [ ] No untrusted data in `eval`, `sh -c "...$var..."`, a `printf` format, or arithmetic. `"$@"` is used, not `$*`
+- [ ] No status is swallowed by a pipeline, `local x=$(...)`, `export x=$(...)`, or an unchecked `cd`
+- [ ] No token is a command argument, and `set -x` does not cover a secret
+- [ ] Non-POSIX flags (`sed -i`, `grep -P`, `date -d`, `readlink -f`) were tested on every target system
+- [ ] Temporary files come from `mktemp`, are removed on error and on a signal, and a second run is safe
+- [ ] The script should still be a shell script. Over 100 lines or structured data means Python or Go was considered
+
 ## Design (SOLID)
 
 - [ ] Each class/function has a single, clearly stated responsibility (SRP)
@@ -126,8 +137,9 @@ Standard: wiki/tier2-core/code-review-good-to-better/overview.md. The approval b
 - wiki/tier3-working/code-review-guidelines/overview.md
 - wiki/tier1-sources/swebok-v4/ka12-quality.md
 - wiki/tier3-working/typescript-react-frontend/overview.md
+- wiki/tier3-working/shell/overview.md
 - wiki/tier2-core/solid-principles/overview.md
 
 ## Source
 
-SWEBOK V4, KA4 (Construction), KA12 (Quality). PEP 8, PEP 484. OWASP Top 10. Effective Go. "Clean Code" (Martin, 2008). Linus Torvalds review method: wiki/tier2-core/code-review-method/overview.md (Mte90/linus-torvalds-skill, CC0). Google engineering practices: wiki/tier2-core/google-eng-practices/overview.md (google/eng-practices, CC BY 3.0). Good-to-better conduct: wiki/tier2-core/code-review-good-to-better/overview.md (Gergely Orosz, Stack Overflow Blog, 2019-09-30). TypeScript and React checks summarize `references/typescript-react-frontend/`.
+SWEBOK V4, KA4 (Construction), KA12 (Quality). PEP 8, PEP 484. OWASP Top 10. Effective Go. "Clean Code" (Martin, 2008). Linus Torvalds review method: wiki/tier2-core/code-review-method/overview.md (Mte90/linus-torvalds-skill, CC0). Google engineering practices: wiki/tier2-core/google-eng-practices/overview.md (google/eng-practices, CC BY 3.0). Good-to-better conduct: wiki/tier2-core/code-review-good-to-better/overview.md (Gergely Orosz, Stack Overflow Blog, 2019-09-30). TypeScript and React checks summarize `references/typescript-react-frontend/`. Shell checks summarize `references/shell/`.

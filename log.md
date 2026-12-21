@@ -563,3 +563,27 @@ Append-only record of all ingest, creation, and update events. Never edit or del
 | 2026-12-17 | UPDATE | wiki/tier2-core/design-patterns/overview.md | — | grok-4.7 | See Also: design-heuristics overview |
 | 2026-12-17 | UPDATE | wiki/tier3-working/golang-production/practical-go.md | — | grok-4.7 | See Also: deep-modules. Define-errors credit already on the page |
 | 2026-12-17 | UPDATE | README.md | — | grok-4.7 | Third-party notices. Coverage row. Wiki markdown total is 271 |
+| 2026-12-21 | INGEST | references/shell/SOURCE.txt | shell-references.txt | claude-opus-5-5 | Provenance for the shell ingest. Summaries, except the verbatim field notes |
+| 2026-12-21 | INGEST | references/shell/field-notes.md | user message | claude-opus-5-5 | Verbatim. Author not stated. Errors corrected in the wiki, not in this file |
+| 2026-12-21 | INGEST | references/shell/posix-shell-language.md | https://pubs.opengroup.org/onlinepubs/9799919799/utilities/V3_chap02.html | claude-opus-5-5 | Issue 8. pipefail and dollar-single-quotes are new. Expansion and grammar sections not read closely |
+| 2026-12-21 | INGEST | references/shell/bash-pitfalls.md | https://mywiki.wooledge.org/BashPitfalls | claude-opus-5-5 | Pitfalls 1 to 61. 62 to 65 by title only |
+| 2026-12-21 | INGEST | references/shell/bashfaq-105.md | https://mywiki.wooledge.org/BashFAQ/105 | claude-opus-5-5 | set -e cases. Answers page not ingested |
+| 2026-12-21 | INGEST | references/shell/google-shell-style.md | https://google.github.io/styleguide/shellguide.html | claude-opus-5-5 | Structured summary. Bash only |
+| 2026-12-21 | INGEST | references/shell/shellcheck-wiki.md | https://www.shellcheck.net/wiki/ | claude-opus-5-5 | Index and eight pages. Other per-code pages excluded |
+| 2026-12-21 | INGEST | references/shell/test-tools.md | references/shell/SOURCE.txt | claude-opus-5-5 | bats-core, ShellSpec, shUnit2, shfmt. ShellSpec README truncated |
+| 2026-12-21 | INGEST | references/shell/local-checks.md | — | claude-opus-5-5 | Claims run on dash 0.5.12, Bash 5.2.21, BusyBox 1.36.1, ShellCheck 0.12.0 |
+| 2026-12-21 | CREATE | wiki/tier3-working/shell/overview.md | references/shell/ | claude-opus-5-5 | Reconciled shell practice. Corrects the field notes on trap, pipefail, coverage, and BusyBox flags |
+| 2026-12-21 | CREATE | wiki/tier3-working/shell/posix-shell-language.md | references/shell/posix-shell-language.md | claude-opus-5-5 | Kept at Tier 3. Promotion to Tier 1 needs human approval |
+| 2026-12-21 | CREATE | wiki/tier3-working/shell/error-handling.md | references/shell/bashfaq-105.md | claude-opus-5-5 | set -e exceptions, signal traps that exit, atomic writes |
+| 2026-12-21 | CREATE | wiki/tier3-working/shell/bash-pitfalls.md | references/shell/bash-pitfalls.md | claude-opus-5-5 | Wrong and right forms by pitfall number |
+| 2026-12-21 | CREATE | wiki/tier3-working/shell/google-shell-style.md | references/shell/google-shell-style.md | claude-opus-5-5 | Default for new Bash. Musts bind only at Google |
+| 2026-12-21 | CREATE | wiki/tier3-working/shell/shellcheck.md | references/shell/shellcheck-wiki.md | claude-opus-5-5 | Key codes, directives, and three gaps |
+| 2026-12-21 | CREATE | wiki/tier3-working/shell/testing.md | references/shell/test-tools.md | claude-opus-5-5 | Tool choice and an executed worked example |
+| 2026-12-21 | UPDATE | index.md | — | claude-opus-5-5 | Quick Reference, Tier 3 catalog, keywords, source mapping for shell |
+| 2026-12-21 | UPDATE | KNOWLEDGE_GRAPH.md | — | claude-opus-5-5 | Adjacency rows and the Write or Test a Shell Script path |
+| 2026-12-21 | UPDATE | AGENTS.md | — | claude-opus-5-5 | Shell script and shell test routing |
+| 2026-12-21 | UPDATE | wiki/tier3-working/checklists/pre-commit.md | references/shell/ | claude-opus-5-5 | Appended shell checks. Existing checks kept |
+| 2026-12-21 | UPDATE | wiki/tier3-working/checklists/code-review.md | references/shell/ | claude-opus-5-5 | Appended shell checks. Existing checks kept |
+| 2026-12-21 | UPDATE | wiki/tier3-working/checklists/testing-review.md | references/shell/ | claude-opus-5-5 | Appended shell test checks. Existing checks kept |
+| 2026-12-21 | UPDATE | wiki/tier2-core/testing-strategies/overview.md | — | claude-opus-5-5 | See Also: shell testing |
+| 2026-12-21 | UPDATE | README.md | — | claude-opus-5-5 | Third-party notices. Coverage row. Wiki markdown total is 278 |

@@ -104,6 +104,16 @@ Applies when the change renders React. Rules are reconciled in `wiki/tier3-worki
 - [ ] `eslint-plugin-testing-library`'s React preset covers the test file, with `prefer-user-event` and `prefer-user-event-setup`
 - [ ] An async Server Component is covered by an end-to-end test
 
+## Shell Tests
+
+Applies when the change includes shell scripts or their tests. Rules are on `wiki/tier3-working/shell/testing.md`.
+
+- [ ] The suite ran under every target shell. An `sh` script was not tested only under Bash
+- [ ] External commands are fakes at the front of `PATH`. No test reaches a real system
+- [ ] A name with a space, a leading dash, an empty value, a missing variable, and a failing dependency are covered
+- [ ] Bats expected failures use `run -N` or `run !`, not a bare `! cmd`
+- [ ] A failure and a signal leave no temporary file and no half-written output
+
 ## CI Integration
 
 - [ ] All tests run automatically on every push (not just on PRs)
@@ -124,7 +134,8 @@ Applies when the change renders React. Rules are reconciled in `wiki/tier3-worki
 - wiki/tier3-working/golang/toolchain.md
 - wiki/tier3-working/typescript-frontend-testing/overview.md
 - wiki/tier3-working/react-testing/overview.md
+- wiki/tier3-working/shell/testing.md
 
 ## Source
 
-SWEBOK V4, KA5 (Testing), KA12 (Quality). "Working Effectively with Legacy Code" (Feathers, 2004). Hypothesis documentation (hypothesis.readthedocs.io). mutmut documentation (github.com/boxed/mutmut). Go test style is reconciled in `wiki/tier3-working/golang-testing/overview.md` from the summaries in `references/golang-testing/`. TypeScript and frontend test style is reconciled in `wiki/tier3-working/typescript-frontend-testing/overview.md` from the summaries in `references/typescript-frontend-testing/`. React component-test style is reconciled in `wiki/tier3-working/react-testing/overview.md` from the summaries in `references/react-testing/`.
+SWEBOK V4, KA5 (Testing), KA12 (Quality). "Working Effectively with Legacy Code" (Feathers, 2004). Hypothesis documentation (hypothesis.readthedocs.io). mutmut documentation (github.com/boxed/mutmut). Go test style is reconciled in `wiki/tier3-working/golang-testing/overview.md` from the summaries in `references/golang-testing/`. TypeScript and frontend test style is reconciled in `wiki/tier3-working/typescript-frontend-testing/overview.md` from the summaries in `references/typescript-frontend-testing/`. React component-test style is reconciled in `wiki/tier3-working/react-testing/overview.md` from the summaries in `references/react-testing/`. Shell test style is on `wiki/tier3-working/shell/testing.md`, from the summaries in `references/shell/`.

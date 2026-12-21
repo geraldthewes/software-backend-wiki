@@ -217,6 +217,19 @@
 | react-testing/test-isolation | COMPLEMENTS | typescript-frontend-testing/overview | One use case may hold several assertions. Each test still renders its own tree |
 | react-testing/nextjs-testing | COMPLEMENTS | typescript-frontend-testing/playwright | Async Server Components use an end-to-end test. Client components stay on React Testing Library |
 | testing-review checklist | ENFORCES | react-testing/overview | The React component section of the checklist is the overview's scan |
+| shell/overview | EXTENDS | ka04-construction | Shell habits implement KA4. KA4 wins on construction |
+| shell/overview | REQUIRES | owasp/a03-injection | Untrusted data never reaches eval, sh -c, a format string, or shell arithmetic |
+| shell/error-handling | IMPLEMENTS | shell/overview | set -e as a backstop, EXIT-only cleanup, separate signal exits, atomic writes |
+| shell/error-handling | REQUIRES | shell/posix-shell-language | The specification defines when set -e is ignored and what EXIT guarantees |
+| shell/posix-shell-language | CONFLICTS_WITH | shell/error-handling | pipefail is in POSIX.1-2024. dash 0.5.12 rejects it, so the target shell wins |
+| shell/bash-pitfalls | COMPLEMENTS | shell/shellcheck | The table covers forms for a reviewer. The linter finds many of them |
+| shell/google-shell-style | CONFLICTS_WITH | shell/posix-shell-language | Google requires Bash features. They do not apply to an sh script |
+| shell/shellcheck | COMPLEMENTS | shell/error-handling | ShellCheck 0.12.0 does not report a signal trap that fails to exit |
+| shell/testing | EXTENDS | ka05-testing | Black-box script tests under each target shell. KA5 wins on levels and coverage |
+| shell/testing | REQUIRES | test-pyramid | Pyramid levels stay |
+| pre-commit checklist | ENFORCES | shell/overview | The shell section of the checklist is the overview's scan |
+| code-review checklist | ENFORCES | shell/overview | The shell section of the checklist is the overview's review scan |
+| testing-review checklist | ENFORCES | shell/testing | The shell section of the checklist is the testing page's scan |
 | typescript-react-frontend/overview | EXTENDS | ka04-construction | Production TypeScript and React habits implement KA4. KA4 wins on construction |
 | typescript-react-frontend/overview | REQUIRES | typescript-react-frontend/rules-of-react | React docs define render, hooks, and effects. A style guide does not |
 | typescript-react-frontend/overview | REQUIRES | typescript-react-frontend/tsconfig-strict | New TypeScript leaves compiler strict on. The nine family flags are that page's list |
@@ -373,6 +386,16 @@ These are the recommended reading sequences for common agent tasks. Follow in or
 7. wiki/tier3-working/checklists/testing-review.md                    # Apply before PR
 ```
 
+### "Write or Test a Shell Script"
+```
+1. wiki/tier1-sources/swebok-v4/ka04-construction.md       # Construction principles
+2. wiki/tier1-sources/owasp/a03-injection.md               # Command injection
+3. wiki/tier3-working/shell/overview.md                    # Target shell, quoting, source conflicts
+4. wiki/tier3-working/shell/error-handling.md              # set -e, trap, atomic writes
+5. wiki/tier3-working/shell/testing.md                     # Bats, PATH fakes, worked example. KA5 wins
+6. wiki/tier3-working/checklists/pre-commit.md             # Apply before every commit
+```
+
 ### "Security Audit"
 ```
 1. wiki/tier1-sources/swebok-v4/ka13-security.md                      # Security framework
@@ -523,4 +546,4 @@ These are the recommended reading sequences for common agent tasks. Follow in or
 ---
 
 *This file is part of the software-backend-wiki. Update when new entities or relationships are added.*
-*Last updated: 2026-12-04 (DDD source pages added to the adjacency table)*
+*Last updated: 2026-12-21 (shell pages added to the adjacency table and navigation paths)*

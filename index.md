@@ -20,6 +20,8 @@
 | Write TypeScript or frontend tests | `wiki/tier3-working/typescript-frontend-testing/overview.md` | `checklists/testing-review.md` |
 | Write React component tests | `wiki/tier3-working/react-testing/overview.md` | `checklists/testing-review.md` |
 | Write TypeScript or React | `wiki/tier1-sources/swebok-v4/ka04-construction.md` + `typescript-react-frontend/overview.md` | `checklists/pre-commit.md` |
+| Write a shell script (sh or Bash) | `wiki/tier1-sources/swebok-v4/ka04-construction.md` + `shell/overview.md` | `checklists/pre-commit.md` |
+| Write shell tests | `wiki/tier3-working/shell/testing.md` | `checklists/testing-review.md` |
 | Security review | `wiki/tier1-sources/swebok-v4/ka13-security.md` + `owasp/top10-2021-overview.md` | `checklists/security-review.md` |
 | Code review | `wiki/tier1-sources/swebok-v4/ka12-quality.md` + `wiki/tier2-core/code-review-method/overview.md` | `checklists/code-review.md` |
 | Review with Google's engineering practices | `wiki/tier2-core/google-eng-practices/overview.md` | `checklists/code-review.md` |
@@ -318,6 +320,13 @@
 | `wiki/tier3-working/react-testing/act-warning.md` | act Warning | missing assertion, fake timers |
 | `wiki/tier3-working/react-testing/custom-hooks.md` | Testing Custom Hooks | example component, then renderHook |
 | `wiki/tier3-working/react-testing/nextjs-testing.md` | Next.js Testing | async Server Components use end to end |
+| `wiki/tier3-working/shell/overview.md` | Shell Programming | sh, Bash, target shell, quoting, authority resolution |
+| `wiki/tier3-working/shell/posix-shell-language.md` | POSIX Shell Command Language | POSIX.1-2024, dash, unspecified names, bashism |
+| `wiki/tier3-working/shell/error-handling.md` | Shell Error Handling and Cleanup | set -e, pipefail, trap, mktemp, atomic write |
+| `wiki/tier3-working/shell/bash-pitfalls.md` | Bash Pitfalls | wrong and right forms, word splitting, code injection |
+| `wiki/tier3-working/shell/google-shell-style.md` | Google Shell Style | Bash layout, naming, main, 100 lines |
+| `wiki/tier3-working/shell/shellcheck.md` | ShellCheck | SC2086, SC2155, directives, what it misses |
+| `wiki/tier3-working/shell/testing.md` | Testing Shell Scripts | Bats, ShellSpec, shUnit2, shfmt, PATH fakes, worked example |
 | `wiki/tier3-working/typescript-react-frontend/overview.md` | TypeScript and React Production | strict, Rules of React, WCAG 2.2, Web Vitals |
 | `wiki/tier3-working/typescript-react-frontend/google-style.md` | Google TypeScript Style | Google-only musts, no column gate |
 | `wiki/tier3-working/typescript-react-frontend/tsconfig-strict.md` | TypeScript strict | nine family flags, not the lint preset |
@@ -786,6 +795,24 @@ Alphabetical. Each term → primary wiki page. Use Ctrl+F / grep to find a term 
 | Classitis | `tier2-core/design-heuristics/deep-modules.md` | `tier2-core/solid-principles/srp.md` |
 | Design heuristics | `tier2-core/design-heuristics/overview.md` | `tier1-sources/swebok-v4/ka03-design.md` |
 | Three strikes and you refactor | `tier2-core/design-heuristics/rule-of-three.md` | `tier2-core/design-heuristics/wrong-abstraction.md` |
+| Shell script | `tier3-working/shell/overview.md` | `tier1-sources/swebok-v4/ka04-construction.md` |
+| Bash | `tier3-working/shell/overview.md` | `tier3-working/shell/google-shell-style.md` |
+| Bash pitfalls | `tier3-working/shell/bash-pitfalls.md` | `tier3-working/shell/overview.md` |
+| Bashism | `tier3-working/shell/posix-shell-language.md` | `tier3-working/shell/overview.md` |
+| Bats (bats-core) | `tier3-working/shell/testing.md` | `tier3-working/shell/overview.md` |
+| BusyBox ash | `tier3-working/shell/posix-shell-language.md` | `tier3-working/shell/testing.md` |
+| dash | `tier3-working/shell/posix-shell-language.md` | `tier3-working/shell/error-handling.md` |
+| mktemp | `tier3-working/shell/error-handling.md` | `tier3-working/shell/testing.md` |
+| pipefail | `tier3-working/shell/error-handling.md` | `tier3-working/shell/posix-shell-language.md` |
+| POSIX sh | `tier3-working/shell/posix-shell-language.md` | `tier3-working/shell/overview.md` |
+| Quoting (shell) | `tier3-working/shell/overview.md` | `tier3-working/shell/bash-pitfalls.md` |
+| set -e (errexit) | `tier3-working/shell/error-handling.md` | `tier3-working/shell/shellcheck.md` |
+| ShellCheck | `tier3-working/shell/shellcheck.md` | `tier3-working/shell/overview.md` |
+| ShellSpec | `tier3-working/shell/testing.md` | — |
+| shfmt | `tier3-working/shell/testing.md` | `tier3-working/shell/google-shell-style.md` |
+| shUnit2 | `tier3-working/shell/testing.md` | — |
+| trap (shell) | `tier3-working/shell/error-handling.md` | `tier3-working/shell/testing.md` |
+| Word splitting | `tier3-working/shell/bash-pitfalls.md` | `tier3-working/shell/shellcheck.md` |
 | Zen of Python | `tier1-sources/python-peps/pep-020-zen.md` | `tier1-sources/swebok-v4/ka04-construction.md` |
 | Zero Trust | `tier2-core/security-practices/zero-trust.md` | `tier1-sources/swebok-v4/ka13-security.md` |
 
@@ -813,6 +840,7 @@ Alphabetical. Each term → primary wiki page. Use Ctrl+F / grep to find a term 
 | `golang-production/` | `wiki/tier3-working/golang-production/` (22 pages). Summaries, not reproductions. SWEBOK KA4 wins on construction. OWASP wins on secrets and key generation. Later official Go docs win over Effective Go. The Google style guide is canonical. Decisions are normative and not canonical. Best practices are neither. Uber's 99-column limit and underscore-prefixed globals lose. testify stays rejected. Tests stay on the Go testing pages |
 | `typescript-frontend-testing/` | `wiki/tier3-working/typescript-frontend-testing/` (18 pages). Summaries, not reproductions. SWEBOK KA5 and Tier 2 testing pages win on pyramid levels, coverage numbers, properties, and mutation score. The testing trophy does not replace the pyramid for service or domain code. Cypress `data-*` defaults do not apply to Testing Library or Playwright. Enzyme and the web.dev `fetch` stub are rejected |
 | `react-testing/` | `wiki/tier3-working/react-testing/` (15 pages). Summaries, not reproductions. SWEBOK KA5 and Tier 2 testing pages win on levels, coverage, properties, and mutation score. Query priority, MSW, and Playwright stay on the TypeScript frontend testing pages. user-event v14 and React's `await act` win over 2018 and 2020 samples. `react-dom/test-utils` is deprecated. Enzyme is ported in place. Async Server Components use end-to-end tests |
+| `shell/` | `wiki/tier3-working/shell/` (7 pages). Summaries, except `field-notes.md`, which is the owner's text verbatim. SWEBOK KA4 and KA5 and OWASP A03 win. Observed target-shell behavior corrects the notes on `trap`, `pipefail`, and BusyBox flags. BashPitfalls 62 to 65 and most per-code ShellCheck pages were not ingested |
 | `typescript-react-frontend/` | `wiki/tier3-working/typescript-react-frontend/` (24 pages). Summaries, not reproductions. SWEBOK KA4 wins on construction. OWASP wins on untrusted HTML, authorization, and security headers. The WCAG 2.2 Recommendation wins on conformance. React docs win on components, state, and effects. The TypeScript handbook and compiler `strict` win on the type system. Google's TypeScript style applies to code meant to import into Google. Tests stay on the TypeScript frontend testing pages |
 | `software-design-practices/` | `wiki/tier3-working/software-design-practices/` (9 pages). Summaries, not reproductions. The Manning book text and Refactoring.Guru examples were not ingested. Real Python tutorial bodies linked from the category index were not ingested. SWEBOK, PEP 8, PEP 20, SOLID, GoF, design-heuristics, architecture-patterns, and the testing pages win on conflict |
 | `design-heuristics/` | `wiki/tier2-core/design-heuristics/` (6 pages). Summaries, not reproductions. *A Philosophy of Software Design* was not read; depth is taken from Ousterhout's public course notes. SWEBOK KA3 and KA7 win. SOLID wins on a single reason to change. PEP 8 wins on Python comments |
@@ -820,4 +848,4 @@ Alphabetical. Each term → primary wiki page. Use Ctrl+F / grep to find a term 
 ---
 
 *This file is part of the software-backend-wiki. Updated whenever new pages are created.*
-*Last updated: 2026-12-17*
+*Last updated: 2026-12-21*

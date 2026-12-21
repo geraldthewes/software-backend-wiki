@@ -1,0 +1,27 @@
+ShellCheck Wiki
+https://www.shellcheck.net/wiki/
+
+Greg's Wiki, BashPitfalls
+https://mywiki.wooledge.org/BashPitfalls
+
+Greg's Wiki, BashFAQ/105 (why set -e does not do what you expected)
+https://mywiki.wooledge.org/BashFAQ/105
+
+Google Shell Style Guide
+https://google.github.io/styleguide/shellguide.html
+
+POSIX.1-2024, Shell Command Language
+https://pubs.opengroup.org/onlinepubs/9799919799/utilities/V3_chap02.html
+
+bats-core, Writing tests and Gotchas
+https://bats-core.readthedocs.io/en/stable/writing-tests.html
+https://bats-core.readthedocs.io/en/stable/gotchas.html
+
+ShellSpec
+https://github.com/shellspec/shellspec
+
+shUnit2
+https://github.com/kward/shunit2
+
+shfmt
+https://github.com/mvdan/sh

@@ -44,6 +44,7 @@ wiki/
 | TypeScript and frontend testing (Testing Library, Vitest, Playwright) | 18 |
 | React testing (React Testing Library, user-event, act) | 15 |
 | TypeScript and React production (style, React, WCAG, Web Vitals) | 24 |
+| Shell programming (POSIX sh, Bash, ShellCheck, Bats) | 7 |
 | Database patterns | 4 |
 | API design (REST, OpenAPI, gRPC) | 4 |
 | Observability (logging, metrics, SLO/SLI) | 4 |
@@ -51,7 +52,7 @@ wiki/
 | Google engineering practices (code review) | 11 |
 | Good-to-better code reviews (Orosz) | 1 |
 | Worked examples (executable Python code) | 3 |
-| **Total** | **271** |
+| **Total** | **278** |
 
 The total counts every markdown file under `wiki/`. The rows name the areas this table calls out, and earlier areas are only partly listed, so the row counts add up to less than the total.
 
@@ -140,5 +141,10 @@ This wiki synthesizes and summarizes content from authoritative third-party sour
 - **MDN accessibility guides** (HTML, and CSS and JavaScript) — © Mozilla Contributors. [CC BY-SA 2.5 or later](https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license). Structured summaries only.
 - **ARIA Authoring Practices Guide** — © 2026 W3C. [w3.org/WAI/ARIA/apg](https://www.w3.org/WAI/ARIA/apg/). The APG says it is not a normative standard. Pattern names were listed. Pattern pages were not opened.
 - **Web Vitals** — Philip Walton, published 2020-05-04, updated 2024-10-31. Content CC BY 4.0. Code samples Apache 2.0. [web.dev/articles/vitals](https://web.dev/articles/vitals). Structured summary only, including the LCP, INP, and CLS definition pages. The beacon snippet is an example.
+- **POSIX.1-2024, Shell Command Language** — IEEE Std 1003.1-2024, © IEEE and The Open Group. All rights reserved. [pubs.opengroup.org](https://pubs.opengroup.org/onlinepubs/9799919799/utilities/V3_chap02.html). Structured summary only.
+- **Greg's Wiki**, "BashPitfalls" and "BashFAQ/105" — [mywiki.wooledge.org](https://mywiki.wooledge.org/BashPitfalls). The pages state no license. Structured summaries only. Pitfalls 62 to 65 were not read.
+- **Google Shell Style Guide** — © Google. Licensed [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). [google.github.io/styleguide/shellguide.html](https://google.github.io/styleguide/shellguide.html). Structured summary only.
+- **ShellCheck wiki** — ShellCheck project, GPL-3.0. [shellcheck.net/wiki](https://www.shellcheck.net/wiki/). Structured summary only. Eight pages and the index were read.
+- **bats-core** and **ShellSpec** — MIT. **shUnit2** — Apache-2.0. **shfmt** — BSD-3-Clause. Documentation summaries only.
 
 The summaries and wiki pages in this repository are transformative works for educational purposes. No claim of ownership is made over the original standards, specifications, or publications referenced herein.

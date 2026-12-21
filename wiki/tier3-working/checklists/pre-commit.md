@@ -51,6 +51,18 @@ Applies when the change includes TypeScript or React UI. Rules are reconciled in
 - [ ] A field performance claim uses the Web Vitals bands (LCP within 2.5 seconds, INP at or under 200 milliseconds, CLS at or under 0.1, at the 75th percentile). No Lighthouse score was invented
 - [ ] Tests, if any, follow the TypeScript and frontend testing overview
 
+### Code Style (Shell)
+
+Applies when the change includes an `sh` or Bash script. Rules are reconciled in `wiki/tier3-working/shell/overview.md`.
+
+- [ ] `shellcheck` passes, with `-s sh` for a `#!/bin/sh` script. Each `disable` states a reason
+- [ ] `shfmt -d` shows no diff in the project's format
+- [ ] Every expansion is quoted, and operands follow `--`
+- [ ] Declaration and command substitution are separate (`local x`, then `x=$(cmd)`)
+- [ ] `cd` and each command before a delete or overwrite are checked. `set -e` is not the only check
+- [ ] Cleanup is on `EXIT`. Trapped `INT` and `TERM` call `exit`
+- [ ] A `#!/bin/sh` script ran under dash or BusyBox, not only Bash
+
 ### Type Safety
 
 - [ ] All new public functions/methods have type hints (Python) or explicit types (Go)
@@ -103,9 +115,10 @@ Applies when the change includes TypeScript or React UI. Rules are reconciled in
 - wiki/tier3-working/golang/toolchain.md
 - wiki/tier3-working/golang-production/overview.md
 - wiki/tier3-working/typescript-react-frontend/overview.md
+- wiki/tier3-working/shell/overview.md
 - wiki/tier3-working/python/logging.md
 - wiki/tier3-working/observability/structured-logging.md
 
 ## Source
 
-OpenSSF Pyscg secure coding standard. PEP 8, PEP 484. OWASP Top 10. SWEBOK V4, KA13 Security. Go production checks summarize `references/golang-production/`. TypeScript and React checks summarize `references/typescript-react-frontend/`.
+OpenSSF Pyscg secure coding standard. PEP 8, PEP 484. OWASP Top 10. SWEBOK V4, KA13 Security. Go production checks summarize `references/golang-production/`. TypeScript and React checks summarize `references/typescript-react-frontend/`. Shell checks summarize `references/shell/`.
