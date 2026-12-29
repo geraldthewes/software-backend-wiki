@@ -230,6 +230,16 @@
 | pre-commit checklist | ENFORCES | shell/overview | The shell section of the checklist is the overview's scan |
 | code-review checklist | ENFORCES | shell/overview | The shell section of the checklist is the overview's review scan |
 | testing-review checklist | ENFORCES | shell/testing | The shell section of the checklist is the testing page's scan |
+| github-actions/overview | EXTENDS | ka13-security | A workflow is code that runs with credentials. KA13 wins on security |
+| github-actions/overview | REQUIRES | shell/overview | A run step is a shell script. The shell pages govern it |
+| github-actions/security | IMPLEMENTS | owasp/a08-software-integrity-failures | Lockfile or full SHA for every action, and a SHA for every reusable workflow |
+| github-actions/security | REQUIRES | owasp/a03-injection | Expressions are pasted into the script. Untrusted values go through env |
+| github-actions/security | REQUIRES | owasp/a01-broken-access-control | No default token permissions. Named scopes per job |
+| github-actions/tooling | IMPLEMENTS | github-actions/security | zizmor finds most of the security page's faults. actionlint finds few |
+| github-actions/tooling | REQUIRES | shell/testing | Workflow logic lives in scripts, tested without GitHub |
+| pre-commit checklist | ENFORCES | github-actions/overview | The GitHub Actions section of the checklist |
+| code-review checklist | ENFORCES | github-actions/overview | The GitHub Actions section of the checklist |
+| security-review checklist | ENFORCES | github-actions/security | The CI workflow section of the checklist |
 | typescript-react-frontend/overview | EXTENDS | ka04-construction | Production TypeScript and React habits implement KA4. KA4 wins on construction |
 | typescript-react-frontend/overview | REQUIRES | typescript-react-frontend/rules-of-react | React docs define render, hooks, and effects. A style guide does not |
 | typescript-react-frontend/overview | REQUIRES | typescript-react-frontend/tsconfig-strict | New TypeScript leaves compiler strict on. The nine family flags are that page's list |
@@ -396,6 +406,17 @@ These are the recommended reading sequences for common agent tasks. Follow in or
 6. wiki/tier3-working/checklists/pre-commit.md             # Apply before every commit
 ```
 
+### "Write or Review a GitHub Actions Workflow"
+```
+1. wiki/tier1-sources/swebok-v4/ka13-security.md                       # Least privilege
+2. wiki/tier1-sources/owasp/a08-software-integrity-failures.md         # CI/CD and dependency integrity
+3. wiki/tier3-working/github-actions/overview.md           # Defaults that surprise, source conflicts
+4. wiki/tier3-working/github-actions/security.md           # Injection, triggers, permissions, locking
+5. wiki/tier3-working/github-actions/tooling.md            # actionlint, zizmor, worked example
+6. wiki/tier3-working/checklists/pre-commit.md             # Apply before every commit
+7. wiki/tier3-working/checklists/security-review.md        # Apply to any trigger, secret, or permission change
+```
+
 ### "Security Audit"
 ```
 1. wiki/tier1-sources/swebok-v4/ka13-security.md                      # Security framework
@@ -546,4 +567,4 @@ These are the recommended reading sequences for common agent tasks. Follow in or
 ---
 
 *This file is part of the software-backend-wiki. Update when new entities or relationships are added.*
-*Last updated: 2026-12-21 (shell pages added to the adjacency table and navigation paths)*
+*Last updated: 2026-12-21 (GitHub Actions pages added to the adjacency table and navigation paths)*

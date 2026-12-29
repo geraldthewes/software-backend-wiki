@@ -1,0 +1,52 @@
+GitHub Actions ingest
+Captured: 2026-12-21
+Method: structured summaries for wiki re-synthesis, except field-notes.md, which is verbatim.
+URL list: github-actions-references.txt at the repository root.
+
+Sources
+1. field-notes.md
+   Notes supplied by the repository owner on 2026-12-21. Verbatim. The notes name no author.
+   Corrections are in wiki/tier3-working/github-actions/overview.md, not here.
+
+2. github-docs.md
+   https://docs.github.com/en/actions/reference/security/secure-use
+   https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target
+   https://docs.github.com/en/actions/concepts/security/workflow-dependency-lockfiles
+   https://docs.github.com/en/actions/how-tos/secure-your-work/lock-workflow-dependencies
+   https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax
+   https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows
+   © GitHub. Summary only. The syntax and events pages were searched for specific facts, not read whole.
+   The end of the pull_request_target page and of the lock how-to were not read.
+   The lockfile and pull_request_target pages were not in the notes. Secure use links to them.
+
+3. untrusted-input.md
+   https://securitylab.github.com/resources/github-actions-untrusted-input/
+   GitHub Security Lab, 2021. Summary only.
+
+4. zizmor.md
+   https://docs.zizmor.sh/audits/ and https://docs.zizmor.sh/usage/
+   MIT. Summary only. Part of the audits page was read through an extracted summary.
+
+5. tools.md (actionlint)
+   https://github.com/rhysd/actionlint, docs/checks.md and docs/usage.md
+   MIT. Summary only. Part of checks.md was read through an extracted summary.
+
+6. scorecard.md
+   https://github.com/ossf/scorecard/blob/main/docs/checks.md
+   Apache-2.0. Three checks only.
+
+7. tools.md (pinact)
+   https://github.com/suzuki-shunsuke/pinact. MIT. README only.
+
+8. tools.md (act, checkout)
+   https://nektosact.com/not_supported.html. MIT.
+   https://github.com/actions/checkout README and v7.0.0 release notes.
+
+9. local-checks.md
+   Commands run on 2026-12-21 to test claims above. Not a third-party document.
+
+Read-only after ingest. Re-synthesize wiki/tier3-working/github-actions/ from these files.
+
+Tier: 3 (working GitHub Actions guides).
+They do not override SWEBOK KA6, KA8, KA13, or OWASP A01, A03, A08.
+Inside this set, GitHub Docs win on platform behavior. An observed result wins on what a tool version does.

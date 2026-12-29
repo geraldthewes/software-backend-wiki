@@ -22,6 +22,7 @@
 | Write TypeScript or React | `wiki/tier1-sources/swebok-v4/ka04-construction.md` + `typescript-react-frontend/overview.md` | `checklists/pre-commit.md` |
 | Write a shell script (sh or Bash) | `wiki/tier1-sources/swebok-v4/ka04-construction.md` + `shell/overview.md` | `checklists/pre-commit.md` |
 | Write shell tests | `wiki/tier3-working/shell/testing.md` | `checklists/testing-review.md` |
+| Write or review a GitHub Actions workflow | `wiki/tier3-working/github-actions/overview.md` + `github-actions/security.md` | `checklists/security-review.md` |
 | Security review | `wiki/tier1-sources/swebok-v4/ka13-security.md` + `owasp/top10-2021-overview.md` | `checklists/security-review.md` |
 | Code review | `wiki/tier1-sources/swebok-v4/ka12-quality.md` + `wiki/tier2-core/code-review-method/overview.md` | `checklists/code-review.md` |
 | Review with Google's engineering practices | `wiki/tier2-core/google-eng-practices/overview.md` | `checklists/code-review.md` |
@@ -327,6 +328,9 @@
 | `wiki/tier3-working/shell/google-shell-style.md` | Google Shell Style | Bash layout, naming, main, 100 lines |
 | `wiki/tier3-working/shell/shellcheck.md` | ShellCheck | SC2086, SC2155, directives, what it misses |
 | `wiki/tier3-working/shell/testing.md` | Testing Shell Scripts | Bats, ShellSpec, shUnit2, shfmt, PATH fakes, worked example |
+| `wiki/tier3-working/github-actions/overview.md` | GitHub Actions | workflow, CI, timeout-minutes, concurrency, authority resolution |
+| `wiki/tier3-working/github-actions/security.md` | GitHub Actions Security | script injection, pull_request_target, permissions, actions.lock, SHA pinning, OIDC |
+| `wiki/tier3-working/github-actions/tooling.md` | Linting and Testing GitHub Actions | actionlint, zizmor, pinact, act, what each misses, worked example |
 | `wiki/tier3-working/typescript-react-frontend/overview.md` | TypeScript and React Production | strict, Rules of React, WCAG 2.2, Web Vitals |
 | `wiki/tier3-working/typescript-react-frontend/google-style.md` | Google TypeScript Style | Google-only musts, no column gate |
 | `wiki/tier3-working/typescript-react-frontend/tsconfig-strict.md` | TypeScript strict | nine family flags, not the lint preset |
@@ -813,6 +817,22 @@ Alphabetical. Each term → primary wiki page. Use Ctrl+F / grep to find a term 
 | shUnit2 | `tier3-working/shell/testing.md` | — |
 | trap (shell) | `tier3-working/shell/error-handling.md` | `tier3-working/shell/testing.md` |
 | Word splitting | `tier3-working/shell/bash-pitfalls.md` | `tier3-working/shell/shellcheck.md` |
+| GitHub Actions | `tier3-working/github-actions/overview.md` | `tier3-working/github-actions/security.md` |
+| act (nektos/act) | `tier3-working/github-actions/tooling.md` | `tier3-working/github-actions/overview.md` |
+| actionlint | `tier3-working/github-actions/tooling.md` | `tier3-working/github-actions/overview.md` |
+| actions.lock (dependency lockfile) | `tier3-working/github-actions/security.md` | `tier3-working/github-actions/overview.md` |
+| CI workflow | `tier3-working/github-actions/overview.md` | `tier3-working/github-actions/tooling.md` |
+| Concurrency group (GitHub Actions) | `tier3-working/github-actions/overview.md` | `tier3-working/github-actions/tooling.md` |
+| GITHUB_TOKEN permissions | `tier3-working/github-actions/security.md` | `tier3-working/github-actions/overview.md` |
+| OIDC (GitHub Actions) | `tier3-working/github-actions/security.md` | `tier3-working/github-actions/overview.md` |
+| persist-credentials | `tier3-working/github-actions/security.md` | `tier3-working/github-actions/overview.md` |
+| pinact | `tier3-working/github-actions/tooling.md` | `tier3-working/github-actions/security.md` |
+| pull_request_target | `tier3-working/github-actions/security.md` | `tier3-working/github-actions/overview.md` |
+| Script injection (GitHub Actions) | `tier3-working/github-actions/security.md` | `tier3-working/github-actions/tooling.md` |
+| Self-hosted runner | `tier3-working/github-actions/security.md` | `tier3-working/github-actions/overview.md` |
+| SHA pinning | `tier3-working/github-actions/security.md` | `tier3-working/github-actions/tooling.md` |
+| workflow_run | `tier3-working/github-actions/security.md` | `tier3-working/github-actions/overview.md` |
+| zizmor | `tier3-working/github-actions/tooling.md` | `tier3-working/github-actions/security.md` |
 | Zen of Python | `tier1-sources/python-peps/pep-020-zen.md` | `tier1-sources/swebok-v4/ka04-construction.md` |
 | Zero Trust | `tier2-core/security-practices/zero-trust.md` | `tier1-sources/swebok-v4/ka13-security.md` |
 
@@ -841,6 +861,7 @@ Alphabetical. Each term → primary wiki page. Use Ctrl+F / grep to find a term 
 | `typescript-frontend-testing/` | `wiki/tier3-working/typescript-frontend-testing/` (18 pages). Summaries, not reproductions. SWEBOK KA5 and Tier 2 testing pages win on pyramid levels, coverage numbers, properties, and mutation score. The testing trophy does not replace the pyramid for service or domain code. Cypress `data-*` defaults do not apply to Testing Library or Playwright. Enzyme and the web.dev `fetch` stub are rejected |
 | `react-testing/` | `wiki/tier3-working/react-testing/` (15 pages). Summaries, not reproductions. SWEBOK KA5 and Tier 2 testing pages win on levels, coverage, properties, and mutation score. Query priority, MSW, and Playwright stay on the TypeScript frontend testing pages. user-event v14 and React's `await act` win over 2018 and 2020 samples. `react-dom/test-utils` is deprecated. Enzyme is ported in place. Async Server Components use end-to-end tests |
 | `shell/` | `wiki/tier3-working/shell/` (7 pages). Summaries, except `field-notes.md`, which is the owner's text verbatim. SWEBOK KA4 and KA5 and OWASP A03 win. Observed target-shell behavior corrects the notes on `trap`, `pipefail`, and BusyBox flags. BashPitfalls 62 to 65 and most per-code ShellCheck pages were not ingested |
+| `github-actions/` | `wiki/tier3-working/github-actions/` (3 pages). Summaries, except `field-notes.md`, which is the owner's text verbatim. SWEBOK KA13 and OWASP A03 and A08 win. GitHub Docs correct the notes on lockfiles, privileged triggers, and where the checkout token is stored. Only three Scorecard checks were ingested |
 | `typescript-react-frontend/` | `wiki/tier3-working/typescript-react-frontend/` (24 pages). Summaries, not reproductions. SWEBOK KA4 wins on construction. OWASP wins on untrusted HTML, authorization, and security headers. The WCAG 2.2 Recommendation wins on conformance. React docs win on components, state, and effects. The TypeScript handbook and compiler `strict` win on the type system. Google's TypeScript style applies to code meant to import into Google. Tests stay on the TypeScript frontend testing pages |
 | `software-design-practices/` | `wiki/tier3-working/software-design-practices/` (9 pages). Summaries, not reproductions. The Manning book text and Refactoring.Guru examples were not ingested. Real Python tutorial bodies linked from the category index were not ingested. SWEBOK, PEP 8, PEP 20, SOLID, GoF, design-heuristics, architecture-patterns, and the testing pages win on conflict |
 | `design-heuristics/` | `wiki/tier2-core/design-heuristics/` (6 pages). Summaries, not reproductions. *A Philosophy of Software Design* was not read; depth is taken from Ousterhout's public course notes. SWEBOK KA3 and KA7 win. SOLID wins on a single reason to change. PEP 8 wins on Python comments |

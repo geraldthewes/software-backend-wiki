@@ -45,6 +45,7 @@ wiki/
 | React testing (React Testing Library, user-event, act) | 15 |
 | TypeScript and React production (style, React, WCAG, Web Vitals) | 24 |
 | Shell programming (POSIX sh, Bash, ShellCheck, Bats) | 7 |
+| GitHub Actions (security, actionlint, zizmor) | 3 |
 | Database patterns | 4 |
 | API design (REST, OpenAPI, gRPC) | 4 |
 | Observability (logging, metrics, SLO/SLI) | 4 |
@@ -52,7 +53,7 @@ wiki/
 | Google engineering practices (code review) | 11 |
 | Good-to-better code reviews (Orosz) | 1 |
 | Worked examples (executable Python code) | 3 |
-| **Total** | **278** |
+| **Total** | **281** |
 
 The total counts every markdown file under `wiki/`. The rows name the areas this table calls out, and earlier areas are only partly listed, so the row counts add up to less than the total.
 
@@ -146,5 +147,8 @@ This wiki synthesizes and summarizes content from authoritative third-party sour
 - **Google Shell Style Guide** — © Google. Licensed [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). [google.github.io/styleguide/shellguide.html](https://google.github.io/styleguide/shellguide.html). Structured summary only.
 - **ShellCheck wiki** — ShellCheck project, GPL-3.0. [shellcheck.net/wiki](https://www.shellcheck.net/wiki/). Structured summary only. Eight pages and the index were read.
 - **bats-core** and **ShellSpec** — MIT. **shUnit2** — Apache-2.0. **shfmt** — BSD-3-Clause. Documentation summaries only.
+- **GitHub Docs** and **GitHub Security Lab**, GitHub Actions security pages — © GitHub. [docs.github.com](https://docs.github.com/en/actions/reference/security/secure-use), [securitylab.github.com](https://securitylab.github.com/resources/github-actions-untrusted-input/). Structured summaries only.
+- **OpenSSF Scorecard**, checks documentation — Apache-2.0. [github.com/ossf/scorecard](https://github.com/ossf/scorecard/blob/main/docs/checks.md). Structured summary of three checks.
+- **zizmor**, **actionlint**, **pinact**, and **act** — MIT. Documentation summaries only.
 
 The summaries and wiki pages in this repository are transformative works for educational purposes. No claim of ownership is made over the original standards, specifications, or publications referenced herein.

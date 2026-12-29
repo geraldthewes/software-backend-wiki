@@ -63,6 +63,16 @@ Applies when the change includes an `sh` or Bash script. Rules are reconciled in
 - [ ] Cleanup is on `EXIT`. Trapped `INT` and `TERM` call `exit`
 - [ ] A `#!/bin/sh` script ran under dash or BusyBox, not only Bash
 
+### GitHub Actions
+
+Applies when the change includes a workflow or an action. Rules are reconciled in `wiki/tier3-working/github-actions/overview.md`.
+
+- [ ] `actionlint` passes with ShellCheck installed, and `zizmor` passes. Each suppression states a reason
+- [ ] No `${{ }}` in `run:`. Values go through `env:` and are quoted
+- [ ] `permissions: {}` at the top, with named scopes per job
+- [ ] Every action is in `actions.lock` or pinned to a full SHA
+- [ ] Every job has `timeout-minutes`
+
 ### Type Safety
 
 - [ ] All new public functions/methods have type hints (Python) or explicit types (Go)
@@ -116,9 +126,10 @@ Applies when the change includes an `sh` or Bash script. Rules are reconciled in
 - wiki/tier3-working/golang-production/overview.md
 - wiki/tier3-working/typescript-react-frontend/overview.md
 - wiki/tier3-working/shell/overview.md
+- wiki/tier3-working/github-actions/overview.md
 - wiki/tier3-working/python/logging.md
 - wiki/tier3-working/observability/structured-logging.md
 
 ## Source
 
-OpenSSF Pyscg secure coding standard. PEP 8, PEP 484. OWASP Top 10. SWEBOK V4, KA13 Security. Go production checks summarize `references/golang-production/`. TypeScript and React checks summarize `references/typescript-react-frontend/`. Shell checks summarize `references/shell/`.
+OpenSSF Pyscg secure coding standard. PEP 8, PEP 484. OWASP Top 10. SWEBOK V4, KA13 Security. Go production checks summarize `references/golang-production/`. TypeScript and React checks summarize `references/typescript-react-frontend/`. Shell checks summarize `references/shell/`. GitHub Actions checks summarize `references/github-actions/`.

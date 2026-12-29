@@ -587,3 +587,21 @@ Append-only record of all ingest, creation, and update events. Never edit or del
 | 2026-12-21 | UPDATE | wiki/tier3-working/checklists/testing-review.md | references/shell/ | claude-opus-5-5 | Appended shell test checks. Existing checks kept |
 | 2026-12-21 | UPDATE | wiki/tier2-core/testing-strategies/overview.md | — | claude-opus-5-5 | See Also: shell testing |
 | 2026-12-21 | UPDATE | README.md | — | claude-opus-5-5 | Third-party notices. Coverage row. Wiki markdown total is 278 |
+| 2026-12-21 | INGEST | references/github-actions/SOURCE.txt | github-actions-references.txt | claude-opus-5-5 | Provenance. Summaries, except the verbatim field notes |
+| 2026-12-21 | INGEST | references/github-actions/field-notes.md | user message | claude-opus-5-5 | Verbatim. Author not stated. Corrections are in the wiki, not in this file |
+| 2026-12-21 | INGEST | references/github-actions/github-docs.md | https://docs.github.com/en/actions/reference/security/secure-use | claude-opus-5-5 | Plus the lockfile, pull_request_target, syntax, and events pages. Syntax and events searched, not read whole |
+| 2026-12-21 | INGEST | references/github-actions/untrusted-input.md | https://securitylab.github.com/resources/github-actions-untrusted-input/ | claude-opus-5-5 | Structured summary. Published 2021 |
+| 2026-12-21 | INGEST | references/github-actions/zizmor.md | https://docs.zizmor.sh/audits/ | claude-opus-5-5 | Audits and usage. Part read through an extracted summary |
+| 2026-12-21 | INGEST | references/github-actions/scorecard.md | https://github.com/ossf/scorecard/blob/main/docs/checks.md | claude-opus-5-5 | Three workflow checks only |
+| 2026-12-21 | INGEST | references/github-actions/tools.md | references/github-actions/SOURCE.txt | claude-opus-5-5 | actionlint, pinact, act, and checkout |
+| 2026-12-21 | INGEST | references/github-actions/local-checks.md | — | claude-opus-5-5 | Claims run with actionlint 1.7.12, zizmor 1.33.1, pinact 5.0.2 |
+| 2026-12-21 | CREATE | wiki/tier3-working/github-actions/overview.md | references/github-actions/ | claude-opus-5-5 | Reconciled practice. Corrects the field notes on lockfiles, privileged triggers, the checkout token, and concurrency |
+| 2026-12-21 | CREATE | wiki/tier3-working/github-actions/security.md | references/github-actions/github-docs.md | claude-opus-5-5 | Injection, triggers, dependency locking, credentials, runners |
+| 2026-12-21 | CREATE | wiki/tier3-working/github-actions/tooling.md | references/github-actions/tools.md | claude-opus-5-5 | Tool gaps and a checked worked example |
+| 2026-12-21 | UPDATE | index.md | — | claude-opus-5-5 | Quick Reference, Tier 3 catalog, keywords, source mapping for GitHub Actions |
+| 2026-12-21 | UPDATE | KNOWLEDGE_GRAPH.md | — | claude-opus-5-5 | Adjacency rows and the Write or Review a GitHub Actions Workflow path |
+| 2026-12-21 | UPDATE | AGENTS.md | — | claude-opus-5-5 | GitHub Actions routing |
+| 2026-12-21 | UPDATE | wiki/tier3-working/checklists/pre-commit.md | references/github-actions/ | claude-opus-5-5 | Added GitHub Actions checks. Existing checks kept |
+| 2026-12-21 | UPDATE | wiki/tier3-working/checklists/code-review.md | references/github-actions/ | claude-opus-5-5 | Added GitHub Actions checks. Existing checks kept |
+| 2026-12-21 | UPDATE | wiki/tier3-working/checklists/security-review.md | references/github-actions/ | claude-opus-5-5 | Added GitHub Actions checks. Existing checks kept |
+| 2026-12-21 | UPDATE | README.md | — | claude-opus-5-5 | Third-party notices. Coverage row. Wiki markdown total is 281 |

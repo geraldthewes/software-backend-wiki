@@ -1,0 +1,32 @@
+GitHub Docs, Secure use reference
+https://docs.github.com/en/actions/reference/security/secure-use
+
+GitHub Docs, Securely using pull_request_target
+https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target
+
+GitHub Docs, Workflow dependency lockfiles
+https://docs.github.com/en/actions/concepts/security/workflow-dependency-lockfiles
+https://docs.github.com/en/actions/how-tos/secure-your-work/lock-workflow-dependencies
+
+GitHub Docs, Workflow syntax and Events that trigger workflows
+https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax
+https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows
+
+GitHub Security Lab, Untrusted input in GitHub Actions
+https://securitylab.github.com/resources/github-actions-untrusted-input/
+
+zizmor
+https://docs.zizmor.sh/
+
+actionlint
+https://github.com/rhysd/actionlint
+
+OpenSSF Scorecard checks
+https://github.com/ossf/scorecard/blob/main/docs/checks.md
+
+pinact
+https://github.com/suzuki-shunsuke/pinact
+
+act
+https://github.com/nektos/act
+https://nektosact.com/not_supported.html
