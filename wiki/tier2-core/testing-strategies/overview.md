@@ -51,6 +51,7 @@ A common failure mode: 90% line coverage achieved with shallow assertions, where
 - `wiki/tier3-working/typescript-frontend-testing/overview.md`
 - `wiki/tier3-working/react-testing/overview.md`
 - `wiki/tier3-working/shell/testing.md`
+- `wiki/tier3-working/property-based-testing/overview.md`
 
 ## Source
 

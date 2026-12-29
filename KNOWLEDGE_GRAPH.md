@@ -240,6 +240,22 @@
 | pre-commit checklist | ENFORCES | github-actions/overview | The GitHub Actions section of the checklist |
 | code-review checklist | ENFORCES | github-actions/overview | The GitHub Actions section of the checklist |
 | security-review checklist | ENFORCES | github-actions/security | The CI workflow section of the checklist |
+| property-based-testing/overview | EXTENDS | property-based-testing | Working practice for properties, generators, shrinking, and libraries. KA5 and the Tier 2 page win |
+| property-based-testing/overview | REQUIRES | ka05-testing | Test levels and the Hypothesis mandate stay on KA5 |
+| property-based-testing/papers | COMPLEMENTS | property-based-testing/overview | Research record. A research runner is not the default tool |
+| property-based-testing/tutorials | COMPLEMENTS | property-based-testing/overview | On-ramp. The Tier 2 page remains the Python default |
+| property-based-testing/properties | IMPLEMENTS | property-based-testing/overview | Hughes's five approaches and Wlaschin's seven patterns |
+| property-based-testing/generators | IMPLEMENTS | property-based-testing/overview | Domain, dependent data, and generator checks |
+| property-based-testing/shrinking | IMPLEMENTS | property-based-testing/overview | Integrated shrinking and replay |
+| property-based-testing/stateful | IMPLEMENTS | property-based-testing/overview | Models, cleanup, and deterministic schedules |
+| property-based-testing/libraries | IMPLEMENTS | property-based-testing/overview | Hypothesis, rapid, fast-check, and the other libraries |
+| property-based-testing/industry | COMPLEMENTS | property-based-testing/stateful | Dropbox, Zeebe, Pusher, sled, and API schema tests |
+| property-based-testing/agents | COMPLEMENTS | property-based-testing/overview | Agent output is a draft. Review still reads the property |
+| property-based-testing/stateful | CONFLICTS_WITH | property-based-testing | The Tier 2 When to Use table says database integration is No. The appended Tier 2 section records the later use case. Pure-function tests still follow the table |
+| golang-testing/fuzzing | COMPLEMENTS | property-based-testing/libraries | Fuzzing searches by coverage. A stated Go property uses rapid |
+| typescript-frontend-testing/overview | COMPLEMENTS | property-based-testing/libraries | TypeScript properties use fast-check |
+| api-design/openapi | COMPLEMENTS | property-based-testing/libraries | A schema-backed API can add Schemathesis |
+| testing-review checklist | ENFORCES | property-based-testing/overview | The property-based section of the checklist |
 | typescript-react-frontend/overview | EXTENDS | ka04-construction | Production TypeScript and React habits implement KA4. KA4 wins on construction |
 | typescript-react-frontend/overview | REQUIRES | typescript-react-frontend/rules-of-react | React docs define render, hooks, and effects. A style guide does not |
 | typescript-react-frontend/overview | REQUIRES | typescript-react-frontend/tsconfig-strict | New TypeScript leaves compiler strict on. The nine family flags are that page's list |
@@ -359,10 +375,11 @@ These are the recommended reading sequences for common agent tasks. Follow in or
 1. wiki/tier1-sources/swebok-v4/ka05-testing.md                       # Testing theory and strategy
 2. wiki/tier2-core/testing-strategies/test-pyramid.md                 # Proportion and type
 3. wiki/tier2-core/testing-strategies/property-based-testing.md       # For data-transformation logic
-4. wiki/tier2-core/testing-strategies/mutation-testing.md             # Verify suite quality
-5. wiki/tier3-working/python-testing/overview.md                      # Python habits; Tier 1 and Tier 2 win conflicts
-6. wiki/tier3-working/python/pytest-patterns.md                       # pytest mechanics
-7. wiki/tier3-working/checklists/testing-review.md                    # Apply before PR
+4. wiki/tier3-working/property-based-testing/overview.md              # Property, generator, shrinking, library. KA5 and Tier 2 win
+5. wiki/tier2-core/testing-strategies/mutation-testing.md             # Verify suite quality
+6. wiki/tier3-working/python-testing/overview.md                      # Python habits; Tier 1 and Tier 2 win conflicts
+7. wiki/tier3-working/python/pytest-patterns.md                       # pytest mechanics
+8. wiki/tier3-working/checklists/testing-review.md                    # Apply before PR
 ```
 
 ### "Test a Go Module"
@@ -370,10 +387,11 @@ These are the recommended reading sequences for common agent tasks. Follow in or
 1. wiki/tier1-sources/swebok-v4/ka05-testing.md                       # Testing theory and strategy
 2. wiki/tier2-core/testing-strategies/test-pyramid.md                 # Proportion and type
 3. wiki/tier2-core/testing-strategies/property-based-testing.md       # Stated properties; rapid stays here
-4. wiki/tier2-core/testing-strategies/mutation-testing.md             # Verify suite quality
-5. wiki/tier3-working/golang-testing/overview.md                      # Go habits; Tier 1 and Tier 2 win conflicts
-6. wiki/tier3-working/golang/toolchain.md                             # go test flags, including -race and -cover
-7. wiki/tier3-working/checklists/testing-review.md                    # Apply before PR
+4. wiki/tier3-working/property-based-testing/overview.md              # Property, generator, shrinking. Go properties use rapid
+5. wiki/tier2-core/testing-strategies/mutation-testing.md             # Verify suite quality
+6. wiki/tier3-working/golang-testing/overview.md                      # Go habits; Tier 1 and Tier 2 win conflicts
+7. wiki/tier3-working/golang/toolchain.md                             # go test flags, including -race and -cover
+8. wiki/tier3-working/checklists/testing-review.md                    # Apply before PR
 ```
 
 ### "Write Production TypeScript or React"
@@ -390,10 +408,23 @@ These are the recommended reading sequences for common agent tasks. Follow in or
 1. wiki/tier1-sources/swebok-v4/ka05-testing.md                       # Testing theory and strategy
 2. wiki/tier2-core/testing-strategies/test-pyramid.md                 # Proportions. The trophy does not replace these
 3. wiki/tier2-core/testing-strategies/property-based-testing.md       # Properties. fast-check is the TypeScript tool
-4. wiki/tier2-core/testing-strategies/mutation-testing.md             # Verify suite quality
-5. wiki/tier3-working/typescript-frontend-testing/overview.md         # UI habits. Tier 1 and Tier 2 win conflicts
-6. wiki/tier3-working/react-testing/overview.md                       # React component tests. Current RTL and React docs win on the API
-7. wiki/tier3-working/checklists/testing-review.md                    # Apply before PR
+4. wiki/tier3-working/property-based-testing/overview.md              # Property, generator, shrinking. TypeScript properties use fast-check
+5. wiki/tier2-core/testing-strategies/mutation-testing.md             # Verify suite quality
+6. wiki/tier3-working/typescript-frontend-testing/overview.md         # UI habits. Tier 1 and Tier 2 win conflicts
+7. wiki/tier3-working/react-testing/overview.md                       # React component tests. Current RTL and React docs win on the API
+8. wiki/tier3-working/checklists/testing-review.md                    # Apply before PR
+```
+
+### "Write Property-Based Tests"
+```
+1. wiki/tier1-sources/swebok-v4/ka05-testing.md                       # Testing theory. KA5 wins
+2. wiki/tier2-core/testing-strategies/property-based-testing.md       # Python Hypothesis default and the identification table
+3. wiki/tier3-working/property-based-testing/overview.md              # Authority resolution and the working map
+4. wiki/tier3-working/property-based-testing/properties.md            # How to choose the property
+5. wiki/tier3-working/property-based-testing/generators.md            # Domain and dependent data
+6. wiki/tier3-working/property-based-testing/shrinking.md             # Integrated shrinking and replay
+7. wiki/tier3-working/property-based-testing/libraries.md             # Hypothesis, rapid, fast-check, Schemathesis
+8. wiki/tier3-working/checklists/testing-review.md                    # Apply before PR
 ```
 
 ### "Write or Test a Shell Script"
@@ -567,4 +598,4 @@ These are the recommended reading sequences for common agent tasks. Follow in or
 ---
 
 *This file is part of the software-backend-wiki. Update when new entities or relationships are added.*
-*Last updated: 2026-12-21 (GitHub Actions pages added to the adjacency table and navigation paths)*
+*Last updated: 2026-12-29 (property-based testing practices added to the adjacency table and navigation paths)*

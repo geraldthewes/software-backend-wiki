@@ -1,0 +1,134 @@
+QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs
+https://www.cs.tufts.edu/~nr/cs257/archive/john-hughes/quick.pdf
+
+Testing Telecoms Software with Quviq QuickCheck
+https://research.chalmers.se/en/publication/61961
+
+Experiences with QuickCheck: Testing the Hard Stuff and Staying Sane
+https://publications.lib.chalmers.se/records/fulltext/232550/local_232550.pdf
+
+Mysteries of Dropbox: Property-Based Testing of a Distributed Synchronization Service
+https://www.cis.upenn.edu/~bcpierce/papers/ICST-2015-mysteries.pdf
+
+Targeted Property-Based Testing
+https://proper-testing.github.io/papers/issta2017.pdf
+
+Test-Case Reduction via Test-Case Generation: Insights from the Hypothesis Reducer
+https://www.doc.ic.ac.uk/~afd/papers/2020/ECOOP_Hypothesis.pdf
+
+How to Specify It!: A Guide to Writing Properties of Pure Functions
+https://research.chalmers.se/publication/517894/file/517894_Fulltext.pdf
+
+Reflecting on Random Generation
+https://harrisongoldste.in/papers/icfp23-reflective.pdf
+
+Property-Based Testing in Practice
+https://harrisongoldste.in/papers/icse24-pbt-in-practice.pdf
+
+Programmable Property-Based Testing
+https://arxiv.org/abs/2602.18545
+
+Fail Faster: Staging and Fast Randomness for High-Performance PBT
+https://arxiv.org/abs/2503.19797
+
+The Property Based Testing series
+https://fsharpforfunandprofit.com/series/property-based-testing/
+
+The Enterprise Developer from Hell
+https://fsharpforfunandprofit.com/posts/property-based-testing/
+
+Property-Based Testing with PropEr, Erlang, and Elixir
+https://propertesting.com/
+
+Finding Property Tests
+https://www.hillelwayne.com/post/contract-examples/
+
+Beyond Unit Tests: Taking Your Testing to the Next Level
+https://www.hillelwayne.com/talks/beyond-unit-tests/
+
+What is Property Based Testing?
+https://hypothesis.works/articles/what-is-property-based-testing/
+
+Introduction to Hypothesis
+https://hypothesis.readthedocs.io/en/latest/tutorial/introduction.html
+
+Choosing properties for property-based testing
+https://fsharpforfunandprofit.com/posts/property-based-testing-2/
+
+Property Testing with Complex Inputs
+https://hillelwayne.com/post/property-testing-complex-inputs/
+
+Generating the right data
+https://hypothesis.works/articles/generating-the-right-data/
+
+Domain and distribution
+https://hypothesis.readthedocs.io/en/latest/explanation/domain.html
+
+Integrated vs type based shrinking
+https://hypothesis.works/articles/integrated-shrinking/
+
+Shrinking
+https://propertesting.com/book_shrinking.html
+
+Stateful tests
+https://hypothesis.readthedocs.io/en/latest/stateful.html
+
+State Machine Properties
+https://propertesting.com/book_state_machine_properties.html
+
+Tips on the effective use of PropEr
+https://proper-testing.github.io/tips.html
+
+Replaying failed tests
+https://hypothesis.readthedocs.io/en/latest/tutorial/replaying-failures.html
+
+Hypothesis Strategies Reference
+https://hypothesis.readthedocs.io/en/latest/reference/strategies.html
+
+rapid package documentation
+https://pkg.go.dev/pgregory.net/rapid
+
+rapid README and FAQ
+https://github.com/flyingmutant/rapid
+
+fast-check introduction
+https://fast-check.dev/docs/introduction/
+
+fast-check model based testing
+https://fast-check.dev/docs/guides/model-based-testing/
+
+FsCheck: Random Testing for .NET
+https://fscheck.github.io/FsCheck/
+
+jqwik User Guide
+https://jqwik.net/docs/current/user-guide.html
+
+QuickCheck: Automatic testing of Haskell programs
+https://hackage.haskell.org/package/QuickCheck
+
+Schemathesis documentation
+https://schemathesis.readthedocs.io/en/stable/
+
+Testing sync at Dropbox
+https://dropbox.tech/infrastructure/-testing-our-new-sync-engine
+
+Bulletproofing Zeebe against concurrency bugs
+https://camunda.com/blog/2022/12/bulletproofing-zeebe-concurrency-bugs/
+
+Fuzz testing distributed systems with QuickCheck
+https://pusher.com/blog/fuzz-testing-distributed-systems-with-quickcheck/
+
+sled testing strategies
+https://docs.rs/sled/latest/sled/doc/testing_strategies/index.html
+
+Deriving Semantics-Aware Fuzzers from Web API Schemas
+https://arxiv.org/abs/2112.10328
+
+Agentic Property-Based Testing: Finding Bugs Across the Python Ecosystem
+https://arxiv.org/abs/2510.09907
+
+PBT-Bench: Benchmarking AI Agents on Property-Based Testing
+https://arxiv.org/abs/2605.15229
+
+A Multi-Domain Study on the Effectiveness of LLMs at Writing Property-Based Tests
+https://arxiv.org/abs/2610.34487

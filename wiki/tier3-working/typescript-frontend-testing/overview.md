@@ -116,6 +116,7 @@ Integration and end-to-end tests are marked or live where the fast unit run can 
 - wiki/tier2-core/testing-strategies/overview.md
 - wiki/tier2-core/testing-strategies/test-pyramid.md
 - wiki/tier2-core/testing-strategies/property-based-testing.md
+- wiki/tier3-working/property-based-testing/libraries.md
 - wiki/tier2-core/testing-strategies/mutation-testing.md
 - wiki/tier3-working/typescript-frontend-testing/testing-library-queries.md
 - wiki/tier3-working/typescript-frontend-testing/playwright.md

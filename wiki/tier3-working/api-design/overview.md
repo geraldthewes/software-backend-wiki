@@ -61,6 +61,7 @@ Prefer contract-first for any API that multiple teams will consume. The spec bec
 - wiki/tier3-working/api-design/grpc.md
 - wiki/tier1-sources/owasp/a01-broken-access-control.md
 - wiki/tier1-sources/owasp/a03-injection.md
+- wiki/tier3-working/property-based-testing/libraries.md
 
 ## Source
 

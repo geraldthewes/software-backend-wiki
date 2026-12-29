@@ -14,10 +14,11 @@
 | Apply software design practices (Python modules) | `wiki/tier3-working/software-design-practices/overview.md` | `checklists/design-review.md` |
 | Write Python | `wiki/tier1-sources/swebok-v4/ka04-construction.md` + `python-peps/pep-008-style.md` | `checklists/pre-commit.md` |
 | Write Go | `wiki/tier1-sources/swebok-v4/ka04-construction.md` + `golang-production/overview.md` | `checklists/pre-commit.md` |
-| Write tests | `wiki/tier1-sources/swebok-v4/ka05-testing.md` | `checklists/testing-review.md` |
-| Write Python tests | `wiki/tier3-working/python-testing/overview.md` | `checklists/testing-review.md` |
-| Write Go tests | `wiki/tier3-working/golang-testing/overview.md` | `checklists/testing-review.md` |
-| Write TypeScript or frontend tests | `wiki/tier3-working/typescript-frontend-testing/overview.md` | `checklists/testing-review.md` |
+| Write tests | `wiki/tier1-sources/swebok-v4/ka05-testing.md` + `property-based-testing/overview.md` | `checklists/testing-review.md` |
+| Write Python tests | `wiki/tier3-working/python-testing/overview.md` + `property-based-testing/overview.md` | `checklists/testing-review.md` |
+| Write Go tests | `wiki/tier3-working/golang-testing/overview.md` + `property-based-testing/overview.md` | `checklists/testing-review.md` |
+| Write TypeScript or frontend tests | `wiki/tier3-working/typescript-frontend-testing/overview.md` + `property-based-testing/overview.md` | `checklists/testing-review.md` |
+| Write property-based tests | `wiki/tier2-core/testing-strategies/property-based-testing.md` + `property-based-testing/overview.md` | `checklists/testing-review.md` |
 | Write React component tests | `wiki/tier3-working/react-testing/overview.md` | `checklists/testing-review.md` |
 | Write TypeScript or React | `wiki/tier1-sources/swebok-v4/ka04-construction.md` + `typescript-react-frontend/overview.md` | `checklists/pre-commit.md` |
 | Write a shell script (sh or Bash) | `wiki/tier1-sources/swebok-v4/ka04-construction.md` + `shell/overview.md` | `checklists/pre-commit.md` |
@@ -331,6 +332,16 @@
 | `wiki/tier3-working/github-actions/overview.md` | GitHub Actions | workflow, CI, timeout-minutes, concurrency, authority resolution |
 | `wiki/tier3-working/github-actions/security.md` | GitHub Actions Security | script injection, pull_request_target, permissions, actions.lock, SHA pinning, OIDC |
 | `wiki/tier3-working/github-actions/tooling.md` | Linting and Testing GitHub Actions | actionlint, zizmor, pinact, act, what each misses, worked example |
+| `wiki/tier3-working/property-based-testing/overview.md` | Property-Based Testing Practices | property, generator, shrinking, authority resolution |
+| `wiki/tier3-working/property-based-testing/papers.md` | Property-Based Testing Papers | QuickCheck, How to Specify It, integrated shrinking, Dropbox Mysteries |
+| `wiki/tier3-working/property-based-testing/tutorials.md` | Property-Based Testing Tutorials | Wlaschin, MacIver, Hypothesis introduction |
+| `wiki/tier3-working/property-based-testing/properties.md` | Choosing Properties | invariant, metamorphic, model, round-trip, oracle |
+| `wiki/tier3-working/property-based-testing/generators.md` | Generators and Strategies | domain, distribution, dependent data, flatmap |
+| `wiki/tier3-working/property-based-testing/shrinking.md` | Shrinking and Replay | integrated shrinking, seed, example database |
+| `wiki/tier3-working/property-based-testing/stateful.md` | Stateful and Model-Based Property Tests | RuleBasedStateMachine, commands, deterministic schedule |
+| `wiki/tier3-working/property-based-testing/libraries.md` | Property-Based Testing Libraries | Hypothesis, rapid, fast-check, FsCheck, jqwik, Schemathesis |
+| `wiki/tier3-working/property-based-testing/industry.md` | Property-Based Testing in Industry | CanopyCheck, Trinity, Zeebe, Pusher Raft, sled |
+| `wiki/tier3-working/property-based-testing/agents.md` | Agents Writing Property-Based Tests | Agentic PBT, PBT-Bench, triage |
 | `wiki/tier3-working/typescript-react-frontend/overview.md` | TypeScript and React Production | strict, Rules of React, WCAG 2.2, Web Vitals |
 | `wiki/tier3-working/typescript-react-frontend/google-style.md` | Google TypeScript Style | Google-only musts, no column gate |
 | `wiki/tier3-working/typescript-react-frontend/tsconfig-strict.md` | TypeScript strict | nine family flags, not the lint preset |
@@ -537,7 +548,7 @@ Alphabetical. Each term → primary wiki page. Use Ctrl+F / grep to find a term 
 | Hexagonal Architecture | `tier2-core/architecture-patterns/ports-and-adapters.md` | `tier2-core/architecture-patterns/overview.md` |
 | git revert | `tier2-core/engineering-playbook/source-control.md` | `tier1-sources/swebok-v4/ka08-config-management.md` |
 | Histogram (metrics) | `tier3-working/observability/metrics.md` | — |
-| Hypothesis (library) | `tier2-core/testing-strategies/property-based-testing.md` | `tier1-sources/swebok-v4/ka05-testing.md` |
+| Hypothesis (library) | `tier2-core/testing-strategies/property-based-testing.md` | `tier3-working/property-based-testing/libraries.md` |
 | Idempotency | `tier2-core/distributed-systems/resilience-patterns.md` | — |
 | IDOR | `tier1-sources/owasp/a01-broken-access-control.md` | — |
 | Immutability | `tier3-working/python/functional-core.md` | `tier3-working/python/idioms.md` |
@@ -614,7 +625,7 @@ Alphabetical. Each term → primary wiki page. Use Ctrl+F / grep to find a term 
 | Pull request | `tier2-core/engineering-playbook/source-control.md` | `tier2-core/code-review-method/overview.md` |
 | Public contract | `tier2-core/code-review-method/overview.md` | `tier2-core/conventional-commits/overview.md` |
 | Pull request template | `tier2-core/engineering-playbook/source-control.md` | — |
-| Property-based testing | `tier2-core/testing-strategies/property-based-testing.md` | `tier1-sources/swebok-v4/ka05-testing.md` |
+| Property-based testing | `tier2-core/testing-strategies/property-based-testing.md` | `tier3-working/property-based-testing/overview.md` |
 | Protocol (Python) | `tier2-core/solid-principles/isp.md` | `tier3-working/python/type-system.md` |
 | Pythonic | `tier3-working/software-design-practices/realpython-catalog.md` | `tier1-sources/python-peps/pep-020-zen.md` |
 | protobuf | `tier3-working/api-design/grpc.md` | — |
@@ -731,7 +742,7 @@ Alphabetical. Each term → primary wiki page. Use Ctrl+F / grep to find a term 
 | getByRole | `tier3-working/typescript-frontend-testing/testing-library-queries.md` | `tier3-working/typescript-frontend-testing/playwright.md` |
 | testing trophy | `tier3-working/typescript-frontend-testing/testing-trophy.md` | `tier2-core/testing-strategies/test-pyramid.md` |
 | Vitest | `tier3-working/typescript-frontend-testing/vitest-testing-in-practice.md` | `tier3-working/typescript-frontend-testing/vitest-testing-types.md` |
-| fast-check | `tier3-working/typescript-frontend-testing/vitest-testing-in-practice.md` | `tier2-core/testing-strategies/property-based-testing.md` |
+| fast-check | `tier3-working/typescript-frontend-testing/vitest-testing-in-practice.md` | `tier3-working/property-based-testing/libraries.md` |
 | tsd | `tier3-working/typescript-frontend-testing/tsd.md` | `tier3-working/typescript-frontend-testing/vitest-testing-types.md` |
 | Playwright | `tier3-working/typescript-frontend-testing/playwright.md` | `tier2-core/testing-strategies/test-pyramid.md` |
 | Cypress | `tier3-working/typescript-frontend-testing/cypress.md` | `tier3-working/typescript-frontend-testing/playwright.md` |
@@ -833,6 +844,21 @@ Alphabetical. Each term → primary wiki page. Use Ctrl+F / grep to find a term 
 | SHA pinning | `tier3-working/github-actions/security.md` | `tier3-working/github-actions/tooling.md` |
 | workflow_run | `tier3-working/github-actions/security.md` | `tier3-working/github-actions/overview.md` |
 | zizmor | `tier3-working/github-actions/tooling.md` | `tier3-working/github-actions/security.md` |
+| Property-based testing practices | `tier3-working/property-based-testing/overview.md` | `tier2-core/testing-strategies/property-based-testing.md` |
+| Agentic property-based testing | `tier3-working/property-based-testing/agents.md` | `tier3-working/property-based-testing/overview.md` |
+| CanopyCheck | `tier3-working/property-based-testing/industry.md` | `tier3-working/property-based-testing/stateful.md` |
+| Trinity (Dropbox) | `tier3-working/property-based-testing/industry.md` | `tier3-working/property-based-testing/stateful.md` |
+| Mysteries of Dropbox | `tier3-working/property-based-testing/papers.md` | `tier3-working/property-based-testing/stateful.md` |
+| Domain and distribution | `tier3-working/property-based-testing/generators.md` | `tier2-core/testing-strategies/property-based-testing.md` |
+| FsCheck | `tier3-working/property-based-testing/libraries.md` | `tier3-working/property-based-testing/overview.md` |
+| jqwik | `tier3-working/property-based-testing/libraries.md` | `tier3-working/property-based-testing/industry.md` |
+| Model-based testing | `tier3-working/property-based-testing/stateful.md` | `tier3-working/property-based-testing/properties.md` |
+| QuickCheck | `tier3-working/property-based-testing/papers.md` | `tier3-working/property-based-testing/libraries.md` |
+| rapid | `tier3-working/property-based-testing/libraries.md` | `tier3-working/golang-testing/fuzzing.md` |
+| RuleBasedStateMachine | `tier3-working/property-based-testing/stateful.md` | `tier3-working/property-based-testing/libraries.md` |
+| Schemathesis | `tier3-working/property-based-testing/libraries.md` | `tier3-working/api-design/openapi.md` |
+| Shrinking | `tier3-working/property-based-testing/shrinking.md` | `tier2-core/testing-strategies/property-based-testing.md` |
+| Stateful testing | `tier3-working/property-based-testing/stateful.md` | `tier3-working/property-based-testing/industry.md` |
 | Zen of Python | `tier1-sources/python-peps/pep-020-zen.md` | `tier1-sources/swebok-v4/ka04-construction.md` |
 | Zero Trust | `tier2-core/security-practices/zero-trust.md` | `tier1-sources/swebok-v4/ka13-security.md` |
 
@@ -862,6 +888,7 @@ Alphabetical. Each term → primary wiki page. Use Ctrl+F / grep to find a term 
 | `react-testing/` | `wiki/tier3-working/react-testing/` (15 pages). Summaries, not reproductions. SWEBOK KA5 and Tier 2 testing pages win on levels, coverage, properties, and mutation score. Query priority, MSW, and Playwright stay on the TypeScript frontend testing pages. user-event v14 and React's `await act` win over 2018 and 2020 samples. `react-dom/test-utils` is deprecated. Enzyme is ported in place. Async Server Components use end-to-end tests |
 | `shell/` | `wiki/tier3-working/shell/` (7 pages). Summaries, except `field-notes.md`, which is the owner's text verbatim. SWEBOK KA4 and KA5 and OWASP A03 win. Observed target-shell behavior corrects the notes on `trap`, `pipefail`, and BusyBox flags. BashPitfalls 62 to 65 and most per-code ShellCheck pages were not ingested |
 | `github-actions/` | `wiki/tier3-working/github-actions/` (3 pages). Summaries, except `field-notes.md`, which is the owner's text verbatim. SWEBOK KA13 and OWASP A03 and A08 win. GitHub Docs correct the notes on lockfiles, privileged triggers, and where the checkout token is stored. Only three Scorecard checks were ingested |
+| `property-based-testing/` | `wiki/tier3-working/property-based-testing/` (10 pages). Summaries, not reproductions. SWEBOK KA5 and the Tier 2 property-based testing page win. The Tier 2 page keeps its When to Use table and records later store, API, and concurrent uses in an appended section |
 | `typescript-react-frontend/` | `wiki/tier3-working/typescript-react-frontend/` (24 pages). Summaries, not reproductions. SWEBOK KA4 wins on construction. OWASP wins on untrusted HTML, authorization, and security headers. The WCAG 2.2 Recommendation wins on conformance. React docs win on components, state, and effects. The TypeScript handbook and compiler `strict` win on the type system. Google's TypeScript style applies to code meant to import into Google. Tests stay on the TypeScript frontend testing pages |
 | `software-design-practices/` | `wiki/tier3-working/software-design-practices/` (9 pages). Summaries, not reproductions. The Manning book text and Refactoring.Guru examples were not ingested. Real Python tutorial bodies linked from the category index were not ingested. SWEBOK, PEP 8, PEP 20, SOLID, GoF, design-heuristics, architecture-patterns, and the testing pages win on conflict |
 | `design-heuristics/` | `wiki/tier2-core/design-heuristics/` (6 pages). Summaries, not reproductions. *A Philosophy of Software Design* was not read; depth is taken from Ousterhout's public course notes. SWEBOK KA3 and KA7 win. SOLID wins on a single reason to change. PEP 8 wins on Python comments |
@@ -869,4 +896,4 @@ Alphabetical. Each term → primary wiki page. Use Ctrl+F / grep to find a term 
 ---
 
 *This file is part of the software-backend-wiki. Updated whenever new pages are created.*
-*Last updated: 2026-12-21*
+*Last updated: 2026-12-29*

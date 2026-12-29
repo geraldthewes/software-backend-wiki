@@ -1,0 +1,66 @@
+Property-based testing ingest
+Captured: 2026-12-29
+Method: structured summaries for wiki re-synthesis. Copyrighted sources are not reproduced.
+URL lists: property-based-testing-references.txt and property-based-testing-references-annotated.md in this directory. The same two files are also at the repository root.
+
+Sources
+1. papers.md
+   Eleven papers and talk slides. Summary only.
+   QuickCheck 2000; Telecoms 2006; Hughes 2016; Dropbox Mysteries (talk slides);
+   Targeted PBT 2017; Hypothesis reducer 2020; How to Specify It 2020;
+   Reflecting on Random Generation 2023; PBT in Practice 2024;
+   Programmable PBT 2026; Fail Faster 2026.
+   The Chalmers landing page for the telecoms paper had no PDF. The text used is
+   the Quviq-hosted copy of the Erlang Workshop 2006 paper.
+
+2. tutorials.md
+   Seven tutorials and introductions. Summary only.
+   Wlaschin series index and part 1; PropEr draft home; Hillel Wayne contract
+   examples and PyCon 2018 talk page; MacIver "What is Property Based Testing?";
+   Hypothesis introduction. The Wlaschin series has six posts. A guessed seventh
+   URL returned 404. Parts 2 to 6 are summarized with the series, even though
+   only the index and part 1 are in the URL list. Part 3 is also in practices.md.
+
+3. practices.md
+   Ten practice sources on properties, generators, shrinking, stateful tests,
+   and replay. Summary only.
+
+4. libraries.md
+   Nine library documentation sources. Summary only.
+   Versions observed on 2026-12-29:
+   - Hypothesis changelog: 6.183.1. PyPI project page still listed 6.179.0.
+   - rapid: v1.3.0 on pkg.go.dev.
+   - fast-check: 5.0.1, MIT.
+   - Schemathesis: 4.36.5, MIT.
+   - FsCheck: 3.6.1.
+   - jqwik user guide: 1.10.2.
+   - QuickCheck on Hackage: 2.19.0.0.
+   Schemathesis stateful docs: https://schemathesis.readthedocs.io/en/stable/explanations/stateful/
+
+5. industry.md
+   Five industry reports plus the Schemathesis paper. Summary only.
+   Dropbox sync 2020; Zeebe 2022; Pusher Raft 2016; sled testing strategies;
+   Schemathesis arXiv 2112.10328.
+
+6. agents.md
+   Three papers on agents and LLMs writing property tests. Summary only.
+   Agentic PBT 2025; PBT-Bench 2026; multi-domain LLM PBT study 2026.
+
+Read-only after ingest. Re-synthesize wiki/tier3-working/property-based-testing/
+from these files.
+
+Tier: 3 (working property-based testing guides).
+They do not override SWEBOK KA5 or the Tier 2 page
+wiki/tier2-core/testing-strategies/property-based-testing.md.
+Inside this set, official library documentation wins on API behavior.
+A later industry report can add a use case the Tier 2 "When to Use" table
+does not list. The appended section on the Tier 2 page records that conflict.
+
+Follow-up 2026-12-29
+The summaries above stay. Later the same day these points were appended to the summary files:
+- The Dropbox catalog URL is the ICST talk slides. The ICST 2016 paper is the author-hosted short version at mysteriesofdropbox.pdf.
+- The programmable PBT preprint does not itself name ICFP 2026.
+- jqwik 1.10.2 documents an Anti-AI Usage Clause, a stdout line addressed to agents, Eclipse Public License 2.0, and maintenance mode.
+- The Dropbox Trinity section was summarized.
+- The multi-domain paper's status table was added beside the earlier bug sentence.
+- fast-check 5.0.1 was still npm latest. The rapid README has no FAQ section.

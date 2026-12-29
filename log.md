@@ -605,3 +605,47 @@ Append-only record of all ingest, creation, and update events. Never edit or del
 | 2026-12-21 | UPDATE | wiki/tier3-working/checklists/code-review.md | references/github-actions/ | claude-opus-5-5 | Added GitHub Actions checks. Existing checks kept |
 | 2026-12-21 | UPDATE | wiki/tier3-working/checklists/security-review.md | references/github-actions/ | claude-opus-5-5 | Added GitHub Actions checks. Existing checks kept |
 | 2026-12-21 | UPDATE | README.md | — | claude-opus-5-5 | Third-party notices. Coverage row. Wiki markdown total is 281 |
+| 2026-12-29 | INGEST | references/property-based-testing/SOURCE.txt | property-based-testing-references.txt | grok-4.7 | Provenance. Summaries only. KA5 and the Tier 2 page win |
+| 2026-12-29 | INGEST | references/property-based-testing/property-based-testing-references.txt | /home/gerald/Documents/cluster/property-based-testing-references.txt | grok-4.7 | 45 source URLs. Copy also kept at the repository root |
+| 2026-12-29 | INGEST | references/property-based-testing/property-based-testing-references-annotated.md | /home/gerald/Documents/cluster/property-based-testing-references-annotated.md | grok-4.7 | Annotated catalog. Copy also kept at the repository root |
+| 2026-12-29 | INGEST | references/property-based-testing/papers.md | references/property-based-testing/SOURCE.txt | grok-4.7 | Eleven papers and talk slides. Telecoms PDF from the Quviq copy |
+| 2026-12-29 | INGEST | references/property-based-testing/tutorials.md | references/property-based-testing/SOURCE.txt | grok-4.7 | Seven introductions. Wlaschin series has six posts |
+| 2026-12-29 | INGEST | references/property-based-testing/practices.md | references/property-based-testing/SOURCE.txt | grok-4.7 | Properties, generators, shrinking, stateful tests, replay |
+| 2026-12-29 | INGEST | references/property-based-testing/libraries.md | references/property-based-testing/SOURCE.txt | grok-4.7 | Nine library docs. Versions observed 2026-12-29 |
+| 2026-12-29 | INGEST | references/property-based-testing/industry.md | references/property-based-testing/SOURCE.txt | grok-4.7 | Dropbox, Zeebe, Pusher, sled, and the Schemathesis paper |
+| 2026-12-29 | INGEST | references/property-based-testing/agents.md | references/property-based-testing/SOURCE.txt | grok-4.7 | Three papers on agents and LLMs writing property tests |
+| 2026-12-29 | CREATE | wiki/tier3-working/property-based-testing/overview.md | references/property-based-testing/ | grok-4.7 | Working map. KA5 and the Tier 2 page win |
+| 2026-12-29 | CREATE | wiki/tier3-working/property-based-testing/papers.md | references/property-based-testing/papers.md | grok-4.7 | Research record. Not a default tool choice |
+| 2026-12-29 | CREATE | wiki/tier3-working/property-based-testing/tutorials.md | references/property-based-testing/tutorials.md | grok-4.7 | On-ramp. Tier 2 remains the Python default |
+| 2026-12-29 | CREATE | wiki/tier3-working/property-based-testing/properties.md | references/property-based-testing/practices.md | grok-4.7 | Hughes's five approaches and Wlaschin's seven patterns |
+| 2026-12-29 | CREATE | wiki/tier3-working/property-based-testing/generators.md | references/property-based-testing/practices.md | grok-4.7 | Domain, dependent data, generator checks |
+| 2026-12-29 | CREATE | wiki/tier3-working/property-based-testing/shrinking.md | references/property-based-testing/practices.md | grok-4.7 | Integrated shrinking and replay |
+| 2026-12-29 | CREATE | wiki/tier3-working/property-based-testing/stateful.md | references/property-based-testing/practices.md | grok-4.7 | Models, cleanup, deterministic schedules |
+| 2026-12-29 | CREATE | wiki/tier3-working/property-based-testing/libraries.md | references/property-based-testing/libraries.md | grok-4.7 | Hypothesis, rapid, fast-check, and the other libraries |
+| 2026-12-29 | CREATE | wiki/tier3-working/property-based-testing/industry.md | references/property-based-testing/industry.md | grok-4.7 | Sync, Raft, store, and API reports |
+| 2026-12-29 | CREATE | wiki/tier3-working/property-based-testing/agents.md | references/property-based-testing/agents.md | grok-4.7 | Agent-written properties are drafts |
+| 2026-12-29 | UPDATE | wiki/tier2-core/testing-strategies/property-based-testing.md | references/property-based-testing/ | grok-4.7 | Kept the When to Use table. Appended later store, API, and concurrent uses |
+| 2026-12-29 | UPDATE | wiki/tier2-core/testing-strategies/overview.md | — | grok-4.7 | See Also: property-based testing practices |
+| 2026-12-29 | UPDATE | wiki/tier3-working/python-testing/overview.md | — | grok-4.7 | See Also: property-based testing practices |
+| 2026-12-29 | UPDATE | wiki/tier3-working/golang-testing/overview.md | — | grok-4.7 | See Also: property-based testing practices |
+| 2026-12-29 | UPDATE | wiki/tier3-working/golang-testing/fuzzing.md | — | grok-4.7 | See Also: property-based testing libraries |
+| 2026-12-29 | UPDATE | wiki/tier3-working/typescript-frontend-testing/overview.md | — | grok-4.7 | See Also: property-based testing libraries |
+| 2026-12-29 | UPDATE | wiki/tier3-working/api-design/overview.md | — | grok-4.7 | See Also: property-based testing libraries |
+| 2026-12-29 | UPDATE | wiki/tier3-working/api-design/openapi.md | — | grok-4.7 | See Also: property-based testing libraries |
+| 2026-12-29 | UPDATE | wiki/tier3-working/checklists/testing-review.md | references/property-based-testing/ | grok-4.7 | Appended property checks. Existing checks kept |
+| 2026-12-29 | UPDATE | index.md | — | grok-4.7 | Quick Reference, Tier 3 catalog, keywords, source mapping |
+| 2026-12-29 | UPDATE | KNOWLEDGE_GRAPH.md | — | grok-4.7 | Adjacency rows and the Write Property-Based Tests path |
+| 2026-12-29 | UPDATE | AGENTS.md | — | grok-4.7 | Test routing and the property-based testing path |
+| 2026-12-29 | UPDATE | README.md | — | grok-4.7 | Third-party notices. Coverage row. Wiki markdown total is 291 |
+| 2026-12-29 | UPDATE | references/property-based-testing/papers.md | https://www.cis.upenn.edu/~bcpierce/papers/mysteriesofdropbox.pdf | grok-4.7 | Appended the ICST paper summary. Catalog URL remains the slides. Programmable PBT venue not confirmed from the preprint |
+| 2026-12-29 | UPDATE | references/property-based-testing/libraries.md | https://jqwik.net/docs/current/user-guide.html | grok-4.7 | Appended jqwik Anti-AI clause, EPL 2.0, maintenance mode, and version rechecks |
+| 2026-12-29 | UPDATE | references/property-based-testing/industry.md | https://dropbox.tech/infrastructure/-testing-our-new-sync-engine | grok-4.7 | Appended the Trinity summary. CanopyCheck summary kept |
+| 2026-12-29 | UPDATE | references/property-based-testing/agents.md | https://arxiv.org/html/2610.34487v2 | grok-4.7 | Confirmed the bug sentence and appended the status-table totals |
+| 2026-12-29 | UPDATE | references/property-based-testing/SOURCE.txt | references/property-based-testing/ | grok-4.7 | Follow-up note. Earlier provenance kept |
+| 2026-12-29 | UPDATE | wiki/tier3-working/property-based-testing/papers.md | references/property-based-testing/papers.md | grok-4.7 | Added the Dropbox paper row. Slides row kept |
+| 2026-12-29 | UPDATE | wiki/tier3-working/property-based-testing/libraries.md | references/property-based-testing/libraries.md | grok-4.7 | Recorded the jqwik clause as library documentation. JVM library choice unchanged |
+| 2026-12-29 | UPDATE | wiki/tier3-working/property-based-testing/industry.md | references/property-based-testing/industry.md | grok-4.7 | Added Trinity |
+| 2026-12-29 | UPDATE | wiki/tier3-working/property-based-testing/agents.md | references/property-based-testing/agents.md | grok-4.7 | Added the multi-domain bug counts |
+| 2026-12-29 | UPDATE | wiki/tier3-working/property-based-testing/stateful.md | references/property-based-testing/industry.md | grok-4.7 | Added Trinity to the industry model table |
+| 2026-12-29 | UPDATE | index.md | — | grok-4.7 | Catalog keywords for Trinity and Mysteries of Dropbox |
+| 2026-12-29 | UPDATE | README.md | — | grok-4.7 | Third-party notices for the Dropbox paper, jqwik clause, and Trinity |

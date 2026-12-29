@@ -297,6 +297,7 @@ Access the generated spec at `/openapi.json` and Swagger UI at `/docs`.
 - wiki/tier3-working/api-design/rest-conventions.md
 - wiki/tier3-working/api-design/grpc.md
 - wiki/tier1-sources/swebok-v4/ka02-architecture.md
+- wiki/tier3-working/property-based-testing/libraries.md
 
 ## Source
 

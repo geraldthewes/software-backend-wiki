@@ -33,6 +33,7 @@ wiki/
 | 12-Factor App | 2 |
 | Distributed systems (CAP/PACELC, fallacies, resilience patterns) | 4 |
 | Testing strategies (pyramid, property-based, mutation) | 4 |
+| Property-based testing practices (properties, generators, libraries, industry) | 10 |
 | Python testing practices (pytest and six practitioner guides) | 8 |
 | GoF design patterns | 4 |
 | Design heuristics (deep modules, yagni, simple design, rule of three) | 6 |
@@ -53,7 +54,7 @@ wiki/
 | Google engineering practices (code review) | 11 |
 | Good-to-better code reviews (Orosz) | 1 |
 | Worked examples (executable Python code) | 3 |
-| **Total** | **281** |
+| **Total** | **291** |
 
 The total counts every markdown file under `wiki/`. The rows name the areas this table calls out, and earlier areas are only partly listed, so the row counts add up to less than the total.
 
@@ -150,5 +151,22 @@ This wiki synthesizes and summarizes content from authoritative third-party sour
 - **GitHub Docs** and **GitHub Security Lab**, GitHub Actions security pages — © GitHub. [docs.github.com](https://docs.github.com/en/actions/reference/security/secure-use), [securitylab.github.com](https://securitylab.github.com/resources/github-actions-untrusted-input/). Structured summaries only.
 - **OpenSSF Scorecard**, checks documentation — Apache-2.0. [github.com/ossf/scorecard](https://github.com/ossf/scorecard/blob/main/docs/checks.md). Structured summary of three checks.
 - **zizmor**, **actionlint**, **pinact**, and **act** — MIT. Documentation summaries only.
+- **QuickCheck papers and talks** — Claessen and Hughes, ICFP 2000; Arts, Hughes, Johansson, and Wiger, Erlang Workshop 2006; Hughes, LNCS 9600, 2016, and LNCS 12053, 2020; Hughes, Pierce, Arts, and Norell, Dropbox talk slides and the ICST 2016 paper. Structured summaries only. The telecoms PDF used is the Quviq-hosted copy. The catalog Dropbox URL is the slide deck.
+- **Targeted Property-Based Testing** — Löscher and Sagonas, ISSTA 2017. Structured summary only.
+- **Test-Case Reduction via Test-Case Generation** — MacIver and Donaldson, ECOOP 2020. Structured summary only.
+- **Reflecting on Random Generation** — Goldstein, Frohlich, Wang, and Pierce, ICFP 2023. Structured summary only.
+- **Property-Based Testing in Practice** — Goldstein, Cutler, Dickstein, Pierce, and Head, ICSE 2024. Structured summary only.
+- **Programmable Property-Based Testing** and **Fail Faster** — Keles et al., arXiv:2602.18545; Richey, Cutler, Goldstein, and Pierce, arXiv:2503.19797. Structured summaries only.
+- **Scott Wlaschin**, property-based testing series, 2014. [fsharpforfunandprofit.com](https://fsharpforfunandprofit.com/series/property-based-testing/). Structured summaries only.
+- **Fred Hebert**, *Property-Based Testing with PropEr, Erlang, and Elixir*, draft. [propertesting.com](https://propertesting.com/). Structured summary only. The draft is older than the published book and is Erlang-only.
+- **Hillel Wayne**, "Finding Property Tests" (2019) and the PyCon 2018 talk page. Structured summaries only.
+- **David R. MacIver**, Hypothesis articles on what property-based testing is, domain and distribution, and shrinking. Structured summaries only.
+- **Hypothesis documentation** — © David R. MacIver and contributors. Licensed under [MPL 2.0](https://github.com/HypothesisWorks/hypothesis/blob/master/LICENSE.txt). Structured summaries only.
+- **rapid** — pkg.go.dev v1.3.0 and the project README. Structured summary only.
+- **fast-check** — MIT. Structured summary only. Observed 5.0.1 on 2026-12-29.
+- **FsCheck**, **jqwik**, and **QuickCheck** documentation. Structured summaries only. Observed FsCheck 3.6.1, jqwik user guide 1.10.2, and QuickCheck 2.19.0.0. jqwik is Eclipse Public License 2.0. The user guide's Anti-AI Usage Clause is recorded as library documentation.
+- **Schemathesis** documentation and Hatfield-Dodds and Dygalo, arXiv:2112.10328. MIT. Structured summaries only. Observed 4.36.5 on 2026-12-29.
+- **Industry reports** — Isaac Goldberg, Dropbox, 2020, including CanopyCheck and Trinity; Deepthi Akkoorath, Camunda, 2022; Pusher, 2016; sled testing strategies. Structured summaries only.
+- **Agent and LLM property-testing papers** — Maaz et al., arXiv:2510.09907; Jing et al., arXiv:2605.15229; Naziri et al., arXiv:2610.34487. Structured summaries only. Agent-written properties remain drafts.
 
 The summaries and wiki pages in this repository are transformative works for educational purposes. No claim of ownership is made over the original standards, specifications, or publications referenced herein.

@@ -95,6 +95,7 @@ Name the file `test_<module>.py`. Name the function for the behavior and the con
 - wiki/tier2-core/testing-strategies/overview.md
 - wiki/tier2-core/testing-strategies/test-pyramid.md
 - wiki/tier2-core/testing-strategies/property-based-testing.md
+- wiki/tier3-working/property-based-testing/overview.md
 - wiki/tier2-core/testing-strategies/mutation-testing.md
 - wiki/tier3-working/python/pytest-patterns.md
 - wiki/tier3-working/python-testing/thea-style-guide.md

@@ -81,6 +81,7 @@ While fuzzing, the log reports elapsed time, executions, and inputs that expande
 - wiki/tier3-working/golang-testing/overview.md
 - wiki/tier3-working/golang-testing/testing-package.md
 - wiki/tier2-core/testing-strategies/property-based-testing.md
+- wiki/tier3-working/property-based-testing/libraries.md
 - wiki/tier2-core/testing-strategies/mutation-testing.md
 - wiki/tier3-working/golang/toolchain.md
 - wiki/tier1-sources/swebok-v4/ka05-testing.md

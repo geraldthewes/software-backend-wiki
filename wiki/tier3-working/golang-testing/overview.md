@@ -115,6 +115,7 @@ Integration tests that talk to a real engine are marked or live where the fast `
 - wiki/tier2-core/testing-strategies/overview.md
 - wiki/tier2-core/testing-strategies/test-pyramid.md
 - wiki/tier2-core/testing-strategies/property-based-testing.md
+- wiki/tier3-working/property-based-testing/overview.md
 - wiki/tier2-core/testing-strategies/mutation-testing.md
 - wiki/tier3-working/golang/toolchain.md
 - wiki/tier3-working/golang/concurrency.md

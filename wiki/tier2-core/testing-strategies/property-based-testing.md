@@ -165,6 +165,8 @@ def test_validate_email_never_crashes(email: str) -> None:
 | Database integration | No | Use integration tests with real data |
 | Non-deterministic operations | No | Properties cannot be asserted if output varies |
 
+The table above is kept. Later sources, captured 2026-12-29 and summarized in `wiki/tier3-working/property-based-testing/`, use model and stateful properties for stores, APIs, and protocols. See "Later sources (2026-12-29)" below.
+
 ## Agent Guidance
 
 ### Do
@@ -185,6 +187,17 @@ def test_validate_email_never_crashes(email: str) -> None:
 - [ ] `max_examples` is set to 500+ for business-critical modules
 - [ ] Hypothesis is integrated into the standard pytest run (not a separate CI stage)
 
+## Later sources (2026-12-29)
+
+The sections above stay in force for a Python Hypothesis property of a pure function: strategies, shrinking, the identification table, and `max_examples=500` for critical functions. KA5 still wins.
+
+Sources ingested on 2026-12-29 add these working rules. They do not delete the table.
+
+- A store, cache, or database can be checked with a model or stateful property against a disposable environment. Keep integration tests. sled, Hypothesis Django strategies, and Wayne's talk FAQ are the sources.
+- A concurrent or distributed system can be checked when the harness seeds the schedule, clock, and network. Dropbox, Zeebe, and Pusher did this. An unseeded race is still a poor property test, which is what the "No" row is for.
+- Go properties stay on rapid. TypeScript properties stay on fast-check. Schema-backed APIs can add Schemathesis.
+- How to choose a property, generate dependent data, and replay a failure is on `wiki/tier3-working/property-based-testing/overview.md`.
+
 ## See Also
 - `wiki/tier2-core/testing-strategies/overview.md`
 - `wiki/tier2-core/testing-strategies/test-pyramid.md`
@@ -194,6 +207,7 @@ def test_validate_email_never_crashes(email: str) -> None:
 - `wiki/tier3-working/python/pytest-patterns.md`
 - `wiki/tier3-working/golang-testing/fuzzing.md`
 - `wiki/tier3-working/typescript-frontend-testing/vitest-testing-in-practice.md`
+- `wiki/tier3-working/property-based-testing/overview.md`
 
 ## Source
 

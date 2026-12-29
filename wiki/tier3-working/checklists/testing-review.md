@@ -22,6 +22,13 @@
 - [ ] Data transformation functions tested with property-based tests: round-trip properties, invariants
 - [ ] Serialization/deserialization code has property test: `decode(encode(x)) == x`
 - [ ] Properties defined capture the actual contract of the function, not just the implementation
+- [ ] The property oracle does not reimplement the function under test. See `wiki/tier3-working/property-based-testing/properties.md`
+- [ ] The generator covers the domain, and dependent data is built from the value it depends on
+- [ ] A failure shrinks to a case that still belongs to the generator's domain, and the case can be replayed
+- [ ] A store, protocol, or API property uses a model or stateful test against a disposable environment, and integration tests remain
+- [ ] A concurrent property test records a seed and runs under a deterministic schedule
+- [ ] A schema-backed API considered Schemathesis, or recorded why a hand-written property is enough
+- [ ] An agent-written property was read, run, and triaged. A passing draft is not the review
 
 ## Mutation Testing
 
@@ -135,7 +142,8 @@ Applies when the change includes shell scripts or their tests. Rules are on `wik
 - wiki/tier3-working/typescript-frontend-testing/overview.md
 - wiki/tier3-working/react-testing/overview.md
 - wiki/tier3-working/shell/testing.md
+- wiki/tier3-working/property-based-testing/overview.md
 
 ## Source
 
-SWEBOK V4, KA5 (Testing), KA12 (Quality). "Working Effectively with Legacy Code" (Feathers, 2004). Hypothesis documentation (hypothesis.readthedocs.io). mutmut documentation (github.com/boxed/mutmut). Go test style is reconciled in `wiki/tier3-working/golang-testing/overview.md` from the summaries in `references/golang-testing/`. TypeScript and frontend test style is reconciled in `wiki/tier3-working/typescript-frontend-testing/overview.md` from the summaries in `references/typescript-frontend-testing/`. React component-test style is reconciled in `wiki/tier3-working/react-testing/overview.md` from the summaries in `references/react-testing/`. Shell test style is on `wiki/tier3-working/shell/testing.md`, from the summaries in `references/shell/`.
+SWEBOK V4, KA5 (Testing), KA12 (Quality). "Working Effectively with Legacy Code" (Feathers, 2004). Hypothesis documentation (hypothesis.readthedocs.io). mutmut documentation (github.com/boxed/mutmut). Go test style is reconciled in `wiki/tier3-working/golang-testing/overview.md` from the summaries in `references/golang-testing/`. TypeScript and frontend test style is reconciled in `wiki/tier3-working/typescript-frontend-testing/overview.md` from the summaries in `references/typescript-frontend-testing/`. React component-test style is reconciled in `wiki/tier3-working/react-testing/overview.md` from the summaries in `references/react-testing/`. Shell test style is on `wiki/tier3-working/shell/testing.md`, from the summaries in `references/shell/`. Property-based practice beyond the Tier 2 page is on `wiki/tier3-working/property-based-testing/overview.md`, from the summaries in `references/property-based-testing/`.
